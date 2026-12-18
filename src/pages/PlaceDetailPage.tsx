@@ -1,4 +1,5 @@
 import { CalendarClock, Clock, ExternalLink, MapPin, Timer, Users, Wallet } from 'lucide-react'
+import { MapBoundary } from '../features/map/MapBoundary'
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { Lightbox } from '../components/media/Lightbox'
@@ -200,9 +201,11 @@ export default function PlaceDetailPage() {
               {t.pick('Đánh giá', 'Rating')}: {t.pick('chưa hiển thị (chưa có nguồn được phép dùng lại).', 'not shown (no republishable source).')}
             </p>
             <div className="mt-6 h-64 overflow-hidden rounded-[1.25rem] shadow-[0_0_0_1px_var(--line)]">
+              <MapBoundary>
               <Suspense fallback={<div className="skeleton h-full w-full" />}>
                 <PlaceMap places={[place]} cluster={false} quiet />
               </Suspense>
+              </MapBoundary>
             </div>
           </div>
         </aside>

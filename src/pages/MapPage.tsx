@@ -1,4 +1,5 @@
 import { ExternalLink, List, LocateFixed, Map as MapIcon } from 'lucide-react'
+import { MapBoundary } from '../features/map/MapBoundary'
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { PlaceCard } from '../components/place/PlaceCard'
@@ -113,9 +114,11 @@ export default function MapPage() {
 
         {/* Map */}
         <div className="relative z-10 h-full">
+          <MapBoundary>
           <Suspense fallback={<div className="skeleton h-full w-full" />}>
             <PlaceMap places={places} hoveredId={hovered} selectedId={selected} onSelect={setSelected} user={geo.position} radiusKm={radius} />
           </Suspense>
+          </MapBoundary>
           {selected && (() => {
             const p = PLACES.find((x) => x.id === selected)
             return p ? (

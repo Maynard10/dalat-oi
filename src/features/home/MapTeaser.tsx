@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { MapBoundary } from '../map/MapBoundary'
 import { Link } from 'react-router'
 import { Reveal } from '../../components/ui/Reveal'
 import { CATEGORIES } from '../../data/categories'
@@ -45,9 +46,11 @@ export function MapTeaser() {
         <Reveal delay={0.1} className="lg:col-span-8">
           <div ref={ref} className="relative h-[26rem] overflow-hidden rounded-[1.5rem] bg-surface shadow-[0_0_0_1px_var(--line)] md:h-[34rem]">
             {show && (
+              <MapBoundary>
               <Suspense fallback={<div className="skeleton h-full w-full" />}>
                 <PlaceMap places={PLACES} quiet />
               </Suspense>
+              </MapBoundary>
             )}
           </div>
         </Reveal>

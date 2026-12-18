@@ -1,4 +1,5 @@
 import { LayoutGrid, List, Map as MapIcon, SlidersHorizontal } from 'lucide-react'
+import { MapBoundary } from '../features/map/MapBoundary'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
@@ -133,9 +134,11 @@ export default function ExplorePage() {
           ) : f.mode === 'map' ? (
             <div className="grid gap-6 xl:grid-cols-5">
               <div className="order-1 h-[60svh] overflow-hidden rounded-[1.25rem] shadow-[0_0_0_1px_var(--line)] xl:order-2 xl:col-span-3 xl:h-[calc(100vh-12rem)] xl:sticky xl:top-40">
+                <MapBoundary>
                 <Suspense fallback={<div className="skeleton h-full w-full" />}>
                   <PlaceMap places={results} hoveredId={hovered} user={user} radiusKm={f.maxKm} />
                 </Suspense>
+                </MapBoundary>
               </div>
               <div className="order-2 xl:order-1 xl:col-span-2">
                 {results.slice(0, limit).map((p) => (

@@ -1,5 +1,4 @@
-import L from 'leaflet'
-import 'leaflet.markercluster'
+import L from './leaflet'
 import 'leaflet/dist/leaflet.css'
 import { useEffect, useRef } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'

@@ -1,4 +1,5 @@
 import { Download, ExternalLink, Link2, Map as MapIcon, Plus, RefreshCw, Trash2 } from 'lucide-react'
+import { MapBoundary } from '../features/map/MapBoundary'
 import { AnimatePresence, motion } from 'motion/react'
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
@@ -226,9 +227,11 @@ export default function PlannerPage() {
                 {showMap && dayPlaces.length > 0 && (
                   <div className="mt-5">
                     <div className="h-80 overflow-hidden rounded-[1.25rem] shadow-[0_0_0_1px_var(--line)] md:h-96">
+                      <MapBoundary>
                       <Suspense fallback={<div className="skeleton h-full w-full" />}>
                         <PlaceMap places={dayPlaces} route cluster={false} quiet />
                       </Suspense>
+                      </MapBoundary>
                     </div>
                     <a href={routeUrl(dayPlaces)} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex items-center gap-1.5 text-sm font-medium underline underline-offset-4">
                       <ExternalLink className="h-4 w-4" aria-hidden="true" />

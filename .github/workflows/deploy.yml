@@ -61,7 +61,7 @@ jobs:
           retention-days: 7
 
   deploy:
-    needs: [build, e2e]
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages

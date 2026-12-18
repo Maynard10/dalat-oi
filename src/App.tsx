@@ -1,5 +1,6 @@
 import { lazy } from 'react'
 import { createBrowserRouter, RouterProvider } from 'react-router'
+import { RouteError } from './components/RouteError'
 import { RootLayout } from './layouts/RootLayout'
 import HomePage from './pages/HomePage'
 
@@ -26,6 +27,9 @@ const router = createBrowserRouter(
     {
       element: <RootLayout />,
       children: [
+        {
+          errorElement: <RouteError />,
+          children: [
         { index: true, element: <HomePage /> },
         { path: 'kham-pha', element: <ExplorePage /> },
         { path: 'dia-diem/:slug', element: <PlaceDetailPage /> },
@@ -37,6 +41,8 @@ const router = createBrowserRouter(
         { path: 'hom-nay-di-dau', element: <RandomPage /> },
         { path: 'nguon', element: <CreditsPage /> },
         { path: '*', element: <NotFoundPage /> },
+          ],
+        },
       ],
     },
   ],
