@@ -1,4 +1,4 @@
-import { Search, X } from 'lucide-react'
+import { ArrowRight, Search, X } from 'lucide-react'
 import { AnimatePresence, motion } from 'motion/react'
 import { useId, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router'
@@ -70,7 +70,7 @@ export function SearchBox({ value, onChange, onSubmit, onPick, placeholder, size
     <div className={`relative ${className}`}>
       <div
         className={`flex items-center gap-3 rounded-full bg-raised text-ink shadow-[0_0_0_1px_var(--line)] transition-shadow focus-within:shadow-[0_0_0_2px_var(--focus)] ${
-          hero ? 'h-16 pl-6 pr-2 shadow-[0_18px_50px_-20px_rgb(0_0_0/0.45)] md:h-[4.25rem]' : 'h-12 pl-4 pr-1.5'
+          hero ? 'h-16 pl-5 pr-2 sm:pl-6 shadow-[0_18px_50px_-20px_rgb(0_0_0/0.45)] md:h-[4.25rem]' : 'h-12 pl-4 pr-1.5'
         }`}
       >
         <Search className={hero ? 'h-5 w-5 shrink-0 text-muted' : 'h-[1.125rem] w-[1.125rem] shrink-0 text-muted'} aria-hidden="true" />
@@ -99,7 +99,7 @@ export function SearchBox({ value, onChange, onSubmit, onPick, placeholder, size
           onFocus={() => setOpen(true)}
           onBlur={() => setTimeout(() => setOpen(false), 150)}
           onKeyDown={onKeyDown}
-          className={`min-w-0 flex-1 bg-transparent outline-none placeholder:text-muted [&::-webkit-search-cancel-button]:hidden ${hero ? 'text-lg' : 'text-base'}`}
+          className={`min-w-0 flex-1 bg-transparent outline-none placeholder:text-muted [&::-webkit-search-cancel-button]:hidden ${hero ? 'text-base sm:text-lg' : 'text-base'}`}
         />
         {q && (
           <button
@@ -115,8 +115,9 @@ export function SearchBox({ value, onChange, onSubmit, onPick, placeholder, size
           </button>
         )}
         {hero && (
-          <button type="button" onClick={submit} className="btn btn-primary h-12 px-6 md:h-[3.25rem]">
-            {t.pick('Tìm', 'Search')}
+          <button type="button" onClick={submit} className="btn btn-primary h-12 w-12 shrink-0 px-0 sm:w-auto sm:px-6 md:h-[3.25rem]" aria-label={t.pick('Tìm', 'Search')}>
+            <ArrowRight className="h-5 w-5 sm:hidden" aria-hidden="true" />
+            <span className="hidden sm:inline">{t.pick('Tìm', 'Search')}</span>
           </button>
         )}
       </div>

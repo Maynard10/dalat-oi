@@ -82,11 +82,11 @@ export default function ExplorePage() {
             {t('common.clearFilters')}
           </button>
         )}
-        <div className="ml-auto flex items-center gap-2">
+        <div className="flex w-full min-w-0 items-center gap-2 sm:ml-auto sm:w-auto">
           <label className="sr-only" htmlFor="sort">
             {t.pick('Sắp xếp', 'Sort')}
           </label>
-          <select id="sort" value={f.sort} onChange={(e) => onSort(e.target.value as SortKey)} className="field h-11 min-h-0 w-auto py-0 pr-8 text-sm">
+          <select id="sort" value={f.sort} onChange={(e) => onSort(e.target.value as SortKey)} className="field h-11 min-h-0 w-auto min-w-0 flex-1 py-0 pr-8 text-sm sm:max-w-[16rem] sm:flex-none">
             <option value="featured">{t.pick('Gợi ý nổi bật', 'Recommended')}</option>
             <option value="near">{t.pick('Gần tôi nhất', 'Nearest to me')}</option>
             <option value="price-asc">{t.pick('Giá thấp đến cao', 'Price: low to high')}</option>
@@ -95,7 +95,7 @@ export default function ExplorePage() {
               {t.pick('Đánh giá cao nhất (chưa có dữ liệu)', 'Top rated (no data yet)')}
             </option>
           </select>
-          <div className="flex rounded-full p-1 shadow-[inset_0_0_0_1px_var(--line)]" role="group" aria-label={t.pick('Kiểu hiển thị', 'View')}>
+          <div className="flex shrink-0 rounded-full p-1 shadow-[inset_0_0_0_1px_var(--line)]" role="group" aria-label={t.pick('Kiểu hiển thị', 'View')}>
             {modes.map(([m, Icon, label]) => (
               <button
                 key={m}

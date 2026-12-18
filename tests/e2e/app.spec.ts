@@ -50,6 +50,8 @@ test('explore filters sync with the URL and narrow results', async ({ page, isMo
     await page.getByRole('complementary').getByRole('button', { name: /Cà phê/ }).first().click()
   }
   await expect(page).toHaveURL(/danh-muc=cafe/)
+  // The URL updates inside a transition, before the list re-renders: wait for the count.
+  await expect(count).not.toHaveText(String(before))
   const after = Number(await count.textContent())
   expect(after).toBeLessThan(before)
   expect(after).toBeGreaterThan(0)
@@ -111,12 +113,17 @@ test('unknown routes show the 404 page', async ({ page }) => {
   await expect(page.getByRole('heading', { name: /Lạc giữa sương mù/ })).toBeVisible()
 })
 
-test('mobile bottom navigation is present and has no horizontal overflow', async ({ page, isMobile }) => {
+test('mobile bottom navigation is present and no page overflows horizontally', async ({ page, isMobile }) => {
+  test.setTimeout(90_000)
   test.skip(!isMobile, 'mobile only')
   await page.goto('./')
   const nav = page.getByRole('navigation', { name: 'Điều hướng nhanh' })
   await expect(nav).toBeVisible()
   for (const name of ['Trang chủ', 'Khám phá', 'Bản đồ', 'Lịch trình', 'Yêu thích']) await expect(nav.getByRole('link', { name })).toBeVisible()
-  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
-  expect(overflow).toBeLessThanOrEqual(0)
+  for (const path of ['./', './kham-pha/?danh-muc=food', './kham-pha/?che-do=list', './dia-diem/ho-xuan-huong/', './ban-do/', './lich-trinh/', './yeu-thich/', './cam-nang/', './thoi-tiet/', './hom-nay-di-dau/', './nguon/']) {
+    await page.goto(path)
+    await page.waitForTimeout(400)
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+    expect(overflow, `horizontal overflow on ${path}`).toBeLessThanOrEqual(0)
+  }
 })
