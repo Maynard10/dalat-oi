@@ -4,21 +4,19 @@ import 'leaflet/dist/leaflet.css'
 import { useEffect, useRef } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { useNavigate } from 'react-router'
+import { usePrefs } from '../../stores/prefs'
 import { imageUrl } from '../../components/media/Picture'
 import { CATEGORY_BY_ID } from '../../data/categories'
 import { IMAGE_CREDITS, illustrationFor } from '../../data/places'
-import { usePrefs, systemTheme } from '../../stores/prefs'
 import type { Place } from '../../types/place'
 import { priceLabel } from '../../utils/format'
 import { DALAT_CENTER, type LatLng } from '../../utils/geo'
 import { directionsUrl } from '../../utils/maps'
 
-const TILES = {
-  light: 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
-  dark: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
-}
-const ATTRIBUTION =
-  '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
+// OpenStreetMap standard tiles: free, no API key; light use with attribution per
+// https://operations.osmfoundation.org/policies/tiles/. Dark mode is a CSS filter on the tile pane.
+const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+const ATTRIBUTION = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
 
 const iconCache = new Map<string, string>()
 function categoryIcon(p: Place): L.DivIcon {
@@ -92,7 +90,6 @@ export default function PlaceMap({
   const tiles = useRef<L.TileLayer | null>(null)
   const navigate = useNavigate()
   const lang = usePrefs((s) => s.lang)
-  const theme = usePrefs((s) => s.theme) ?? systemTheme()
   const reduce = typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
   // Create the map once.
@@ -125,13 +122,12 @@ export default function PlaceMap({
     }
   }, [navigate, quiet])
 
-  // Tiles follow the theme.
+  // One tile layer; the dark look comes from CSS (.dark .leaflet-tile-pane).
   useEffect(() => {
     const m = map.current
-    if (!m) return
-    tiles.current?.remove()
-    tiles.current = L.tileLayer(TILES[theme], { attribution: ATTRIBUTION, maxZoom: 19, subdomains: 'abcd' }).addTo(m)
-  }, [theme])
+    if (!m || tiles.current) return
+    tiles.current = L.tileLayer(TILE_URL, { attribution: ATTRIBUTION, maxZoom: 19, crossOrigin: true }).addTo(m)
+  }, [])
 
   // Markers.
   useEffect(() => {

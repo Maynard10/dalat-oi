@@ -386,3 +386,11 @@
     display: none !important;
   }
 }
+
+/* OSM raster tiles, toned to the palette; dark mode inverts them. */
+.leaflet-tile-pane {
+  filter: saturate(0.7) contrast(0.95);
+}
+.dark .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.82) contrast(0.92) saturate(0.45);
+}

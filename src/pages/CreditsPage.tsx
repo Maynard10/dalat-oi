@@ -51,7 +51,7 @@ export default function CreditsPage() {
           </li>
           <li>
             {t.pick('Nền bản đồ', 'Basemap')}: ©{' '}
-            <a className="underline" href="https://carto.com/attributions" target="_blank" rel="noopener noreferrer">CARTO</a>, {t.pick('dữ liệu', 'data')} © OpenStreetMap contributors.
+            <a className="underline" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> {t.pick('(tile chuẩn)', '(standard tiles)')}.
           </li>
           <li>
             {t.pick('Thời tiết', 'Weather')}:{' '}

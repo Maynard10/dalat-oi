@@ -85,7 +85,7 @@ export function Footer() {
       <div className="container-page relative mt-14 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-cream/60 md:flex-row md:justify-between">
         <p>© {year} Đà Lạt Ơi! {t.pick('Dự án cộng đồng, phi lợi nhuận.', 'A non-commercial community project.')}</p>
         <p>
-          {t.pick('Bản đồ', 'Maps')} © OpenStreetMap contributors, © CARTO. {t.pick('Thời tiết', 'Weather')}: Open-Meteo.{' '}
+          {t.pick('Bản đồ', 'Maps')} © OpenStreetMap contributors. {t.pick('Thời tiết', 'Weather')}: Open-Meteo.{' '}
           {t.pick('Ảnh', 'Photos')}: Wikimedia Commons.
         </p>
       </div>

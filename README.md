@@ -19,7 +19,7 @@ Website du lịch Đà Lạt: tìm địa điểm tham quan, quán ăn, cà phê
   - Thông tin: giờ mở cửa, giá, thời điểm nên ghé, lưu ý, địa điểm gần đó và tương tự, nguồn tham khảo, ngày kiểm tra.
   - Nút: chỉ đường Google Maps, lưu, thêm vào lịch trình, chia sẻ, sao chép link.
 - **Bản đồ:**
-  - Leaflet, nền CARTO/OpenStreetMap.
+  - Leaflet, nền tile chuẩn của OpenStreetMap (không cần API key).
   - Marker theo danh mục, gom cụm, popup có ảnh.
   - Danh sách đồng bộ với bản đồ: rê chuột vào một mục thì marker tương ứng sáng lên.
   - Định vị chỉ khi bạn bấm, lọc bán kính 1/3/5/10 km.
@@ -104,7 +104,7 @@ Base path mặc định là `/dalat-oi/`. Để deploy dưới tên repository k
 
 - Tọa độ và địa chỉ: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL), đối chiếu Wikidata khi có.
 - Mô tả: tự viết lại từ các nguồn công khai (trang chính thức, báo, blog du lịch). Danh sách nguồn ghi trên từng trang địa điểm.
-- Nền bản đồ: © [CARTO](https://carto.com/attributions), dữ liệu © OpenStreetMap.
+- Nền bản đồ: tile chuẩn © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), dùng theo [chính sách tile](https://operations.osmfoundation.org/policies/tiles/).
 - Thời tiết: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0).
 - Phông chữ: Fraunces, Be Vietnam Pro (SIL OFL). Biểu tượng: Lucide (ISC).
 

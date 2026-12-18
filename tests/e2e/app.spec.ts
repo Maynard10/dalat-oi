@@ -6,7 +6,7 @@ function trackErrors(page: Page) {
   page.on('pageerror', (e) => errors.push(e.message))
   page.on('console', (m) => {
     // Third-party tile/weather hiccups are not app errors.
-    if (m.type() === 'error' && !/basemaps|open-meteo|Failed to load resource/i.test(m.text())) errors.push(m.text())
+    if (m.type() === 'error' && !/tile\.openstreetmap|open-meteo|Failed to load resource/i.test(m.text())) errors.push(m.text())
   })
 }
 
@@ -65,6 +65,7 @@ test('map page shows markers', async ({ page }) => {
   await expect(page.locator('.leaflet-container')).toBeVisible()
   await expect(page.locator('.leaflet-marker-icon').first()).toBeVisible({ timeout: 15_000 })
   await expect(page.locator('.leaflet-control-attribution')).toContainText('OpenStreetMap')
+  await expect(page.locator('img.leaflet-tile-loaded').first()).toBeVisible({ timeout: 15_000 })
 })
 
 test('planner builds a plan, reorders with buttons and persists', async ({ page }) => {
