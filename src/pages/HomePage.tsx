@@ -1,14 +1,10 @@
+import { lazy, Suspense } from 'react'
 import { Seo } from '../components/Seo'
 import { PLACES } from '../data/places'
-import { FeaturedCarousel } from '../features/home/FeaturedCarousel'
-import { FoodMenu } from '../features/home/FoodMenu'
-import { GuideTeaser } from '../features/home/GuideTeaser'
 import { Hero } from '../features/home/Hero'
-import { InterestMosaic } from '../features/home/InterestMosaic'
-import { MapTeaser } from '../features/home/MapTeaser'
-import { PresetPlans } from '../features/home/PresetPlans'
-import { Stories } from '../features/home/Stories'
-import { WeatherNudge } from '../features/home/WeatherNudge'
+
+// Sections under the hero load as a separate chunk, requested when the home page first renders.
+const BelowFold = lazy(() => import('../features/home/BelowFold'))
 
 export default function HomePage() {
   return (
@@ -30,14 +26,9 @@ export default function HomePage() {
         }}
       />
       <Hero />
-      <InterestMosaic />
-      <FeaturedCarousel />
-      <Stories />
-      <FoodMenu />
-      <WeatherNudge />
-      <PresetPlans />
-      <MapTeaser />
-      <GuideTeaser />
+      <Suspense fallback={<div className="min-h-[100svh]" aria-hidden="true" />}>
+        <BelowFold />
+      </Suspense>
     </>
   )
 }

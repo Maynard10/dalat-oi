@@ -32,7 +32,7 @@ export function FoodMenu() {
           </Reveal>
           <ul className="mt-10 border-t border-line" role="tablist" aria-label={t.pick('Món ăn', 'Dishes')}>
             {dishes.map((d, i) => (
-              <li key={d.sub} className="border-b border-line">
+              <li key={d.sub} className="border-b border-line" role="presentation">
                 <button
                   type="button"
                   role="tab"

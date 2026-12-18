@@ -31,12 +31,13 @@ const SCHEMA_TYPE: Record<Place['category'], string> = {
 
 function Fact({ icon: Icon, label, children }: { icon: typeof Clock; label: string; children: React.ReactNode }) {
   return (
-    <div className="flex gap-3 py-3">
-      <Icon className="mt-0.5 h-5 w-5 shrink-0 text-pine dark:text-sage" strokeWidth={1.6} aria-hidden="true" />
-      <div>
-        <dt className="text-sm text-muted">{label}</dt>
-        <dd className="mt-0.5">{children}</dd>
-      </div>
+    // dt/dd must be direct children of the group div inside <dl>; the icon lives inside dt.
+    <div className="relative py-3 pl-8">
+      <dt className="text-sm text-muted">
+        <Icon className="absolute left-0 top-3.5 h-5 w-5 text-pine dark:text-sage" strokeWidth={1.6} aria-hidden="true" />
+        {label}
+      </dt>
+      <dd className="mt-0.5">{children}</dd>
     </div>
   )
 }

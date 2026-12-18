@@ -55,13 +55,16 @@ export function Hero() {
         <motion.p {...rise(0.1)} className="mb-5">
           <LiveWeather />
         </motion.p>
-        <motion.h1
-          {...rise(0.2)}
-          id="hero-title"
-          className="font-display text-[clamp(4rem,15vw,11.5rem)] font-[420] leading-[0.86] tracking-[-0.035em] text-cream"
-        >
-          {t('hero.title')}
-        </motion.h1>
+        {/* The title is the LCP element: it slides up inside a mask but never fades, so it paints on the first frame. */}
+        <div className="overflow-hidden pb-[0.06em]">
+          <motion.h1
+            {...(reduce ? {} : { initial: { y: '0.4em' }, animate: { y: 0 }, transition: { duration: 1.1, delay: 0.1, ease: [0.22, 1, 0.36, 1] as const } })}
+            id="hero-title"
+            className="font-display text-[clamp(4rem,15vw,11.5rem)] font-[420] leading-[0.86] tracking-[-0.035em] text-cream"
+          >
+            {t('hero.title')}
+          </motion.h1>
+        </div>
         <motion.p {...rise(0.45)} className="mt-6 max-w-xl font-display text-xl leading-snug text-cream/90 md:text-[1.75rem]">
           {t('hero.line1')}
           <br />
