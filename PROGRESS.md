@@ -33,6 +33,10 @@ Lint, build, Vitest và E2E vì vậy chạy trên GitHub Actions (Ubuntu). Ở 
 
 ## Còn lại / hạn chế
 
+- Lighthouse (đo 19/12/2026 trên bản live, Lighthouse 12, workflow `lighthouse.yml`):
+  - Desktop: Performance 99–99, Accessibility 100, Best Practices 100, SEO 100 (4 trang).
+  - Mobile: Performance 76–82, Accessibility 100, Best Practices 100, SEO 100.
+  - Mobile chưa đạt 90 vì bundle JS chính ~245 kB gzip (React, Motion, Router và dữ liệu 119 địa điểm) phải tải xong mới hiển thị. Hướng cải thiện: prerender HTML hiển thị được (SSR), tách dữ liệu chi tiết địa điểm ra file JSON tải theo trang.
 - Ảnh thật mới có cho một phần địa điểm, chủ yếu điểm tham quan.
   - Quán ăn và cà phê phần lớn chưa có ảnh Commons đúng địa điểm, nên dùng ảnh minh họa món ăn (có ghi rõ) hoặc bìa postcard.
 - Chưa có điểm đánh giá: không tìm được nguồn cho phép tái sử dụng.
