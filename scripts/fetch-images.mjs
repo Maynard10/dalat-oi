@@ -15,7 +15,8 @@ const OUT = path.join(ROOT, 'public', 'images')
 const CREDITS = path.join(ROOT, 'src', 'data', 'image-credits.json')
 const WIDTHS = [480, 960, 1600]
 const UA = { 'User-Agent': 'dalat-oi/1.0 (travel guide; image credits)' }
-const OK_LICENSE = /^(CC0|Public domain|CC BY(-SA)? [0-9.]+|CC BY(-SA)?)$/i
+// Ported CC licences (e.g. "CC BY-SA 3.0 nl") grant the same rights as the unported ones.
+const OK_LICENSE = /^(CC0|Public domain|CC BY(-SA)? [0-9.]+( [a-z]{2})?|CC BY(-SA)?)$/i
 
 const manifest = JSON.parse(await fs.readFile(path.join(ROOT, 'scripts', 'images.manifest.json'), 'utf8'))
 const jobs = Object.entries(manifest).map(([key, v]) => ({ key, ...v }))
@@ -45,7 +46,7 @@ for (const j of jobs) if (credits[j.key]?.file === j.file) Object.assign(credits
 const todo = jobs.filter((j) => credits[j.key]?.file !== j.file)
 console.log(`${jobs.length} images, ${todo.length} to fetch`)
 
-const infos = new Map((await fileInfo(todo.map((j) => j.file), 2400)).map((i) => [i.title, i]))
+const infos = new Map((await fileInfo(todo.map((j) => j.file), 1280)).map((i) => [i.title, i]))
 
 for (const job of todo) {
   const info = infos.get(job.file) ?? infos.get(job.file.replace(/_/g, ' '))
