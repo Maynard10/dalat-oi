@@ -94,7 +94,7 @@ export default function RandomPage() {
     <div className="container-page pb-10 pt-24 md:pt-32">
       <Seo title="Hôm nay đi đâu ở Đà Lạt?" description="Không biết đi đâu? Chọn ngẫu nhiên một quán ăn, quán cà phê hay điểm vui chơi ở Đà Lạt chỉ với một lần bấm." />
       <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-        <div className="lg:col-span-5">
+        <div className="min-w-0 lg:col-span-5">
           <h1 className="text-[clamp(2.75rem,7vw,5.5rem)] leading-[0.95]">{t.pick('Hôm nay đi đâu?', 'Where to today?')}</h1>
           <p className="mt-5 max-w-md text-lg text-muted">{t.pick('Phân vân quá thì để may mắn quyết định. Chọn kiểu bạn muốn rồi bấm nút.', 'Can’t decide? Pick a mood and let luck choose.')}</p>
           <div className="mt-8 flex flex-wrap gap-2" role="radiogroup" aria-label={t.pick('Bạn muốn', 'You want to')}>
@@ -123,7 +123,7 @@ export default function RandomPage() {
           {emptyNear && <p className="mt-3 text-sm text-accent-ink">{t.pick('Không có địa điểm nào trong 5 km quanh bạn. Bạn đang ở Đà Lạt chứ?', 'Nothing within 5 km. Are you in Đà Lạt?')}</p>}
         </div>
 
-        <div className="lg:col-span-6 lg:col-start-7" aria-live="polite" aria-atomic="true">
+        <div className="min-w-0 lg:col-span-6 lg:col-start-7" aria-live="polite" aria-atomic="true">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-surface sm:aspect-[4/3] lg:aspect-[4/5]">
             <AnimatePresence mode="popLayout">
               {shown ? (

@@ -58,7 +58,7 @@ export default function ExplorePage() {
       />
       <header className="grid gap-6 md:grid-cols-12 md:items-end">
         <h1 className="text-[clamp(2.5rem,6vw,4.5rem)] leading-[1] md:col-span-6">{heading}</h1>
-        <div className="md:col-span-6">
+        <div className="min-w-0 md:col-span-6">
           <SearchBox
             value={f.q}
             onChange={(q) => set({ q })}
@@ -120,7 +120,7 @@ export default function ExplorePage() {
           </div>
         </aside>
 
-        <section className="lg:col-span-9" aria-label={t.pick('Kết quả', 'Results')}>
+        <section className="min-w-0 lg:col-span-9" aria-label={t.pick('Kết quả', 'Results')}>
           {results.length === 0 ? (
             <div className="rounded-[1.5rem] bg-surface px-6 py-16 text-center">
               <p className="font-display text-3xl">{t.pick('Chưa có nơi nào khớp', 'Nothing matches yet')}</p>

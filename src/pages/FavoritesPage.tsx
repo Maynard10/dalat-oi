@@ -30,7 +30,7 @@ export default function FavoritesPage() {
       </header>
 
       <div className="mt-10 grid gap-10 lg:grid-cols-12">
-        <aside className="lg:col-span-3">
+        <aside className="min-w-0 lg:col-span-3">
           <ul className="flex gap-2 overflow-x-auto no-scrollbar lg:flex-col lg:overflow-visible" role="tablist" aria-label={t.pick('Bộ sưu tập', 'Collections')}>
             {collections.map((c) => (
               <li key={c.id} className="shrink-0">
@@ -80,7 +80,7 @@ export default function FavoritesPage() {
           </form>
         </aside>
 
-        <section className="lg:col-span-9" aria-live="polite">
+        <section className="min-w-0 lg:col-span-9" aria-live="polite">
           {col && (
             <div className="mb-6 flex flex-wrap items-center gap-3">
               <h2 className="text-[clamp(1.75rem,3vw,2.5rem)] leading-tight">{name(col)}</h2>

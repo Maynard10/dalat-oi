@@ -17,7 +17,7 @@ export default function GuidePage() {
     <div className="container-page pb-10 pt-24 md:pt-32">
       <Seo title="Cẩm nang du lịch Đà Lạt" description="Kinh nghiệm du lịch Đà Lạt: thời điểm nên đi, di chuyển, trang phục, an toàn và công cụ tính chi phí chuyến đi." />
       <div className="grid gap-12 lg:grid-cols-12">
-        <header className="lg:col-span-4">
+        <header className="min-w-0 lg:col-span-4">
           <div className="lg:sticky lg:top-28">
             <h1 className="text-[clamp(2.5rem,6vw,4.5rem)] leading-[1]">{t.pick('Cẩm nang', 'Travel guide')}</h1>
             <p className="mt-4 text-lg text-muted">{t.pick('Những điều nên biết trước khi lên đường.', 'What to know before you go.')}</p>

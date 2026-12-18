@@ -74,6 +74,8 @@ test('planner builds a plan, reorders with buttons and persists', async ({ page 
   await expect(list).toBeVisible({ timeout: 10_000 })
   const items = list.locator(':scope > div > li')
   expect(await items.count()).toBeGreaterThanOrEqual(4)
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+  expect(overflow, 'planner overflows horizontally').toBeLessThanOrEqual(0)
   const second = (await items.nth(1).locator('a.font-display').textContent())?.trim()
   await items.nth(1).getByRole('button', { name: /Tùy chọn cho/ }).click()
   await page.getByRole('button', { name: 'Lên trước' }).click()

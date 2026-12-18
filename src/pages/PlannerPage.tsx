@@ -126,13 +126,13 @@ export default function PlannerPage() {
       </header>
 
       <div className="mt-12 grid gap-12 lg:grid-cols-12">
-        <section className="lg:col-span-4" aria-label={t.pick('Tùy chọn', 'Options')}>
+        <section className="min-w-0 lg:col-span-4" aria-label={t.pick('Tùy chọn', 'Options')}>
           <div className="rounded-[1.5rem] bg-surface p-5 md:p-6 lg:sticky lg:top-28">
             <PlannerForm o={opts} set={(p) => setOpts((o) => ({ ...o, ...p }))} onBuild={() => build()} building={building} />
           </div>
         </section>
 
-        <section id="plan-result" className="scroll-mt-24 lg:col-span-8" aria-live="polite">
+        <section id="plan-result" className="min-w-0 scroll-mt-24 lg:col-span-8" aria-live="polite">
           <AnimatePresence mode="wait">
             {building ? (
               <motion.div key="building" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="space-y-3" aria-busy="true">

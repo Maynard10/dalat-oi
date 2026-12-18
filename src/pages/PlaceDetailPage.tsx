@@ -142,7 +142,7 @@ export default function PlaceDetailPage() {
       </div>
 
       <div className="container-page mt-10 grid gap-12 lg:grid-cols-12">
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <p className="text-muted">
             {t.lang === 'en' ? cat.en : cat.vi}
             {place.subcategories.length > 0 && `, ${place.subcategories.slice(0, 3).map((s) => subLabel(s, t.lang).toLowerCase()).join(', ')}`}
@@ -167,7 +167,7 @@ export default function PlaceDetailPage() {
           <Bullets title={t.pick('Những điều cần lưu ý', 'Good to know')} items={place.notes} />
         </div>
 
-        <aside className="lg:col-span-4 lg:col-start-9">
+        <aside className="min-w-0 lg:col-span-4 lg:col-start-9">
           <div className="lg:sticky lg:top-28">
             <dl className="divide-y divide-line rounded-[1.25rem] bg-surface px-5 py-2">
               <Fact icon={MapPin} label={t.pick('Địa chỉ', 'Address')}>
