@@ -72,6 +72,13 @@
 }
 
 @layer base {
+  /* Implicit grid columns size to content (min-content) and can push the page wider than the
+     viewport on phones. Default every grid to one shrinkable column; responsive grid-cols-*
+     utilities (utilities layer) still override this. */
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   html {
     -webkit-text-size-adjust: 100%;
     text-rendering: optimizeLegibility;

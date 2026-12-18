@@ -80,16 +80,16 @@ export default function CreditsPage() {
           'All photos come from Wikimedia Commons under CC0, public domain, CC BY or CC BY-SA, re-encoded as WebP. Photos marked “illustrative” show a dish or mood, not the specific venue.',
         )}
       </p>
-      <ul className="mt-8 grid gap-x-8 gap-y-3 text-sm md:grid-cols-2">
+      <ul className="mt-8 grid grid-cols-1 gap-x-8 gap-y-3 text-sm md:grid-cols-2">
         {credits.map(([key, c]) => (
-          <li key={key} className="flex gap-3 border-b border-line pb-3">
+          <li key={key} className="flex min-w-0 gap-3 border-b border-line pb-3">
             <img src={c.blur} alt="" className="h-12 w-16 shrink-0 rounded object-cover" aria-hidden="true" />
             <div className="min-w-0">
               <p className="truncate font-medium">
                 {c.alt}
                 {c.illustrative && <span className="ml-2 text-xs font-normal text-muted">({t('common.illustrative')})</span>}
               </p>
-              <p className="text-muted">
+              <p className="text-muted [overflow-wrap:anywhere]">
                 {c.credit}, {c.license},{' '}
                 <a className="underline" href={c.sourceUrl} target="_blank" rel="noopener noreferrer">
                   {t.pick('nguồn', 'source')}
