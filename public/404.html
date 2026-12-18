@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <title>Đà Lạt Ơi!</title>
+    <meta name="robots" content="noindex" />
+    <script>
+      // GitHub Pages SPA fallback: remember the requested URL, then load the app shell.
+      // The app restores it with history.replaceState before routing (see src/App.tsx).
+      var base = '/dalat-oi/'
+      var l = window.location
+      if (l.pathname.indexOf(base) === 0) {
+        sessionStorage.setItem('dalatoi:redirect', l.pathname + l.search + l.hash)
+        l.replace(base)
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

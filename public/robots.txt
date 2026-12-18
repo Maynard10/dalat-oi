@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maynard10.github.io/dalat-oi/sitemap.xml

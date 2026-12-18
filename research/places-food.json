@@ -1,0 +1,2801 @@
+[
+  {
+    "name": "Bánh căn Lệ",
+    "nameEn": "Banh Can Le",
+    "category": "food",
+    "subcategories": [
+      "banh-can",
+      "an-sang",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán bánh căn lâu năm trong hẻm Yersin, bán theo hai khung sáng và chiều muộn.",
+    "shortDescriptionEn": "Long-running banh can stall in an alley off Yersin Street, open mornings and late afternoons.",
+    "description": "Bánh căn Lệ là một trong những địa chỉ bánh căn được các trang du lịch nhắc tới nhiều nhất ở Đà Lạt. Bánh đổ khuôn đất nóng, ăn kèm xíu mại, mỡ hành và nước mắm pha. Quán nằm sâu trong hẻm nên nên đi bộ hoặc xe máy vào.",
+    "address": "27/44 Yersin, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9422961,
+    "lng": 108.4505655,
+    "coordSource": "osm:node/7147596488",
+    "priceMin": 30000,
+    "priceMax": 40000,
+    "priceNote": "30.000–40.000đ/phần (VinWonders 07/2025); Vietnam Airlines ghi 10.000–30.000đ/suất",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "07:00–10:30 và 15:30–18:00 (VinWonders)",
+    "highlights": [
+      "Bánh căn nóng đổ khuôn đất",
+      "Chén xíu mại chấm kèm"
+    ],
+    "mustTry": [
+      "Bánh căn trứng",
+      "Bánh căn xíu mại"
+    ],
+    "bestTime": "Sáng sớm hoặc chiều muộn",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 40,
+    "pros": [
+      "Món ăn đặc trưng địa phương",
+      "Giá bình dân"
+    ],
+    "notes": [
+      "Đóng cửa giữa trưa",
+      "Quán trong hẻm, ít chỗ đỗ xe"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh căn",
+      "ăn sáng",
+      "đặc sản"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – 12 quán bánh căn Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+      },
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn ngon Đà Lạt (01/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+      },
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh căn Nhà Chung",
+    "nameEn": "Banh Can Nha Chung",
+    "category": "food",
+    "subcategories": [
+      "banh-can",
+      "dia-phuong"
+    ],
+    "shortDescription": "Hàng bánh căn quen thuộc trên đường Nhà Chung, gần khu nhà thờ Con Gà.",
+    "shortDescriptionEn": "Well-known banh can spot on Nha Chung Street near the Cathedral area.",
+    "description": "Quán bánh căn nhỏ trên con dốc Nhà Chung, được nhiều bài hướng dẫn ẩm thực Đà Lạt giới thiệu. Bánh nướng tại chỗ, phục vụ cùng nước chấm và xíu mại. Trên đường Nhà Chung có hai hàng bánh căn (số 1 và số 13), thông tin dưới đây theo quán số 1.",
+    "address": "1 Nhà Chung, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9364526,
+    "lng": 108.438458,
+    "coordSource": "osm:node/6152463985",
+    "priceMin": 10000,
+    "priceMax": 35000,
+    "priceNote": "10.000–35.000đ (VinWonders 07/2025)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "09:00–20:00 theo VinWonders; OSM ghi 06:00–10:00, nên kiểm tra trước",
+    "highlights": [
+      "Ăn bánh căn nóng giữa phố cũ",
+      "Gần nhà thờ Chánh tòa"
+    ],
+    "mustTry": [
+      "Bánh căn trứng cút",
+      "Bánh căn xíu mại"
+    ],
+    "bestTime": "Buổi sáng hoặc chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 40,
+    "pros": [
+      "Vị trí trung tâm",
+      "Giá rẻ"
+    ],
+    "notes": [
+      "Giờ mở cửa giữa các nguồn chưa thống nhất",
+      "Đường dốc, khó đỗ ô tô"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh căn",
+      "phố cũ"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – 12 quán bánh căn Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+      },
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh căn Tăng Bạt Hổ",
+    "nameEn": "Banh Can on Tang Bat Ho",
+    "category": "food",
+    "subcategories": [
+      "banh-can",
+      "an-khuya",
+      "an-vat"
+    ],
+    "shortDescription": "Hàng bánh căn trên phố ăn vặt Tăng Bạt Hổ, bán từ chiều tới khuya.",
+    "shortDescriptionEn": "Banh can stall on Tang Bat Ho snack street, open from afternoon until late.",
+    "description": "Nằm trên con phố Tăng Bạt Hổ sát chợ Đà Lạt, quán bánh căn này hợp để ghé sau khi dạo chợ đêm. Bánh nhỏ, giòn rìa, ăn cùng xíu mại nước và nước mắm. Cả con phố có nhiều hàng ăn vặt nên dễ kết hợp ăn thêm món khác.",
+    "address": "7 Tăng Bạt Hổ, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9439819,
+    "lng": 108.4351187,
+    "coordSource": "osm:node/7003724800",
+    "priceMin": 20000,
+    "priceMax": 25000,
+    "priceNote": "20.000–25.000đ (VinWonders 07/2025); Mia.vn ghi 20.000–30.000đ/đĩa",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "13:00–22:00 (VinWonders); Mia.vn (2023) ghi 20:00–01:00",
+    "highlights": [
+      "Gần chợ đêm",
+      "Bán tới tối muộn"
+    ],
+    "mustTry": [
+      "Bánh căn trứng",
+      "Xíu mại"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Tiện kết hợp dạo chợ đêm"
+    ],
+    "notes": [
+      "Giờ bán thay đổi theo nguồn"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh căn",
+      "phố ăn vặt",
+      "ăn khuya"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – 12 quán bánh căn Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn đêm Đà Lạt (09/2023)",
+        "url": "https://mia.vn/cam-nang-du-lich/danh-sach-cac-quan-an-dem-tai-da-lat-thom-ngon-nuc-tieng-1296"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh căn Gốc Cây Bơ",
+    "nameEn": "Banh Can Goc Cay Bo (Avocado Tree)",
+    "category": "food",
+    "subcategories": [
+      "banh-can",
+      "an-sang"
+    ],
+    "shortDescription": "Hàng bánh căn buổi sáng dưới gốc cây bơ trên đường Tăng Bạt Hổ.",
+    "shortDescriptionEn": "Morning banh can stall under an avocado tree on Tang Bat Ho Street.",
+    "description": "Quán lấy tên từ cây bơ ngay chỗ ngồi, là điểm ăn sáng bình dân của người địa phương và học sinh. Thực đơn gọn với bánh căn trứng, xíu mại và nước chấm. Chỉ bán buổi sáng nên nên đến sớm.",
+    "address": "56 Tăng Bạt Hổ, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9442737,
+    "lng": 108.4346081,
+    "coordSource": "osm:node/7147596490",
+    "priceMin": 20000,
+    "priceMax": 30000,
+    "priceNote": "20.000–30.000đ (VinWonders 07/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "06:00",
+      "close": "11:30"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Không khí ăn sáng kiểu địa phương"
+    ],
+    "mustTry": [
+      "Bánh căn trứng",
+      "Xíu mại"
+    ],
+    "bestTime": "Sáng sớm",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giá bình dân"
+    ],
+    "notes": [
+      "Chỉ bán buổi sáng",
+      "Chỗ ngồi nhỏ"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh căn",
+      "ăn sáng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – 12 quán bánh căn Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh căn Ngọc",
+    "nameEn": "Banh Can Ngoc",
+    "category": "food",
+    "subcategories": [
+      "banh-can",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán bánh căn trên đường 3 Tháng 4, mở cả ngày, tiện khi đi Đồi Robin hay hồ Tuyền Lâm.",
+    "shortDescriptionEn": "All-day banh can shop on 3 Thang 4 Road, handy on the way to Tuyen Lam Lake.",
+    "description": "Bánh căn Ngọc nằm trên trục đường 3 Tháng 4 hướng ra phía nam thành phố. Quán mở từ sáng tới tối nên thuận tiện cho khách đi tham quan về muộn. Bánh ăn kèm xíu mại và nước chấm như kiểu truyền thống.",
+    "address": "5 đường 3 Tháng 4, phường Xuân Hương, Đà Lạt",
+    "area": "south",
+    "lat": 11.9330424,
+    "lng": 108.445883,
+    "coordSource": "osm:node/6546427966",
+    "priceMin": 15000,
+    "priceMax": 35000,
+    "priceNote": "15.000–35.000đ (VinWonders 07/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Mở cả ngày"
+    ],
+    "mustTry": [
+      "Bánh căn trứng",
+      "Bánh căn xíu mại"
+    ],
+    "bestTime": "Trưa hoặc chiều",
+    "bestTimeTags": [
+      "noon",
+      "afternoon"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giờ mở cửa dài"
+    ],
+    "notes": [
+      "Nằm trên trục đường đông xe"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh căn"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – 12 quán bánh căn Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/12-quan-banh-can-da-lat-sieu-ngon/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh mì xíu mại Hồng",
+    "nameEn": "Hong Banh Mi Xiu Mai",
+    "category": "food",
+    "subcategories": [
+      "banh-mi-xiu-mai",
+      "an-sang",
+      "dia-phuong"
+    ],
+    "shortDescription": "Hàng bánh mì xíu mại trên đường Yersin, gần ga Đà Lạt.",
+    "shortDescriptionEn": "Pork meatball banh mi shop on Yersin Street, near Da Lat railway station.",
+    "description": "Bánh mì xíu mại là món ăn sáng quen thuộc của Đà Lạt: chén xíu mại nóng có nước dùng, chấm hoặc kẹp bánh mì. Quán Hồng trên đường Yersin được nhiều trang du lịch đưa vào danh sách ăn sáng. Quán bán cả buổi chiều.",
+    "address": "72 Yersin, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9417714,
+    "lng": 108.4519586,
+    "coordSource": "osm:node/7003724789",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": "06:00–12:00 và 14:30–18:00 (VinWonders)",
+    "highlights": [
+      "Chén xíu mại nóng hợp trời lạnh"
+    ],
+    "mustTry": [
+      "Bánh mì chấm xíu mại",
+      "Xíu mại trứng cút"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Gần ga Đà Lạt và hồ Xuân Hương"
+    ],
+    "notes": [
+      "Nghỉ giữa trưa"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh mì xíu mại",
+      "ăn sáng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn ngon Đà Lạt (01/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh mì xíu mại Bé Linh",
+    "nameEn": "Be Linh Banh Mi Xiu Mai",
+    "category": "food",
+    "subcategories": [
+      "banh-mi-xiu-mai",
+      "an-sang",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán bánh mì xíu mại trên đường Hoàng Diệu, bán từ sáng tới tối.",
+    "shortDescriptionEn": "Banh mi xiu mai shop on Hoang Dieu Street, open from morning to evening.",
+    "description": "Quán Bé Linh trên đường Hoàng Diệu phục vụ xíu mại trong chén nước dùng, ăn cùng bánh mì giòn. Theo các nguồn, quán có hai điểm bán gần nhau trên cùng con đường. Ngay bên cạnh là hàng bánh tráng nướng Dì Đinh.",
+    "address": "26 Hoàng Diệu, phường Cam Ly, Đà Lạt",
+    "area": "center",
+    "lat": 11.942854,
+    "lng": 108.4286629,
+    "coordSource": "osm:node/8113305933",
+    "priceMin": 12000,
+    "priceMax": 50000,
+    "priceNote": "12.000–50.000đ/suất (Vietnam Airlines; Mia.vn)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "06:00–21:00 theo Vietnam Airlines và Mia.vn; OSM ghi 06:00–10:00",
+    "highlights": [
+      "Có thể ăn cả buổi tối"
+    ],
+    "mustTry": [
+      "Bánh mì xíu mại",
+      "Xíu mại thêm trứng"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "evening"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giá rẻ",
+      "Gần nhiều quán ăn vặt khác"
+    ],
+    "notes": [
+      "OSM ghi số nhà 28; nguồn du lịch ghi 26 Hoàng Diệu"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh mì xíu mại",
+      "ăn sáng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      },
+      {
+        "title": "Mia.vn – Quán ăn đêm Đà Lạt (09/2023)",
+        "url": "https://mia.vn/cam-nang-du-lich/danh-sach-cac-quan-an-dem-tai-da-lat-thom-ngon-nuc-tieng-1296"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Lẩu gà lá é Tao Ngộ",
+    "nameEn": "Tao Ngo Chicken Hotpot with E Leaves",
+    "category": "food",
+    "subcategories": [
+      "lau-ga-la-e",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán lẩu gà lá é nổi tiếng trên đường 3 Tháng 4, hợp cho nhóm đi ăn tối.",
+    "shortDescriptionEn": "Well-known chicken hotpot with e leaves on 3 Thang 4 Road, good for group dinners.",
+    "description": "Lẩu gà lá é là món ăn gắn với những tối se lạnh ở Đà Lạt; lá é cho vị thơm hơi cay the. Tao Ngộ là cái tên xuất hiện trong hầu hết các bài gợi ý lẩu gà lá é. Quán rộng, thường đông vào buổi tối nên đi sớm hoặc gọi đặt bàn.",
+    "address": "Đường 3 Tháng 4 (số 5 theo VinWonders), phường Xuân Hương, Đà Lạt",
+    "area": "south",
+    "lat": 11.9329283,
+    "lng": 108.4459067,
+    "coordSource": "osm:node/6546427967",
+    "priceMin": 200000,
+    "priceMax": 400000,
+    "priceNote": "200.000–400.000đ/nồi (VinWonders 07/2025); VnExpress (2022) ghi khoảng 200.000đ nồi cho 2 người",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "21:00"
+    },
+    "hoursText": "07:00–21:00 (VinWonders)",
+    "highlights": [
+      "Nồi lẩu gà thả vườn với lá é",
+      "Không gian rộng cho nhóm"
+    ],
+    "mustTry": [
+      "Lẩu gà lá é",
+      "Gà nướng"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Món đặc trưng Đà Lạt",
+      "Phù hợp nhóm đông"
+    ],
+    "notes": [
+      "Giờ cao điểm thường phải chờ",
+      "Nguồn ghi số nhà khác nhau (5 hoặc 10Bis đường 3/4); quán có chi nhánh khác ở 99 Phù Đổng Thiên Vương"
+    ],
+    "suitableFor": [
+      "family",
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "lẩu gà lá é",
+      "ăn tối"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán lẩu gà lá é Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/bai-viet-du-lich/quan-lau-ga-la-e-da-lat-ngon-nhat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn ngon Đà Lạt (01/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+      },
+      {
+        "title": "VnExpress – Quán ăn cho ba ngày ở Đà Lạt (01/2022)",
+        "url": "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Lẩu gà lá é 668",
+    "nameEn": "668 Chicken Hotpot with E Leaves",
+    "category": "food",
+    "subcategories": [
+      "lau-ga-la-e"
+    ],
+    "shortDescription": "Quán lẩu gà lá é trên đường Chu Văn An, gần trung tâm.",
+    "shortDescriptionEn": "Chicken hotpot with e leaves on Chu Van An Street, close to the centre.",
+    "description": "Một lựa chọn lẩu gà lá é khác ngoài Tao Ngộ, nằm trên con đường nhỏ Chu Văn An phía nam hồ Xuân Hương. Quán phục vụ lẩu theo nồi cho nhóm 2–4 người. Phù hợp cho bữa tối sau khi dạo hồ.",
+    "address": "2B Chu Văn An, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9373061,
+    "lng": 108.4425493,
+    "coordSource": "osm:node/7235130526",
+    "priceMin": 200000,
+    "priceMax": 300000,
+    "priceNote": "200.000–300.000đ/nồi (VinWonders 07/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "10:00",
+      "close": "22:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Lẩu gà lá é theo nồi"
+    ],
+    "mustTry": [
+      "Lẩu gà lá é"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Gần hồ Xuân Hương"
+    ],
+    "notes": [
+      "Tọa độ lấy từ điểm OSM tên \"Lẩu gà lá\" trên đường Chu Văn An"
+    ],
+    "suitableFor": [
+      "family",
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "lẩu gà lá é"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán lẩu gà lá é Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/bai-viet-du-lich/quan-lau-ga-la-e-da-lat-ngon-nhat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Lẩu bò Quán Gỗ (Ba Toa)",
+    "nameEn": "Quan Go Beef Hotpot (Ba Toa)",
+    "category": "food",
+    "subcategories": [
+      "lau-bo",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán lẩu bò nhà gỗ cuối hẻm Hoàng Diệu, nổi tiếng với tên gọi lẩu bò Ba Toa.",
+    "shortDescriptionEn": "Wooden-house beef hotpot at the end of a Hoang Dieu alley, also known as Ba Toa.",
+    "description": "Quán Gỗ là quán lẩu bò lâu năm trong căn nhà gỗ cuối hẻm Hoàng Diệu. Nồi lẩu nhiều phần bò như gân, nạm, sách, ăn với rau cải và bún. Là điểm ăn tối quen thuộc trong nhiều bài gợi ý ẩm thực Đà Lạt.",
+    "address": "29/1 Hoàng Diệu, phường Cam Ly, Đà Lạt",
+    "area": "center",
+    "lat": 11.9413771,
+    "lng": 108.429478,
+    "coordSource": "osm:node/4375004390",
+    "priceMin": 200000,
+    "priceMax": null,
+    "priceNote": "Từ 200.000đ/nồi (VnExpress 2022)",
+    "isFree": false,
+    "hours": {
+      "open": "10:00",
+      "close": "22:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Không gian nhà gỗ",
+      "Nồi lẩu bò nhiều phần thịt"
+    ],
+    "mustTry": [
+      "Lẩu bò"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Hợp nhóm bạn và gia đình"
+    ],
+    "notes": [
+      "Quán trong hẻm, ô tô khó vào",
+      "Một số nguồn ghi địa chỉ 1/29 hoặc 1 Hoàng Diệu"
+    ],
+    "suitableFor": [
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "lẩu bò",
+      "ăn tối"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn ngon Đà Lạt (01/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+      },
+      {
+        "title": "VnExpress – Quán ăn cho ba ngày ở Đà Lạt (01/2022)",
+        "url": "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Quán Xưa Đà Lạt",
+    "nameEn": "Quan Xua Da Lat",
+    "category": "food",
+    "subcategories": [
+      "lau-bo",
+      "bbq"
+    ],
+    "shortDescription": "Quán chuyên bò với lẩu bò atiso và đồ nướng ngói, trong hẻm 427 Phan Đình Phùng.",
+    "shortDescriptionEn": "Beef-focused eatery with artichoke beef hotpot and tile-grilled dishes off Phan Dinh Phung.",
+    "description": "Quán Xưa phục vụ các món bò, nổi bật là bò nướng và lẩu bò nấu bông atiso – loại hoa đặc sản Đà Lạt. Đồ nướng có hai kiểu nướng ngói và nướng lò. Thực đơn còn có hải sản và món xào cho nhóm đông.",
+    "address": "427/3 Phan Đình Phùng, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9517682,
+    "lng": 108.4323985,
+    "coordSource": "osm:node/7749957985",
+    "priceMin": 20000,
+    "priceMax": 200000,
+    "priceNote": "20.000–200.000đ/món; lẩu bò atiso khoảng 200.000đ (Mia.vn 06/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "11:30",
+      "close": "23:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Lẩu bò nấu bông atiso",
+      "Bò nướng ngói"
+    ],
+    "mustTry": [
+      "Lẩu bò atiso",
+      "Bò nướng"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Mở tới khuya",
+      "Thực đơn nhiều món"
+    ],
+    "notes": [
+      "Đánh giá trên mạng khá trái chiều về phục vụ"
+    ],
+    "suitableFor": [
+      "friends",
+      "family"
+    ],
+    "tags": [
+      "lẩu bò",
+      "nướng",
+      "atiso"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán Xưa Đà Lạt (06/2025)",
+        "url": "https://mia.vn/cam-nang-du-lich/troi-mua-roi-minh-cung-ghe-quan-xua-da-lat-nham-nhi-vai-mon-lau-nuong-thoi-1448"
+      },
+      {
+        "title": "VinWonders – Quán nướng Đà Lạt (12/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-nuong-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh tráng nướng Dì Đinh",
+    "nameEn": "Di Dinh Grilled Rice Paper",
+    "category": "food",
+    "subcategories": [
+      "banh-trang-nuong",
+      "an-vat"
+    ],
+    "shortDescription": "Hàng bánh tráng nướng lâu năm trên đường Hoàng Diệu, bán buổi chiều.",
+    "shortDescriptionEn": "Long-standing grilled rice paper stall on Hoang Dieu Street, open in the afternoon.",
+    "description": "Bánh tráng nướng – thường được gọi vui là \"pizza Đà Lạt” – là món ăn vặt nổi bật của thành phố. Hàng Dì Đinh trên đường Hoàng Diệu có mặt trong nhiều danh sách gợi ý, bánh nướng trên than với trứng, hành và các loại topping. Chỉ bán buổi chiều.",
+    "address": "26 Hoàng Diệu, phường Cam Ly, Đà Lạt",
+    "area": "center",
+    "lat": 11.9428534,
+    "lng": 108.4286453,
+    "coordSource": "osm:node/7147596485",
+    "priceMin": 5000,
+    "priceMax": 18000,
+    "priceNote": "5.000–18.000đ/cái (Mia.vn 08/2026)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "14:00–18:30 (Mia.vn 2026); VinWonders ghi 14:00–19:00",
+    "highlights": [
+      "Bánh nướng trên bếp than"
+    ],
+    "mustTry": [
+      "Bánh tráng nướng trứng"
+    ],
+    "bestTime": "Buổi chiều",
+    "bestTimeTags": [
+      "afternoon"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giá rẻ"
+    ],
+    "notes": [
+      "Nghỉ sớm trước tối"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh tráng nướng",
+      "ăn vặt"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán bánh tráng nướng Đà Lạt (08/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-dia-chi-10-quan-ban-banh-trang-nuong-ngon-xuat-sac-giua-long-da-lat-1283"
+      },
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn ngon Đà Lạt (01/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh tráng nướng 112 Nguyễn Văn Trỗi",
+    "nameEn": "Banh Trang Nuong 112",
+    "category": "food",
+    "subcategories": [
+      "banh-trang-nuong",
+      "an-vat",
+      "an-khuya"
+    ],
+    "shortDescription": "Quán bánh tráng nướng đông khách trên đường Nguyễn Văn Trỗi, mở từ trưa tới tối muộn.",
+    "shortDescriptionEn": "Busy grilled rice paper shop on Nguyen Van Troi Street, open from midday to late evening.",
+    "description": "Quán bánh tráng nướng 112 có thực đơn nhiều loại nhân như trứng, khô bò, phô mai. Quán mở dài nên tiện ghé buổi tối sau khi đi chợ đêm. Có bán thêm sữa đậu nành nóng.",
+    "address": "112 Nguyễn Văn Trỗi, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9486181,
+    "lng": 108.4372985,
+    "coordSource": "osm:node/7147596486",
+    "priceMin": 10000,
+    "priceMax": 50000,
+    "priceNote": "10.000–50.000đ (Mia.vn 08/2026)",
+    "isFree": false,
+    "hours": {
+      "open": "12:30",
+      "close": "23:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Nhiều loại topping",
+      "Mở tới 23h"
+    ],
+    "mustTry": [
+      "Bánh tráng nướng đặc biệt"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giờ mở cửa dài"
+    ],
+    "notes": [
+      "Buổi tối đông, có thể phải chờ"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh tráng nướng",
+      "ăn vặt"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán bánh tráng nướng Đà Lạt (08/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-dia-chi-10-quan-ban-banh-trang-nuong-ngon-xuat-sac-giua-long-da-lat-1283"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh tráng nướng Bà Khùng",
+    "nameEn": "Ba Khung Grilled Rice Paper",
+    "category": "food",
+    "subcategories": [
+      "banh-trang-nuong",
+      "an-vat"
+    ],
+    "shortDescription": "Hàng bánh tráng nướng giá rẻ trên đường Nguyễn Văn Trỗi, bán chiều tối.",
+    "shortDescriptionEn": "Budget grilled rice paper stall on Nguyen Van Troi Street, open late afternoon.",
+    "description": "Hàng bánh tráng nướng số 61 Nguyễn Văn Trỗi, quen gọi là Bà Khùng, được nhắc tới vì giá mềm và bánh giòn. Quán bán trong khung chiều tối nên hợp làm món ăn vặt trước bữa tối.",
+    "address": "61 Nguyễn Văn Trỗi, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9462815,
+    "lng": 108.4357833,
+    "coordSource": "osm:node/7147596385",
+    "priceMin": 5000,
+    "priceMax": 11000,
+    "priceNote": "5.000–11.000đ/cái (Mia.vn 08/2026)",
+    "isFree": false,
+    "hours": {
+      "open": "16:00",
+      "close": "20:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Giá rất mềm"
+    ],
+    "mustTry": [
+      "Bánh tráng nướng trứng"
+    ],
+    "bestTime": "Chiều tối",
+    "bestTimeTags": [
+      "afternoon",
+      "evening"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giá rẻ",
+      "Gần chợ Đà Lạt"
+    ],
+    "notes": [
+      "Bán trong khung giờ ngắn"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh tráng nướng",
+      "ăn vặt"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán bánh tráng nướng Đà Lạt (08/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-dia-chi-10-quan-ban-banh-trang-nuong-ngon-xuat-sac-giua-long-da-lat-1283"
+      },
+      {
+        "title": "VinWonders – Đà Lạt về đêm (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/da-lat-ve-dem/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Nem nướng Hùng Vân",
+    "nameEn": "Hung Van Grilled Pork Rolls",
+    "category": "food",
+    "subcategories": [
+      "nem-nuong",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán nem nướng cuốn trên đường Bùi Thị Xuân, mở trưa tới tối.",
+    "shortDescriptionEn": "Nem nuong (grilled pork roll) eatery on Bui Thi Xuan Street, open lunch to evening.",
+    "description": "Nem nướng Đà Lạt ăn cuốn cùng bánh tráng, rau sống, chả ram và nước chấm sệt đặc trưng. Quán Hùng Vân trên đường Bùi Thị Xuân là một trong các quán được liệt kê trong danh sách nem nướng của Mia.vn.",
+    "address": "150 Bùi Thị Xuân, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9487509,
+    "lng": 108.439231,
+    "coordSource": "osm:node/4746016823",
+    "priceMin": 35000,
+    "priceMax": null,
+    "priceNote": "Khoảng 35.000đ/phần (Mia.vn 02/2026)",
+    "isFree": false,
+    "hours": {
+      "open": "11:00",
+      "close": "21:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Nem nướng cuốn rau và chả ram"
+    ],
+    "mustTry": [
+      "Nem nướng",
+      "Chả ram"
+    ],
+    "bestTime": "Trưa hoặc tối",
+    "bestTimeTags": [
+      "noon",
+      "evening"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Giá hợp lý"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nem nướng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán nem nướng ngon Đà Lạt (02/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/fan-cha-ram-nem-nuong-nhat-dinh-khong-duoc-bo-qua-top4-quan-ngon-tuyet-dinh-tai-da-lat-1308"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Nem nướng Bà Hùng (KQH Hoàng Văn Thụ)",
+    "nameEn": "Ba Hung Grilled Pork Rolls (Hoang Van Thu branch)",
+    "category": "food",
+    "subcategories": [
+      "nem-nuong",
+      "dia-phuong"
+    ],
+    "shortDescription": "Chi nhánh của thương hiệu nem nướng Bà Hùng trong khu quy hoạch Hoàng Văn Thụ.",
+    "shortDescriptionEn": "Branch of the well-known Ba Hung nem nuong brand in the Hoang Van Thu residential area.",
+    "description": "Bà Hùng là thương hiệu nem nướng lâu năm của Đà Lạt với nhiều chi nhánh. Điểm bán trong khu quy hoạch Hoàng Văn Thụ là một trong các chi nhánh được Mia.vn liệt kê. Phần nem ăn kèm bánh tráng, rau, chả ram và nước chấm nhà làm.",
+    "address": "D51–D52 Khu quy hoạch Hoàng Văn Thụ, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9377116,
+    "lng": 108.4292047,
+    "coordSource": "osm:node/6296990085",
+    "priceMin": 45000,
+    "priceMax": 55000,
+    "priceNote": "Khoảng 45.000đ/phần (VinWonders 07/2025); khách đánh giá ghi 55.000đ/suất (Mytour)",
+    "isFree": false,
+    "hours": {
+      "open": "09:30",
+      "close": "21:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Thương hiệu nem nướng lâu năm"
+    ],
+    "mustTry": [
+      "Nem nướng",
+      "Chả ram"
+    ],
+    "bestTime": "Trưa hoặc tối",
+    "bestTimeTags": [
+      "noon",
+      "evening"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Nhiều chi nhánh"
+    ],
+    "notes": [
+      "Các chi nhánh khác: 328 Phan Đình Phùng và 3A Trần Hưng Đạo (Mia.vn)"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nem nướng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán nem nướng ngon Đà Lạt (02/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/fan-cha-ram-nem-nuong-nhat-dinh-khong-duoc-bo-qua-top4-quan-ngon-tuyet-dinh-tai-da-lat-1308"
+      },
+      {
+        "title": "Mytour – Top quán nem nướng Đà Lạt (cập nhật 12/2026)",
+        "url": "https://mytour.vn/vi/blog/bai-viet/bat-mi-top-5-quan-nem-nuong-chuan-vi-da-lat-mytour.html"
+      },
+      {
+        "title": "VinWonders – Ăn đêm Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/an-dem-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Nem nướng Dũng Lộc",
+    "nameEn": "Dung Loc Grilled Pork Rolls",
+    "category": "food",
+    "subcategories": [
+      "nem-nuong",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán nem nướng trong khu quy hoạch Hoàng Văn Thụ, được nhiều bài gợi ý nhắc tới.",
+    "shortDescriptionEn": "Nem nuong eatery in the Hoang Van Thu residential area, featured in several food guides.",
+    "description": "Nem nướng Dũng Lộc nằm cạnh chi nhánh Bà Hùng trong khu quy hoạch Hoàng Văn Thụ, tiện để so sánh hai phong cách nem. Phần ăn gồm nem nướng, chả ram, rau sống và nước chấm đặc.",
+    "address": "B29 Khu quy hoạch Hoàng Văn Thụ, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9377561,
+    "lng": 108.429015,
+    "coordSource": "osm:node/5336513521",
+    "priceMin": 50000,
+    "priceMax": 55000,
+    "priceNote": "Khách đánh giá ghi 50.000–55.000đ/phần (Mytour, 2024)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Nem nướng cuốn kiểu Đà Lạt"
+    ],
+    "mustTry": [
+      "Nem nướng"
+    ],
+    "bestTime": "Trưa hoặc tối",
+    "bestTimeTags": [
+      "noon",
+      "evening"
+    ],
+    "durationMin": 45,
+    "pros": [],
+    "notes": [
+      "Chưa có nguồn công bố giờ mở cửa chính thức"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nem nướng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mytour – Top quán nem nướng Đà Lạt (cập nhật 12/2026)",
+        "url": "https://mytour.vn/vi/blog/bai-viet/bat-mi-top-5-quan-nem-nuong-chuan-vi-da-lat-mytour.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Quán nướng Cu Đức",
+    "nameEn": "Cu Duc Grill",
+    "category": "food",
+    "subcategories": [
+      "bbq"
+    ],
+    "shortDescription": "Quán nướng ngói trên đường Nguyễn Lương Bằng, phục vụ từ trưa tới tối muộn.",
+    "shortDescriptionEn": "Tile-grill BBQ eatery on Nguyen Luong Bang Street, open from late morning till late evening.",
+    "description": "Cu Đức là quán nướng ngói quen thuộc với các món ba chỉ, sườn, tôm, cá nướng. Kiểu nướng trên miếng ngói đất giữ thịt không bị cháy khét, hợp tiết trời lạnh. Đánh giá về vệ sinh và phục vụ khá trái chiều nên tùy kỳ vọng.",
+    "address": "6A Nguyễn Lương Bằng, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.951291,
+    "lng": 108.4356167,
+    "coordSource": "osm:node/5811549953",
+    "priceMin": 100000,
+    "priceMax": 220000,
+    "priceNote": "100.000–220.000đ (VinWonders 12/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "10:00",
+      "close": "22:30"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Nướng trên ngói đất"
+    ],
+    "mustTry": [
+      "Ba chỉ nướng",
+      "Sườn nướng"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Hợp nhóm bạn"
+    ],
+    "notes": [
+      "Giờ cao điểm đông, ồn"
+    ],
+    "suitableFor": [
+      "friends",
+      "family"
+    ],
+    "tags": [
+      "nướng ngói",
+      "BBQ"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán nướng Đà Lạt (12/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-nuong-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Quán nướng số 1 (BBQ No 1)",
+    "nameEn": "BBQ No 1",
+    "category": "food",
+    "subcategories": [
+      "bbq",
+      "an-khuya"
+    ],
+    "shortDescription": "Quán nướng cuối hẻm số 1 Lê Hồng Phong, mở chiều tới 23h.",
+    "shortDescriptionEn": "Grill house at the end of an alley at 1 Le Hong Phong, open afternoon to 11pm.",
+    "description": "Quán nướng nằm cuối hẻm Lê Hồng Phong, gần trung tâm. Thực đơn gồm thịt, hải sản và rau củ nướng tại bàn. Mở tới khuya nên phù hợp nhóm bạn muốn ăn tối muộn.",
+    "address": "1 Lê Hồng Phong (cuối hẻm), phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9349081,
+    "lng": 108.4327446,
+    "coordSource": "osm:node/4749866721",
+    "priceMin": 50000,
+    "priceMax": 150000,
+    "priceNote": "50.000–150.000đ (VinWonders 12/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "14:00",
+      "close": "23:00"
+    },
+    "hoursText": "14:00–23:00 (VinWonders); OSM ghi 16:00–23:00",
+    "highlights": [
+      "Nướng tại bàn"
+    ],
+    "mustTry": [
+      "Thịt nướng",
+      "Hải sản nướng"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Mở muộn"
+    ],
+    "notes": [
+      "Quán trong hẻm"
+    ],
+    "suitableFor": [
+      "friends"
+    ],
+    "tags": [
+      "BBQ",
+      "nướng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán nướng Đà Lạt (12/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-nuong-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Tiệm nướng Trong Rừng",
+    "nameEn": "Trong Rung Forest Grill",
+    "category": "food",
+    "subcategories": [
+      "bbq"
+    ],
+    "shortDescription": "Quán nướng giữa không gian rừng thông trên đường Đống Đa.",
+    "shortDescriptionEn": "BBQ spot set among pine trees on Dong Da Street.",
+    "description": "Tiệm nướng Trong Rừng tạo không gian ngồi ngoài trời dưới tán thông, ăn đồ nướng buổi tối. Hợp với nhóm bạn muốn trải nghiệm không khí rừng ngay gần trung tâm. Buổi tối trời lạnh nên mang áo ấm.",
+    "address": "3 Bis Đống Đa, phường Xuân Hương, Đà Lạt",
+    "area": "south",
+    "lat": 11.9232487,
+    "lng": 108.444273,
+    "coordSource": "osm:node/11837003283",
+    "priceMin": 70000,
+    "priceMax": 320000,
+    "priceNote": "70.000–320.000đ (VinWonders 12/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "16:00",
+      "close": "23:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ngồi giữa rừng thông",
+      "Đồ nướng buổi tối"
+    ],
+    "mustTry": [
+      "Thịt nướng",
+      "Rau củ nướng"
+    ],
+    "bestTime": "Chiều tối",
+    "bestTimeTags": [
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Không gian thiên nhiên"
+    ],
+    "notes": [
+      "Ngoài trời lạnh về đêm"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "BBQ",
+      "rừng thông"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán nướng Đà Lạt (12/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-nuong-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Barn House BBQ & Beer",
+    "nameEn": "Barn House BBQ & Beer",
+    "category": "food",
+    "subcategories": [
+      "bbq",
+      "an-khuya"
+    ],
+    "shortDescription": "Quán nướng và bia trong không gian kiểu nhà kho trên đường Nguyễn Công Trứ.",
+    "shortDescriptionEn": "Barn-style BBQ and beer venue on Nguyen Cong Tru Street.",
+    "description": "Barn House kết hợp đồ nướng với bia trong không gian kiểu nhà kho gỗ. Quán chỉ mở buổi tối, phù hợp nhóm bạn tụ tập. Nằm phía bắc trung tâm, cách hồ Xuân Hương vài phút xe máy.",
+    "address": "198 Nguyễn Công Trứ, phường Lâm Viên, Đà Lạt",
+    "area": "north",
+    "lat": 11.9565511,
+    "lng": 108.4349258,
+    "coordSource": "osm:node/7056510985",
+    "priceMin": 50000,
+    "priceMax": 300000,
+    "priceNote": "50.000–300.000đ (VinWonders 12/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "17:00",
+      "close": "23:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Không gian nhà kho gỗ",
+      "Bia và đồ nướng"
+    ],
+    "mustTry": [
+      "Đồ nướng thập cẩm"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Hợp nhóm đông"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "friends"
+    ],
+    "tags": [
+      "BBQ",
+      "bia"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán nướng Đà Lạt (12/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-nuong-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Sữa đậu nành Tăng Bạt Hổ",
+    "nameEn": "Tang Bat Ho Soy Milk",
+    "category": "food",
+    "subcategories": [
+      "sua-dau-nanh",
+      "an-khuya",
+      "an-vat"
+    ],
+    "shortDescription": "Hàng sữa đậu nành nóng và bánh ngọt trên phố Tăng Bạt Hổ, bán từ chiều tối tới nửa đêm.",
+    "shortDescriptionEn": "Hot soy milk and pastries on Tang Bat Ho Street, served from evening until midnight.",
+    "description": "Ly sữa đậu nành nóng ăn kèm bánh bông lan, bánh su hay bánh pía là thói quen buổi tối của nhiều người Đà Lạt. Hàng trên phố Tăng Bạt Hổ gần chợ được giới thiệu là điểm dừng sau khi dạo chợ đêm.",
+    "address": "64 Tăng Bạt Hổ, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.943486,
+    "lng": 108.4352953,
+    "coordSource": "osm:node/6152503085",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": {
+      "open": "17:30",
+      "close": "00:00"
+    },
+    "hoursText": "17:30–00:00 (VinWonders)",
+    "highlights": [
+      "Sữa đậu nành nóng giữa trời lạnh"
+    ],
+    "mustTry": [
+      "Sữa đậu nành nóng",
+      "Bánh ngọt ăn kèm"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Gần chợ đêm",
+      "Mở khuya"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "sữa đậu nành",
+      "ăn khuya"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Miến gà Nga",
+    "nameEn": "Nga Chicken Glass Noodles",
+    "category": "food",
+    "subcategories": [
+      "an-khuya",
+      "bun-pho",
+      "dia-phuong"
+    ],
+    "shortDescription": "Quán miến gà trên đường Nguyễn Chí Thanh, gần chợ, bán tới nửa đêm.",
+    "shortDescriptionEn": "Chicken glass-noodle soup shop on Nguyen Chi Thanh Street near the market, open until midnight.",
+    "description": "Tô miến gà nóng với nước dùng thanh là lựa chọn ăn khuya phổ biến ở khu chợ Đà Lạt. Quán Nga nằm trên đường Nguyễn Chí Thanh, vài bước chân từ chợ đêm.",
+    "address": "52 Nguyễn Chí Thanh, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9400695,
+    "lng": 108.4360894,
+    "coordSource": "osm:node/13765522902",
+    "priceMin": 30000,
+    "priceMax": null,
+    "priceNote": "Khoảng 30.000đ/tô (Mia.vn 2023)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "VinWonders ghi 06:00–00:00; Mia.vn ghi 17:00–00:00",
+    "highlights": [
+      "Ăn khuya gần chợ đêm"
+    ],
+    "mustTry": [
+      "Miến gà"
+    ],
+    "bestTime": "Tối muộn",
+    "bestTimeTags": [
+      "night"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Gần trung tâm"
+    ],
+    "notes": [
+      "Giờ mở cửa ban ngày chưa thống nhất"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "miến gà",
+      "ăn khuya"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn đêm Đà Lạt (09/2023)",
+        "url": "https://mia.vn/cam-nang-du-lich/danh-sach-cac-quan-an-dem-tai-da-lat-thom-ngon-nuc-tieng-1296"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh mì chảo 27",
+    "nameEn": "Banh Mi Chao 27 (Pan Banh Mi)",
+    "category": "food",
+    "subcategories": [
+      "an-sang"
+    ],
+    "shortDescription": "Quán bánh mì chảo ăn sáng ở đầu đường Nguyễn Lương Bằng.",
+    "shortDescriptionEn": "Breakfast spot serving sizzling pan banh mi at the start of Nguyen Luong Bang Street.",
+    "description": "Bánh mì chảo gồm trứng ốp, pate, xúc xích, thịt bò… dọn trên chảo gang nóng, chấm bánh mì. Quán 27 được VnExpress và Vietnam Airlines nhắc đến như một lựa chọn ăn sáng no bụng trước khi đi tham quan.",
+    "address": "105 Nguyễn Lương Bằng, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9512842,
+    "lng": 108.4335847,
+    "coordSource": "osm:node/4961719022",
+    "priceMin": 20000,
+    "priceMax": 65000,
+    "priceNote": "20.000–50.000đ/suất (Vietnam Airlines); suất đầy đủ khoảng 65.000đ (VnExpress 2022)",
+    "isFree": false,
+    "hours": {
+      "open": "06:30",
+      "close": "14:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Chảo gang nóng"
+    ],
+    "mustTry": [
+      "Bánh mì chảo đầy đủ"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 40,
+    "pros": [
+      "Bữa sáng no lâu"
+    ],
+    "notes": [
+      "Điểm OSM nằm ở đoạn giao Phan Đình Phùng – Nguyễn Lương Bằng"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh mì chảo",
+      "ăn sáng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      },
+      {
+        "title": "VnExpress – Quán ăn cho ba ngày ở Đà Lạt (01/2022)",
+        "url": "https://vnexpress.net/quan-an-cho-ba-ngay-o-da-lat-4415080.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bánh bèo số 4 Bà Hường",
+    "nameEn": "Ba Huong Banh Beo No. 4",
+    "category": "food",
+    "subcategories": [
+      "an-vat",
+      "dia-phuong"
+    ],
+    "shortDescription": "Hàng bánh bèo, bánh bột lọc trên đường Phan Đình Phùng, mở cả ngày.",
+    "shortDescriptionEn": "Banh beo (steamed rice cakes) shop on Phan Dinh Phung Street, open all day.",
+    "description": "Bánh bèo chén nhỏ rắc tôm chấy, mỡ hành, chan nước mắm là món ăn vặt dân dã được bán nhiều ở Đà Lạt. Quán Bà Hường trên đường Phan Đình Phùng được cả Vietnam Airlines và VinWonders giới thiệu.",
+    "address": "402 Phan Đình Phùng, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9541707,
+    "lng": 108.4320737,
+    "coordSource": "osm:node/6152503086",
+    "priceMin": 34000,
+    "priceMax": 45000,
+    "priceNote": "34.000–45.000đ/suất (Vietnam Airlines)",
+    "isFree": false,
+    "hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+    "hoursText": "09:00–21:00 (Vietnam Airlines); OSM ghi 10:00–21:00",
+    "highlights": [
+      "Bánh bèo chén nhỏ"
+    ],
+    "mustTry": [
+      "Bánh bèo",
+      "Bánh bột lọc"
+    ],
+    "bestTime": "Chiều",
+    "bestTimeTags": [
+      "afternoon"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Mở cả ngày"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bánh bèo",
+      "ăn vặt"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      },
+      {
+        "title": "VinWonders – Đà Lạt về đêm (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/da-lat-ve-dem/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Tiệm mì Tàu Cao",
+    "nameEn": "Tau Cao Noodle Shop",
+    "category": "food",
+    "subcategories": [
+      "an-sang",
+      "bun-pho",
+      "dia-phuong"
+    ],
+    "shortDescription": "Tiệm mì hoành thánh kiểu người Hoa trên đường Phan Đình Phùng.",
+    "shortDescriptionEn": "Chinese-style wonton noodle shop on Phan Dinh Phung Street.",
+    "description": "Tiệm mì Tàu Cao bán mì hoành thánh, xá xíu theo phong cách người Hoa, là lựa chọn ăn sáng khác với bánh căn hay bánh mì. Quán mở từ sáng tới chiều tối.",
+    "address": "217 Phan Đình Phùng, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9471551,
+    "lng": 108.4355757,
+    "coordSource": "osm:node/6555060685",
+    "priceMin": 30000,
+    "priceMax": 55000,
+    "priceNote": "30.000–55.000đ/tô (Vietnam Airlines)",
+    "isFree": false,
+    "hours": {
+      "open": "06:00",
+      "close": "19:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Mì hoành thánh kiểu Hoa"
+    ],
+    "mustTry": [
+      "Mì hoành thánh xá xíu"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "noon"
+    ],
+    "durationMin": 30,
+    "pros": [],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "mì hoành thánh",
+      "ăn sáng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Hủ tiếu Hồng",
+    "nameEn": "Hong Hu Tieu",
+    "category": "food",
+    "subcategories": [
+      "an-sang",
+      "bun-pho"
+    ],
+    "shortDescription": "Hàng hủ tiếu bán sáng sớm trên đường Lê Quý Đôn.",
+    "shortDescriptionEn": "Early-morning hu tieu noodle soup stall on Le Quy Don Street.",
+    "description": "Quán hủ tiếu nhỏ chỉ bán trong vài giờ buổi sáng, phục vụ khách địa phương đi làm sớm. Phù hợp cho ai muốn ăn sáng kiểu người Đà Lạt trước khi đi chơi.",
+    "address": "29 Lê Quý Đôn, phường Cam Ly, Đà Lạt",
+    "area": "center",
+    "lat": 11.9414485,
+    "lng": 108.4306894,
+    "coordSource": "osm:node/13765523006",
+    "priceMin": 20000,
+    "priceMax": 40000,
+    "priceNote": "20.000–40.000đ/tô (Vietnam Airlines)",
+    "isFree": false,
+    "hours": {
+      "open": "06:00",
+      "close": "09:30"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Không khí ăn sáng địa phương"
+    ],
+    "mustTry": [
+      "Hủ tiếu"
+    ],
+    "bestTime": "Sáng sớm",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Giá rẻ"
+    ],
+    "notes": [
+      "Chỉ bán tới khoảng 9h30"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "hủ tiếu",
+      "ăn sáng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Mì Quảng nhà Shin",
+    "nameEn": "Nha Shin Mi Quang",
+    "category": "food",
+    "subcategories": [
+      "an-sang",
+      "bun-pho"
+    ],
+    "shortDescription": "Quán mì Quảng trên đường Nguyễn Công Trứ, mở từ sáng tới tối.",
+    "shortDescriptionEn": "Mi Quang noodle shop on Nguyen Cong Tru Street, open from morning to evening.",
+    "description": "Mì Quảng nhà Shin phục vụ tô mì sợi vàng với ít nước dùng đậm, ăn cùng bánh tráng và rau. Quán nằm phía bắc trung tâm, gần khu Nguyễn Công Trứ – Phù Đổng Thiên Vương.",
+    "address": "209 Nguyễn Công Trứ, phường Lâm Viên, Đà Lạt",
+    "area": "north",
+    "lat": 11.9564194,
+    "lng": 108.4350249,
+    "coordSource": "osm:node/13590794901",
+    "priceMin": 25000,
+    "priceMax": 35000,
+    "priceNote": "25.000–35.000đ/tô (Vietnam Airlines)",
+    "isFree": false,
+    "hours": {
+      "open": "06:00",
+      "close": "20:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Mì Quảng giá bình dân"
+    ],
+    "mustTry": [
+      "Mì Quảng gà",
+      "Mì Quảng tôm thịt"
+    ],
+    "bestTime": "Sáng hoặc trưa",
+    "bestTimeTags": [
+      "morning",
+      "noon"
+    ],
+    "durationMin": 30,
+    "pros": [],
+    "notes": [
+      "Tên trên OSM là \"Nha Shin - Pho\""
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "mì Quảng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Ăn sáng Đà Lạt",
+        "url": "https://www.vietnamairlines.com/cz/vi/plan-book/travel/travel-guide/an-sang-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Kem bơ Thanh Thảo",
+    "nameEn": "Thanh Thao Avocado Ice Cream",
+    "category": "food",
+    "subcategories": [
+      "an-vat",
+      "che"
+    ],
+    "shortDescription": "Hàng kem bơ nổi tiếng trên đường Nguyễn Văn Trỗi, gần chợ Đà Lạt.",
+    "shortDescriptionEn": "Well-known avocado ice cream shop on Nguyen Van Troi Street near Da Lat Market.",
+    "description": "Kem bơ gồm bơ sáp dầm mịn phủ một viên kem dừa, là món tráng miệng gắn với Đà Lạt. Thanh Thảo là cái tên được nhiều nguồn nhắc tới khi nói về kem bơ. Quán nằm gần chợ nên dễ ghé khi dạo trung tâm.",
+    "address": "76 Nguyễn Văn Trỗi, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9474146,
+    "lng": 108.4369851,
+    "coordSource": "osm:node/5811936053",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Kem bơ dầm"
+    ],
+    "mustTry": [
+      "Kem bơ",
+      "Kem bơ sầu riêng"
+    ],
+    "bestTime": "Chiều",
+    "bestTimeTags": [
+      "afternoon",
+      "evening"
+    ],
+    "durationMin": 20,
+    "pros": [
+      "Gần chợ Đà Lạt"
+    ],
+    "notes": [
+      "Bơ ngon nhất vào mùa bơ (khoảng giữa năm)"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "kem bơ",
+      "tráng miệng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn ngon Đà Lạt (01/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-an-ngon-da-lat-19896"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Chè Như Ý",
+    "nameEn": "Nhu Y Sweet Soup",
+    "category": "food",
+    "subcategories": [
+      "che",
+      "an-vat"
+    ],
+    "shortDescription": "Quán chè trên đường 3 Tháng 2, nhiều loại chè, mở chiều tối.",
+    "shortDescriptionEn": "Sweet soup (che) shop on 3 Thang 2 Street with many varieties, open afternoon to evening.",
+    "description": "Chè Như Ý nằm trên đường 3 Tháng 2, cùng con phố với nhiều quán chè khác của Đà Lạt. Quán có chè bưởi, chè thái, chè trôi nước… để ăn tráng miệng sau bữa tối.",
+    "address": "Ba Tháng Hai (số 106 theo Mia.vn; OSM ghi 102A), phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9416789,
+    "lng": 108.4333809,
+    "coordSource": "osm:node/6167683588",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": {
+      "open": "15:00",
+      "close": "22:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Nhiều loại chè"
+    ],
+    "mustTry": [
+      "Chè thái"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "afternoon",
+      "evening"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Gần trung tâm"
+    ],
+    "notes": [
+      "Số nhà giữa các nguồn chưa khớp (102A/106)"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "chè",
+      "tráng miệng"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Quán chè Đà Lạt ngon (07/2026)",
+        "url": "https://mia.vn/cam-nang-du-lich/quan-che-da-lat-ngon-21093"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Chợ đêm Đà Lạt",
+    "nameEn": "Da Lat Night Market",
+    "category": "nightlife",
+    "subcategories": [
+      "night-market",
+      "street-food"
+    ],
+    "shortDescription": "Khu chợ đêm ở trung tâm với đồ ăn đường phố, đồ len và đặc sản, đông nhất khoảng 19–22h.",
+    "shortDescriptionEn": "Central night market with street food, woollens and local specialties; busiest around 7–10pm.",
+    "description": "Chợ đêm nằm trên đường Nguyễn Thị Minh Khai, ngay dưới chân chợ Đà Lạt, họp từ chiều tối tới khuya. Dọc chợ có các gian bánh tráng nướng, sữa đậu nành, ốc, xiên nướng cùng quầy áo len, khăn, mứt và đặc sản. Vào cửa tự do; nên giữ đồ cẩn thận vì rất đông.",
+    "address": "Nguyễn Thị Minh Khai, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9418082,
+    "lng": 108.4370967,
+    "coordSource": "osm:way/407704132",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vào cửa miễn phí; gửi xe máy khoảng 10.000đ; bánh tráng nướng 15.000–25.000đ, kem bơ 15.000–35.000đ, ốc 20.000–70.000đ (Vietnam Airlines)",
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Từ khoảng 17:30 tới khuya; đông nhất 19:00–22:00 (Vietnam Airlines)",
+    "highlights": [
+      "Ăn vặt đường phố",
+      "Mua đồ len, đặc sản",
+      "Không khí phố đêm se lạnh"
+    ],
+    "mustTry": [
+      "Bánh tráng nướng",
+      "Sữa đậu nành nóng",
+      "Kem bơ",
+      "Ốc"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Ngay trung tâm",
+      "Miễn phí vào cửa"
+    ],
+    "notes": [
+      "Đông, cẩn thận móc túi",
+      "Kiểm tra giá trước khi mua",
+      "Mang áo ấm, từ tháng 11 tới tháng 1 có thể dưới 15°C"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "chợ đêm",
+      "ăn vặt",
+      "mua sắm"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Dalat_night_market_-_panoramio.jpg/1920px-Dalat_night_market_-_panoramio.jpg",
+        "alt": "Chợ đêm Đà Lạt",
+        "credit": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Chợ đêm Đà Lạt",
+        "url": "https://www.vietnamairlines.com/fr/vi/plan-book/travel/travel-guide/cho-dem-da-lat"
+      },
+      {
+        "title": "Local Vietnam – 10 best nightlife in Dalat (12/2024)",
+        "url": "https://localvietnam.com/blog/10-best-nightlife-in-dalat"
+      },
+      {
+        "title": "Báo Lâm Đồng – Đà Lạt thêm không gian kinh tế đêm (11/2026)",
+        "url": "https://baolamdong.vn/da-lat-them-khong-gian-kinh-te-dem-truoc-them-festival-hoa-473734.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Phố đi bộ Hòa Bình",
+    "nameEn": "Hoa Binh Walking Street",
+    "category": "nightlife",
+    "subcategories": [
+      "walking-street",
+      "live-music"
+    ],
+    "shortDescription": "Phố đi bộ cuối tuần quanh rạp Hòa Bình (rạp 3/4), có biểu diễn âm nhạc đường phố.",
+    "shortDescriptionEn": "Weekend walking street around Hoa Binh (3/4) cinema with street music performances.",
+    "description": "Khu Hòa Bình quanh rạp 3/4 được cấm xe vào tối cuối tuần để thành phố đi bộ dài khoảng 1 km, nối dốc Lê Đại Hành, cầu thang La Tulip, Tăng Bạt Hổ, Trương Công Định, Nguyễn Chí Thanh và chợ đêm. Trước rạp thường có biểu diễn văn nghệ, cùng các nhóm nhạc đường phố.",
+    "address": "Khu Hòa Bình (quanh rạp Hòa Bình), phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9435283,
+    "lng": 108.4359691,
+    "coordSource": "osm:way/308446691",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Thứ Bảy và Chủ nhật, 19:00–22:00 (Nhân Dân 04/2024); nên kiểm tra lịch hiện tại",
+    "highlights": [
+      "Biểu diễn âm nhạc trước rạp 3/4",
+      "Đi bộ không xe cộ quanh khu trung tâm"
+    ],
+    "mustTry": [],
+    "bestTime": "Tối thứ Bảy, Chủ nhật",
+    "bestTimeTags": [
+      "evening"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Miễn phí",
+      "Liền kề chợ đêm"
+    ],
+    "notes": [
+      "Chỉ hoạt động cuối tuần",
+      "Phố từng tạm dừng rồi mở lại; tỉnh đang có kế hoạch chỉnh trang khu Hòa Bình (Báo Lâm Đồng 11/2026)"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "phố đi bộ",
+      "cuối tuần",
+      "nhạc đường phố"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Nhân Dân – Phố đi bộ tại trung tâm Đà Lạt hoạt động trở lại (04/2024)",
+        "url": "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html"
+      },
+      {
+        "title": "Báo Lâm Đồng – Đà Lạt thêm không gian kinh tế đêm (11/2026)",
+        "url": "https://baolamdong.vn/da-lat-them-khong-gian-kinh-te-dem-truoc-them-festival-hoa-473734.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Phố ăn vặt Tăng Bạt Hổ",
+    "nameEn": "Tang Bat Ho Snack Street",
+    "category": "nightlife",
+    "subcategories": [
+      "street-food"
+    ],
+    "shortDescription": "Con phố ngắn sát chợ Đà Lạt tập trung nhiều hàng bánh căn, sữa đậu nành và ăn vặt.",
+    "shortDescriptionEn": "Short street beside Da Lat Market lined with banh can, soy milk and snack stalls.",
+    "description": "Tăng Bạt Hổ là con phố nhỏ nằm trong khu Hòa Bình, nhiều hàng ăn vặt mở tới tối muộn như bánh căn, bánh ướt lòng gà, sữa đậu nành nóng. Đây cũng là một nhánh của phố đi bộ cuối tuần. Hợp để đi bộ ăn thử nhiều món sau khi dạo chợ đêm.",
+    "address": "Tăng Bạt Hổ, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.94407,
+    "lng": 108.4351503,
+    "coordSource": "osm:way/99660934",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Các hàng mở chiều tối tới khoảng nửa đêm, tùy quán",
+    "highlights": [
+      "Nhiều món ăn vặt trên một con phố",
+      "Gần chợ đêm"
+    ],
+    "mustTry": [
+      "Bánh căn",
+      "Sữa đậu nành nóng"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Đi bộ được từ chợ đêm"
+    ],
+    "notes": [
+      "Phố hẹp, đông vào cuối tuần"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "ăn vặt",
+      "ăn khuya"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Quán ăn ngon Đà Lạt (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-da-lat/"
+      },
+      {
+        "title": "Mia.vn – Quán ăn đêm Đà Lạt (09/2023)",
+        "url": "https://mia.vn/cam-nang-du-lich/danh-sach-cac-quan-an-dem-tai-da-lat-thom-ngon-nuc-tieng-1296"
+      },
+      {
+        "title": "Nhân Dân – Phố đi bộ tại trung tâm Đà Lạt hoạt động trở lại (04/2024)",
+        "url": "https://nhandan.vn/ocop/pho-di-bo-tai-trung-tam-da-lat-hoat-dong-tro-lai-post807003.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Phố Tây Trương Công Định",
+    "nameEn": "Truong Cong Dinh Backpacker Street",
+    "category": "nightlife",
+    "subcategories": [
+      "bar",
+      "walking-street"
+    ],
+    "shortDescription": "Con phố tập trung quán bar, nhà hàng và hostel ngay sát chợ Đà Lạt.",
+    "shortDescriptionEn": "Street packed with bars, restaurants and hostels right next to Da Lat Market.",
+    "description": "Trương Công Định thường được gọi là phố Tây của Đà Lạt với nhiều quán bar, cà phê, nhà hàng và hostel. Trên phố có các quán như The Fog, B21, Gemination và Drinkery. Buổi tối đi bộ từ chợ đêm sang chỉ vài phút.",
+    "address": "Trương Công Định, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9435679,
+    "lng": 108.4350547,
+    "coordSource": "osm:way/99661165",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Nhiều bar và quán ăn quốc tế",
+      "Không khí sôi động về đêm"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Sát chợ đêm"
+    ],
+    "notes": [
+      "Ồn về khuya"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "phố Tây",
+      "bar"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "VinWonders – Đà Lạt về đêm (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/da-lat-ve-dem/"
+      },
+      {
+        "title": "dalat.app – Best bars in Da Lat (cập nhật 07/2026)",
+        "url": "https://dalat.app/blog/venues/best-bars-da-lat"
+      },
+      {
+        "title": "Báo Lâm Đồng – Đà Lạt thêm không gian kinh tế đêm (11/2026)",
+        "url": "https://baolamdong.vn/da-lat-them-khong-gian-kinh-te-dem-truoc-them-festival-hoa-473734.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Quảng trường Lâm Viên về đêm",
+    "nameEn": "Lam Vien Square at Night",
+    "category": "nightlife",
+    "subcategories": [
+      "walking-street",
+      "checkin"
+    ],
+    "shortDescription": "Quảng trường lớn bên hồ Xuân Hương, buổi tối lên đèn, hợp đi dạo và chụp ảnh.",
+    "shortDescriptionEn": "Large lakeside square that lights up at night, good for strolls and photos.",
+    "description": "Quảng trường Lâm Viên có công trình kính hình bông dã quỳ và nụ hoa atiso, buổi tối được thắp đèn LED. Lối đi rộng dọc hồ Xuân Hương hợp để tản bộ sau bữa tối. Từ đây có thể đi bộ ven hồ hoặc sang chợ đêm.",
+    "address": "Trần Quốc Toản, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9390123,
+    "lng": 108.4448299,
+    "coordSource": "osm:way/1303837487",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Công trình kính hoa dã quỳ lên đèn",
+      "Dạo ven hồ Xuân Hương"
+    ],
+    "mustTry": [],
+    "bestTime": "Chập tối",
+    "bestTimeTags": [
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Miễn phí",
+      "Không gian rộng"
+    ],
+    "notes": [
+      "Có thể trùng với mục Quảng trường Lâm Viên ở danh mục tham quan"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "dạo đêm",
+      "check-in"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/L%C3%A2m_Vi%C3%AAn_square_%28August_7%2C_2018%29_%2829079784067%29.jpg/1920px-L%C3%A2m_Vi%C3%AAn_square_%28August_7%2C_2018%29_%2829079784067%29.jpg",
+        "alt": "Quảng trường Lâm Viên, Đà Lạt",
+        "credit": "Damian Vo",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%A2m_Vi%C3%AAn_square_(August_7,_2018)_(29079784067).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VinWonders – Đà Lạt về đêm (07/2025)",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/da-lat-ve-dem/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Maze Bar (100 Roofs Café)",
+    "nameEn": "Maze Bar (100 Roofs Cafe)",
+    "category": "nightlife",
+    "subcategories": [
+      "bar"
+    ],
+    "shortDescription": "Quán bar kiến trúc mê cung nhiều tầng, lối đi ngoằn ngoèo dẫn lên sân thượng nhìn thành phố.",
+    "shortDescriptionEn": "Multi-level labyrinth-style bar with winding passages leading to a rooftop city view.",
+    "description": "Maze Bar, còn gọi 100 Roofs Café hay Đường Lên Trăng, nổi tiếng nhờ kiến trúc như hang động với cầu thang xoắn, phòng ẩn và lối đi chằng chịt. Lên tới tầng cao có khoảng sân nhìn ra thành phố. Nằm cách chợ đêm vài trăm mét.",
+    "address": "57 Phan Bội Châu, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9446106,
+    "lng": 108.4375604,
+    "coordSource": "osm:node/4589456390",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": null,
+    "hours": {
+      "open": "17:00",
+      "close": "01:00"
+    },
+    "hoursText": "17:00–01:00 (dalat.app 2026); OSM ghi 20:00–24:00",
+    "highlights": [
+      "Kiến trúc mê cung độc đáo",
+      "Sân thượng nhìn thành phố"
+    ],
+    "mustTry": [
+      "Cocktail",
+      "Bia"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Gần chợ đêm",
+      "Không gian lạ"
+    ],
+    "notes": [
+      "Cầu thang hẹp, tối – cẩn thận khi đi"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bar",
+      "kiến trúc lạ"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "dalat.app – Best bars in Da Lat (cập nhật 07/2026)",
+        "url": "https://dalat.app/blog/venues/best-bars-da-lat"
+      },
+      {
+        "title": "Local Vietnam – 10 best nightlife in Dalat (12/2024)",
+        "url": "https://localvietnam.com/blog/10-best-nightlife-in-dalat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "The Fog Bar",
+    "nameEn": "The Fog Bar",
+    "category": "nightlife",
+    "subcategories": [
+      "bar"
+    ],
+    "shortDescription": "Quán bar trên phố Trương Công Định, mở từ chiều tối tới 2h sáng.",
+    "shortDescriptionEn": "Bar on Truong Cong Dinh Street, open from early evening until 2am.",
+    "description": "The Fog là một trong ba quán bar được dalat.app gợi ý ở Đà Lạt, nằm trên phố Tây Trương Công Định. Quán mở muộn, phù hợp cho nhóm bạn muốn uống thêm sau khi đi chợ đêm.",
+    "address": "76 Trương Công Định, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9447424,
+    "lng": 108.4348532,
+    "coordSource": "osm:node/5576353322",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": null,
+    "hours": {
+      "open": "17:00",
+      "close": "02:00"
+    },
+    "hoursText": "17:00–02:00 (dalat.app 2026)",
+    "highlights": [
+      "Mở tới 2h sáng"
+    ],
+    "mustTry": [
+      "Cocktail"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Trung tâm"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bar"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "dalat.app – Best bars in Da Lat (cập nhật 07/2026)",
+        "url": "https://dalat.app/blog/venues/best-bars-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "420 Sunset Cocktail Bar",
+    "nameEn": "4:20 Sunset Cocktail Bar",
+    "category": "nightlife",
+    "subcategories": [
+      "bar"
+    ],
+    "shortDescription": "Quán cocktail ngoài trời trên sườn đồi đường Đống Đa, ngắm hoàng hôn và đèn thành phố.",
+    "shortDescriptionEn": "Open-air hillside cocktail bar on Dong Da Street for sunset and city-light views.",
+    "description": "Quán mở từ 16:20 – cũng là nguồn gốc cái tên – để khách kịp chọn chỗ ngắm hoàng hôn. Không gian ngoài trời rộng, nhìn bao quát thành phố khi lên đèn. Vì nằm trên dốc cao, xe công nghệ có thể đến chậm, nên đặt xe sớm khi về.",
+    "address": "Hẻm 59 Đống Đa, phường Xuân Hương, Đà Lạt",
+    "area": "south",
+    "lat": 11.9230552,
+    "lng": 108.4408118,
+    "coordSource": "osm:node/13573455882",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": null,
+    "hours": {
+      "open": "16:20",
+      "close": "00:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ngắm hoàng hôn",
+      "Toàn cảnh thành phố về đêm"
+    ],
+    "mustTry": [
+      "Cocktail",
+      "Mocktail"
+    ],
+    "bestTime": "Trước hoàng hôn",
+    "bestTimeTags": [
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "View rộng"
+    ],
+    "notes": [
+      "Ngoài trời lạnh về đêm, mang áo ấm",
+      "Một số nguồn ghi địa chỉ hẻm 84 Đống Đa"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "cocktail",
+      "hoàng hôn"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "Wanderlog – 420 Sunset Cocktail Bar Dalat",
+        "url": "https://wanderlog.com/place/details/2023833/420-sunset-cocktail-bar-dalat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Mây Lang Thang",
+    "nameEn": "May Lang Thang Live Music",
+    "category": "nightlife",
+    "subcategories": [
+      "live-music"
+    ],
+    "shortDescription": "Sân khấu nhạc acoustic trên đồi Hoàng Hoa Thám, có đêm nhạc bán vé với ca sĩ khách mời.",
+    "shortDescriptionEn": "Hillside acoustic music venue on Hoang Hoa Tham with ticketed shows by guest singers.",
+    "description": "Mây Lang Thang là thương hiệu đêm nhạc nổi tiếng của Đà Lạt, sân khấu đặt giữa thung lũng nhìn ra rừng thông. Lịch diễn công bố hằng tháng trên fanpage, thường vào cuối tuần và dịp lễ. Giá vé phụ thuộc nghệ sĩ và vị trí ghế.",
+    "address": "7B Hoàng Hoa Thám, phường Xuân Hương, Đà Lạt",
+    "area": "east",
+    "lat": 11.9401777,
+    "lng": 108.4633308,
+    "coordSource": "osm:node/11918229435",
+    "priceMin": 200000,
+    "priceMax": 1000000,
+    "priceNote": "Vé khoảng 200.000–1.000.000đ tùy nghệ sĩ và vị trí (Mia.vn 06/2025)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Theo lịch diễn công bố hằng tháng; chương trình bắt đầu từ chiều (Mia.vn)",
+    "highlights": [
+      "Nghe nhạc acoustic giữa thung lũng",
+      "Ca sĩ khách mời"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 180,
+    "pros": [
+      "Không gian ngoài trời view thung lũng"
+    ],
+    "notes": [
+      "Cần đặt vé trước",
+      "Kiểm tra lịch diễn trên fanpage"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nhạc sống",
+      "acoustic"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "Mia.vn – Mây Lang Thang (06/2025)",
+        "url": "https://mia.vn/cam-nang-du-lich/may-lang-thang-noi-hen-ho-cung-am-nhac-1579"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Drinkery Gastrobar",
+    "nameEn": "Drinkery Gastrobar",
+    "category": "nightlife",
+    "subcategories": [
+      "bar"
+    ],
+    "shortDescription": "Gastrobar với cocktail, bia thủ công và đồ ăn kèm, mở tới 1h sáng.",
+    "shortDescriptionEn": "Gastrobar serving cocktails, craft beer and bar food, open until 1am.",
+    "description": "Drinkery kết hợp cocktail sáng tạo, bia thủ công và rượu chọn lọc với các món ăn được làm để đi cùng đồ uống. Quán nằm trên phố Trương Công Định, có khu sân vườn.",
+    "address": "69 Trương Công Định, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9444218,
+    "lng": 108.4342175,
+    "coordSource": "osm:node/13811426701",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": null,
+    "hours": {
+      "open": "17:00",
+      "close": "01:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Cocktail và bia thủ công",
+      "Khu sân vườn"
+    ],
+    "mustTry": [
+      "Cocktail",
+      "Bia thủ công"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Có đồ ăn kèm"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "cocktail",
+      "craft beer"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Drinkery Gastrobar – website chính thức",
+        "url": "https://drinkery.vn/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Gemination Eatery & Bar",
+    "nameEn": "Gemination Eatery & Bar",
+    "category": "nightlife",
+    "subcategories": [
+      "bar"
+    ],
+    "shortDescription": "Quán ăn kiêm bar trên phố Trương Công Định, mở 18h tới 1h sáng.",
+    "shortDescriptionEn": "Eatery and bar on Truong Cong Dinh Street, open 6pm to 1am.",
+    "description": "Gemination là quán ăn kết hợp quầy bar với ý tưởng không gian \"khu rừng\" giữa trung tâm thành phố. Phù hợp để ăn tối muộn rồi ngồi lại uống nhẹ.",
+    "address": "24 Trương Công Định, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9436023,
+    "lng": 108.4350973,
+    "coordSource": "osm:node/7108557488",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": null,
+    "hours": {
+      "open": "18:00",
+      "close": "01:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ăn tối muộn và đồ uống"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Mở khuya"
+    ],
+    "notes": [],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "bar",
+      "eatery"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Gemination Eatery & Bar – website chính thức",
+        "url": "https://gemination.vn/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Rain Nightclub",
+    "nameEn": "Rain Nightclub",
+    "category": "nightlife",
+    "subcategories": [
+      "bar"
+    ],
+    "shortDescription": "Hộp đêm trên đường Lê Hồng Phong, không thu vé vào cửa nhưng bắt buộc mua đồ uống.",
+    "shortDescriptionEn": "Nightclub on Le Hong Phong Street; no entry fee but a drink purchase is required.",
+    "description": "Rain là một trong số ít hộp đêm ở Đà Lạt, phù hợp cho ai muốn nghe nhạc DJ và nhảy. Theo Local Vietnam, khách không mất phí vào cửa nhưng phải gọi đồ uống, giá đồ uống cao hơn quán bar thường.",
+    "address": "Lê Hồng Phong, phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9348231,
+    "lng": 108.4322078,
+    "coordSource": "osm:node/4926522621",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Không thu vé vào cửa, bắt buộc mua đồ uống (Local Vietnam 12/2024)",
+    "isFree": null,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Nhạc DJ"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "night"
+    ],
+    "durationMin": 120,
+    "pros": [],
+    "notes": [
+      "Chưa có nguồn công bố giờ mở cửa"
+    ],
+    "suitableFor": [
+      "friends"
+    ],
+    "tags": [
+      "nightclub"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Local Vietnam – 10 best nightlife in Dalat (12/2024)",
+        "url": "https://localvietnam.com/blog/10-best-nightlife-in-dalat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  }
+]

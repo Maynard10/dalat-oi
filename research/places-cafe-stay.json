@@ -1,0 +1,2678 @@
+[
+  {
+    "priceMin": 25000,
+    "priceMax": 40000,
+    "priceNote": "Đồ uống khoảng 25.000–40.000đ (Vietnam Airlines travel guide)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Cafe Tùng",
+    "nameEn": "Tung Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "vintage",
+      "quiet"
+    ],
+    "shortDescription": "Quán cà phê lâu năm ở khu Hòa Bình, giữ nguyên bàn ghế và không khí Đà Lạt thập niên 80–90.",
+    "shortDescriptionEn": "A long-running café in the Hoa Binh area that keeps the look and mood of 1980s–90s Da Lat.",
+    "description": "Cafe Tùng nằm ngay khu Hòa Bình, gần chợ Đà Lạt, và nổi tiếng nhờ không gian cũ kỹ gần như không thay đổi qua nhiều năm. Quán nhỏ, ánh đèn vàng, phục vụ cà phê pha phin theo kiểu truyền thống. Phù hợp với người muốn ngồi yên một lúc giữa trung tâm và cảm nhận nhịp sống của phố cũ.",
+    "address": "6 Khu Hòa Bình, Đà Lạt",
+    "area": "center",
+    "lat": 11.9443,
+    "lng": 108.43583,
+    "coordSource": "osm:node/4070796725",
+    "highlights": [
+      "Không gian hoài cổ giữ nguyên nhiều năm",
+      "Ngay trung tâm, đi bộ từ chợ Đà Lạt",
+      "Cà phê phin truyền thống"
+    ],
+    "mustTry": [
+      "Cà phê phin đen nóng",
+      "Cà phê sữa"
+    ],
+    "bestTime": "Sáng sớm hoặc tối se lạnh",
+    "bestTimeTags": [
+      "morning",
+      "evening"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Vị trí trung tâm",
+      "Giá dễ chịu"
+    ],
+    "notes": [
+      "Quán nhỏ, có thể đông vào cuối tuần"
+    ],
+    "suitableFor": [
+      "solo",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "hoài cổ",
+      "trung tâm",
+      "cà phê phin"
+    ],
+    "indoor": "indoor",
+    "view": false,
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat"
+      },
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "22:00"
+    },
+    "hoursText": "07:00–22:00 (theo thẻ opening_hours trên OpenStreetMap)",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "An Cafe",
+    "nameEn": "An Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "quiet",
+      "vintage"
+    ],
+    "shortDescription": "Quán cà phê nhiều cây xanh trên đường 3 Tháng 2, chia thành nhiều phòng nhỏ với phong cách khác nhau.",
+    "shortDescriptionEn": "A leafy café on 3 Thang 2 Street with several small themed rooms and garden corners.",
+    "description": "An Cafe kết hợp nét cổ điển và hiện đại, với nhiều khu ngồi nhỏ và cây xanh phủ quanh lối đi. Không gian tương đối yên, thích hợp để đọc sách, làm việc nhẹ hoặc trò chuyện. Quán nằm gần trung tâm nên dễ ghé giữa các điểm tham quan trong phố.",
+    "address": "63Bis Ba Tháng Hai, Đà Lạt",
+    "area": "center",
+    "lat": 11.94182,
+    "lng": 108.43387,
+    "coordSource": "osm:node/4206500720",
+    "highlights": [
+      "Nhiều phòng nhỏ theo chủ đề",
+      "Cây xanh phủ khắp lối đi",
+      "Gần trung tâm"
+    ],
+    "mustTry": [
+      "Cà phê",
+      "Trà trái cây"
+    ],
+    "bestTime": "Buổi sáng hoặc đầu giờ chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Không gian xanh, dễ chụp ảnh",
+      "Đi bộ được từ trung tâm"
+    ],
+    "notes": [
+      "Giờ mở cửa nên xác nhận lại trước khi đi"
+    ],
+    "suitableFor": [
+      "solo",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "sân vườn",
+      "yên tĩnh",
+      "làm việc"
+    ],
+    "indoor": "both",
+    "view": false,
+    "sources": [
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      },
+      {
+        "title": "OpenStreetMap – An Cafe",
+        "url": "https://www.openstreetmap.org/node/4206500720"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Khoảng 07:00–22:00 theo Spinach Guide; các nguồn không thống nhất, nên kiểm tra trước",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Là Việt Coffee",
+    "nameEn": "La Viet Coffee",
+    "category": "cafe",
+    "subcategories": [
+      "quiet",
+      "specialty"
+    ],
+    "shortDescription": "Xưởng rang và quán cà phê đặc sản Arabica Đà Lạt, không gian rộng kiểu nhà xưởng.",
+    "shortDescriptionEn": "Specialty coffee roaster and café serving Da Lat Arabica in a spacious warehouse-style space.",
+    "description": "Là Việt là thương hiệu cà phê đặc sản gắn với vùng trồng Arabica quanh Đà Lạt, cơ sở Nguyễn Công Trứ vừa là quán vừa là khu rang xay. Khách có thể thấy quy trình rang và chọn nhiều cách pha thủ công. Phù hợp với người thích tìm hiểu cà phê hoặc cần chỗ rộng để ngồi lâu.",
+    "address": "200 Nguyễn Công Trứ, Phường 8, Đà Lạt",
+    "area": "north",
+    "lat": 11.95692,
+    "lng": 108.43511,
+    "coordSource": "osm:node/4601279191",
+    "highlights": [
+      "Cà phê Arabica đặc sản vùng Đà Lạt",
+      "Khu rang xay ngay trong quán",
+      "Không gian rộng, nhiều bàn"
+    ],
+    "mustTry": [
+      "Pour-over Arabica",
+      "Espresso"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Phù hợp người mê cà phê",
+      "Có hạt rang mang về"
+    ],
+    "notes": [
+      "Có thêm cơ sở ở Trần Quý Cáp; đây là cơ sở Nguyễn Công Trứ",
+      "OSM ghi số nhà 198, các nguồn khác ghi 200"
+    ],
+    "suitableFor": [
+      "solo",
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "specialty",
+      "arabica",
+      "rang xay"
+    ],
+    "indoor": "indoor",
+    "view": false,
+    "sources": [
+      {
+        "title": "Spinach Guide – La Viet Coffee",
+        "url": "https://spinach.guide/venues/la-viet-coffee-191174/"
+      },
+      {
+        "title": "Trip.com – La Viet Coffee",
+        "url": "https://sa.trip.com/travel-guide/dalat-1393-restaurant/La%20Viet%20Coffee-28400054"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Các nguồn ghi khác nhau (khoảng 07:00/08:00 đến 23:00–23:45)",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Woodstock Coffee",
+    "nameEn": "Woodstock Coffee",
+    "category": "cafe",
+    "subcategories": [
+      "vintage"
+    ],
+    "shortDescription": "Quán cà phê phong cách miền Tây nước Mỹ mộc mạc trên đường Bùi Thị Xuân, mở đến khuya.",
+    "shortDescriptionEn": "Rustic American-West style café on Bui Thi Xuan Street, open until late.",
+    "description": "Woodstock trang trí theo phong cách cao bồi mộc mạc với gỗ, đèn vàng và nhiều góc cây hoa. Quán mở đến tối muộn nên là lựa chọn cho buổi tối trong phố. Đánh giá trên Foody khá trái chiều về phục vụ, nhưng không gian được nhiều người khen.",
+    "address": "80 Bùi Thị Xuân, Phường 2, Đà Lạt",
+    "area": "center",
+    "lat": 11.94665,
+    "lng": 108.44058,
+    "coordSource": "osm:node/5980607285",
+    "highlights": [
+      "Phong cách cao bồi miền Tây",
+      "Mở đến khuya",
+      "Nhiều góc chụp ảnh"
+    ],
+    "mustTry": [
+      "Cà phê",
+      "Cacao nóng"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Gần trung tâm",
+      "Hợp đi nhóm buổi tối"
+    ],
+    "notes": [
+      "Đánh giá về phục vụ trái chiều trên Foody"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "vintage",
+      "buổi tối",
+      "trung tâm"
+    ],
+    "indoor": "both",
+    "view": false,
+    "sources": [
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      },
+      {
+        "title": "Foody – Woodstock Cafe",
+        "url": "https://www.foody.vn/lam-dong/woodstock-cafe"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 40000,
+    "priceMax": 79000,
+    "priceNote": "Đồ uống khoảng 40.000–79.000đ (Vietnam Airlines travel guide)",
+    "isFree": false,
+    "hours": {
+      "open": "08:00",
+      "close": "22:00"
+    },
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Still Cafe",
+    "nameEn": "Still Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "japanese-style",
+      "checkin",
+      "quiet"
+    ],
+    "shortDescription": "Quán cà phê phong cách Nhật trong tổ hợp Still Dalat, có hồ cá, vườn và khu cửa hàng nhỏ.",
+    "shortDescriptionEn": "Japanese-style café inside the Still Dalat complex, with a koi pond, garden and small shops.",
+    "description": "Still Cafe nằm trong tổ hợp Still Dalat trên đường Nguyễn Trãi, thiết kế tối giản theo kiểu Nhật với hồ cá và khoảng sân xanh. Không gian rộng, nhiều góc chụp ảnh và có thêm hàng quán xung quanh. Hợp để ghé buổi sáng khi trời trong và chưa đông.",
+    "address": "59 Nguyễn Trãi, Phường 9, Đà Lạt",
+    "area": "center",
+    "lat": 11.94433,
+    "lng": 108.45458,
+    "coordSource": "osm:node/6152524285",
+    "highlights": [
+      "Kiến trúc tối giản kiểu Nhật",
+      "Hồ cá và sân vườn",
+      "Tổ hợp có thêm cửa hàng, quán ăn"
+    ],
+    "mustTry": [
+      "Matcha latte",
+      "Cà phê"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Không gian rộng",
+      "Nhiều góc chụp ảnh"
+    ],
+    "notes": [
+      "Cuối tuần thường đông khách chụp ảnh"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "family",
+      "solo"
+    ],
+    "tags": [
+      "phong cách Nhật",
+      "check-in",
+      "hồ cá"
+    ],
+    "indoor": "both",
+    "view": false,
+    "sources": [
+      {
+        "title": "MIA.vn – Top quán cafe Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602"
+      },
+      {
+        "title": "Vietnam Airlines – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat"
+      },
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": "MIA.vn ghi 07:30–22:00; VinWonders ghi khác, nên kiểm tra fanpage trước khi đi",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Vườn Yên",
+    "nameEn": "Vuon Yen Tea & Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "vintage",
+      "quiet",
+      "japanese-style"
+    ],
+    "shortDescription": "Nhà gỗ kiểu Nhật nằm trên đồi trong hẻm Mai Anh, có khu vườn nhỏ và tầm nhìn ra đồi.",
+    "shortDescriptionEn": "A Japanese-style wooden house on a hillside lane off Mai Anh Street, with a small garden and hill views.",
+    "description": "Vườn Yên là căn nhà gỗ mang hơi hướng Nhật Bản, đặt giữa khu vườn trên sườn đồi phía tây trung tâm. Quán thiên về trà và đồ uống nhẹ, không gian chậm và ít ồn. Đường vào là hẻm nhỏ nên cần đi chậm và theo bản đồ.",
+    "address": "Hẻm 6 Mai Anh, Phường 6, Đà Lạt",
+    "area": "west",
+    "lat": 11.94926,
+    "lng": 108.42765,
+    "coordSource": "osm:node/6312483785",
+    "highlights": [
+      "Nhà gỗ phong cách Nhật",
+      "Vườn nhỏ trên đồi",
+      "Không khí yên tĩnh"
+    ],
+    "mustTry": [
+      "Trà",
+      "Cà phê"
+    ],
+    "bestTime": "Buổi sáng hoặc chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Yên tĩnh",
+      "Hợp chụp ảnh nhẹ nhàng"
+    ],
+    "notes": [
+      "Đường hẻm nhỏ, dốc",
+      "Foody có nhắc ít tương tác gần đây, nên gọi trước"
+    ],
+    "suitableFor": [
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "nhà gỗ",
+      "phong cách Nhật",
+      "yên tĩnh"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      },
+      {
+        "title": "MIA.vn – Cà phê Vườn Yên Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/ca-phe-vuon-yen-da-lat-check-in-ngoi-nha-go-nhat-ban-tho-mong-tren-doi-1475"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Tiệm cà phê Cô Bông",
+    "nameEn": "Co Bong Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "vintage"
+    ],
+    "shortDescription": "Tiệm cà phê nhỏ trên đường Yersin, bài trí theo phong cách những năm 1990.",
+    "shortDescriptionEn": "A small café on Yersin Street decorated in a 1990s retro style.",
+    "description": "Cô Bông là tiệm nhỏ dựng lại không khí gia đình Việt thập niên 90 với đồ vật cũ và bàn ghế gỗ. Phù hợp với người thích phong cách hoài niệm và chụp ảnh retro. Quán nằm trên trục Yersin, thuận đường từ trung tâm ra phía đông.",
+    "address": "238 Yersin, Đà Lạt",
+    "area": "center",
+    "lat": 11.95017,
+    "lng": 108.4566,
+    "coordSource": "osm:node/7140136187",
+    "highlights": [
+      "Bài trí thập niên 90",
+      "Nhiều đồ vật cũ để chụp ảnh"
+    ],
+    "mustTry": [
+      "Cà phê sữa"
+    ],
+    "bestTime": "Buổi sáng hoặc chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Phong cách retro rõ nét"
+    ],
+    "notes": [
+      "Giờ mở cửa và giá chưa được nguồn xác nhận"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "retro",
+      "thập niên 90",
+      "check-in"
+    ],
+    "indoor": "indoor",
+    "view": false,
+    "sources": [
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "LululoLa Coffee+",
+    "nameEn": "LululoLa Coffee+",
+    "category": "cafe",
+    "subcategories": [
+      "sunset",
+      "cloud",
+      "acoustic",
+      "valley-view"
+    ],
+    "shortDescription": "Quán cà phê trên đồi đầu đèo Prenn, nổi tiếng với view đồi núi, hoàng hôn và đêm nhạc acoustic.",
+    "shortDescriptionEn": "Hilltop café at the top of Prenn Pass known for hill views, sunsets and acoustic music nights.",
+    "description": "LululoLa nằm trên đường 3/4 gần đầu đèo Prenn, nhìn ra thung lũng và rừng thông phía nam thành phố. Ban ngày là quán cà phê ngắm cảnh, buổi tối có chương trình nhạc acoustic. Vào sáng sớm những hôm ẩm trời có thể thấy sương mây quanh các đồi.",
+    "address": "Đường 3/4, đầu đèo Prenn (đồi Cà Ri Dê), Đà Lạt",
+    "area": "south",
+    "lat": 11.92012,
+    "lng": 108.44212,
+    "coordSource": "osm:node/7236155987",
+    "highlights": [
+      "View thung lũng và rừng thông",
+      "Ngắm hoàng hôn",
+      "Đêm nhạc acoustic"
+    ],
+    "mustTry": [
+      "Cà phê",
+      "Trà nóng"
+    ],
+    "bestTime": "Chiều muộn đến tối",
+    "bestTimeTags": [
+      "sunrise",
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Kết hợp ngắm cảnh và nghe nhạc",
+      "Gần trung tâm hơn các điểm săn mây xa"
+    ],
+    "notes": [
+      "Lịch diễn và giá vé ca nhạc thay đổi theo đêm, xem fanpage trước"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "acoustic",
+      "hoàng hôn",
+      "đèo Prenn"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      },
+      {
+        "title": "MIA.vn – Lululola Coffee Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/lululola-coffee-da-lat-12641"
+      },
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnam Coracle (2022) ghi khoảng 35.000–45.000đ/đồ uống, có thể đã thay đổi",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "MIA.vn ghi 07:30–21:30; nguồn khác ghi 08:00–22:00",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Kong Coffee",
+    "nameEn": "Kong Coffee",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "sunset",
+      "acoustic",
+      "vintage"
+    ],
+    "shortDescription": "Nhà gỗ mộc trên đồi Dã Chiến, ban công nhìn ra thung lũng nhà kính, đẹp lúc hoàng hôn và về đêm.",
+    "shortDescriptionEn": "Rustic wooden house on Da Chien hill with a terrace over the greenhouse valley, lovely at sunset and night.",
+    "description": "Kong Coffee là căn nhà gỗ hai tầng trong cụm quán phía đông thành phố, lối vào rẽ từ đường Hùng Vương ở khu Dã Chiến. Tầng trên có chỗ ngồi bệt, sân thượng nhìn xuống thung lũng nhà kính sáng đèn khi trời tối. Không khí thân mật, có đàn guitar và thú cưng của quán.",
+    "address": "Đồi Dã Chiến (rẽ từ đường Hùng Vương), Đà Lạt",
+    "area": "east",
+    "lat": 11.93664,
+    "lng": 108.48337,
+    "coordSource": "osm:node/8491110017",
+    "highlights": [
+      "Thung lũng nhà kính về đêm",
+      "Nhà gỗ hai tầng ấm cúng",
+      "Có guitar, không khí acoustic"
+    ],
+    "mustTry": [
+      "Cà phê trứng",
+      "Cà phê dừa",
+      "Trà đào"
+    ],
+    "bestTime": "Hoàng hôn và buổi tối",
+    "bestTimeTags": [
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "View đêm đẹp",
+      "Giá hợp lý theo các nguồn"
+    ],
+    "notes": [
+      "Trên đồi gió lạnh, nên mang áo khoác",
+      "Đường vào nhỏ, dốc"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nhà gỗ",
+      "view đêm",
+      "Trại Mát"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "MIA.vn – Kong Coffee Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/kong-coffee-da-lat-22237"
+      },
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 40000,
+    "priceMax": 200000,
+    "priceNote": "Khoảng 40.000–200.000đ (Foody)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "22:00"
+    },
+    "hoursText": "07:30–22:00 theo Toplist; Foody ghi đang cập nhật",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Sunny Farm",
+    "nameEn": "Sunny Farm",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "checkin"
+    ],
+    "shortDescription": "Nông trại kiểu châu Âu kiêm quán nước ở khu Trại Mát, có khu nhà nhìn ra thung lũng nhà kính.",
+    "shortDescriptionEn": "European-style farm café in the Trai Mat area with seating overlooking the greenhouse valley.",
+    "description": "Sunny Farm là khu nông trại nhỏ với nhà gỗ, vườn và nhiều góc chụp ảnh, phục vụ cà phê, cacao, nước ép và trà. Khu ngồi trên cao nhìn ra thung lũng, buổi tối đèn nhà kính tạo cảnh đẹp. Một số phản hồi trên Foody nói cơ sở vật chất đã xuống cấp, nên cân nhắc.",
+    "address": "Dốc 7, Trại Mát (đường Tự Phước), Phường 11, Đà Lạt",
+    "area": "east",
+    "lat": 11.94487,
+    "lng": 108.48841,
+    "coordSource": "osm:node/6418806785",
+    "highlights": [
+      "Nông trại phong cách châu Âu",
+      "Thung lũng nhà kính về đêm",
+      "Nhiều góc chụp ảnh"
+    ],
+    "mustTry": [
+      "Cacao nóng",
+      "Trà thảo mộc"
+    ],
+    "bestTime": "Chiều muộn và tối",
+    "bestTimeTags": [
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Không gian rộng cho nhóm"
+    ],
+    "notes": [
+      "Có phản hồi cơ sở xuống cấp (Foody)",
+      "Đường dốc"
+    ],
+    "suitableFor": [
+      "friends",
+      "family",
+      "couple"
+    ],
+    "tags": [
+      "nông trại",
+      "thung lũng",
+      "Trại Mát"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Foody – Sunny Farm",
+        "url": "https://www.foody.vn/lam-dong/sunny-farm"
+      },
+      {
+        "title": "MIA.vn – Sunny Farm Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/sunny-farm-da-lat-ban-muon-vui-ve-u-moi-ban-ve-team-minh-1564"
+      },
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 40000,
+    "priceMax": 100000,
+    "priceNote": "Khoảng 40.000–100.000đ (Vietnam Airlines travel guide)",
+    "isFree": false,
+    "hours": {
+      "open": "06:30",
+      "close": "22:00"
+    },
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Lời Của Gió",
+    "nameEn": "Loi Cua Gio Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "sunset"
+    ],
+    "shortDescription": "Quán cà phê kiêm BBQ gần Xóm Lèo, nhìn ra thung lũng đèn nhà kính vào buổi tối.",
+    "shortDescriptionEn": "Café and BBQ spot near Xom Leo overlooking the lantern-lit greenhouse valley at night.",
+    "description": "Lời Của Gió nằm trên đường Huỳnh Tấn Phát, cụm quán ngắm cảnh phía đông Đà Lạt. Ban ngày là quán cà phê ngắm đồi, buổi tối có thêm nướng BBQ và cảnh thung lũng sáng đèn. Hợp với nhóm bạn muốn ngồi lâu từ chiều đến tối.",
+    "address": "Huỳnh Tấn Phát, Phường 11, Đà Lạt",
+    "area": "east",
+    "lat": 11.94998,
+    "lng": 108.49122,
+    "coordSource": "osm:node/11840626298",
+    "highlights": [
+      "View thung lũng nhà kính về đêm",
+      "Có BBQ buổi tối",
+      "Ngắm hoàng hôn"
+    ],
+    "mustTry": [
+      "Cà phê",
+      "BBQ"
+    ],
+    "bestTime": "Từ chiều muộn đến tối",
+    "bestTimeTags": [
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Kết hợp ăn tối và cà phê"
+    ],
+    "notes": [
+      "Xa trung tâm vài km, nên đi xe máy hoặc taxi"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple",
+      "family"
+    ],
+    "tags": [
+      "BBQ",
+      "thung lũng",
+      "Xóm Lèo"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 45000,
+    "priceMax": 60000,
+    "priceNote": "Khoảng 45.000–60.000đ (Vietnam Airlines travel guide)",
+    "isFree": false,
+    "hours": {
+      "open": "08:00",
+      "close": "19:00"
+    },
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Tiệm cà phê Cheo Veooo",
+    "nameEn": "Cheo Veooo Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "sunset",
+      "pine-view",
+      "quiet"
+    ],
+    "shortDescription": "Tiệm nhỏ mộc mạc ẩn trong hẻm Dã Chiến, nhìn ra sườn đồi thông, đẹp lúc hoàng hôn.",
+    "shortDescriptionEn": "A small rustic café tucked in Da Chien lane, overlooking pine slopes, best at sunset.",
+    "description": "Cheo Veooo là quán nhỏ nằm cheo leo bên sườn đồi trong hẻm 116 Hùng Vương, xung quanh là cây cối và rừng thông. Không gian mộc, ít bàn, có mấy chú chó của quán. Thời điểm đẹp nhất là chiều muộn khi nắng chiếu ngang đồi.",
+    "address": "116 Hùng Vương (hẻm Dã Chiến), Phường 11, Đà Lạt",
+    "area": "east",
+    "lat": 11.93828,
+    "lng": 108.48229,
+    "coordSource": "osm:node/11921050670",
+    "highlights": [
+      "Sườn đồi thông",
+      "Hoàng hôn",
+      "Không gian nhỏ, mộc"
+    ],
+    "mustTry": [
+      "Cà phê",
+      "Trà nóng"
+    ],
+    "bestTime": "Chiều muộn",
+    "bestTimeTags": [
+      "afternoon",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Yên tĩnh, ít ồn"
+    ],
+    "notes": [
+      "Vietnam Coracle từng ghi nhận quán đóng cửa khi ghé, nên kiểm tra trước",
+      "Đường vào hẹp, dốc"
+    ],
+    "suitableFor": [
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "rừng thông",
+      "hoàng hôn",
+      "Dã Chiến"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat"
+      },
+      {
+        "title": "MIA.vn – Top quán cafe Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-da-lat-18602"
+      },
+      {
+        "title": "MIA.vn – Top quán cafe săn mây Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-san-may-da-lat-21061"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Rừng Na Uy Cafe",
+    "nameEn": "Rung Na Uy Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "pine-view"
+    ],
+    "shortDescription": "Quán cà phê trong cụm quán đồi Dã Chiến, nhìn ra thung lũng và rừng thông phía đông thành phố.",
+    "shortDescriptionEn": "Café in the Da Chien hill cluster looking over the valley and pine forest east of the city.",
+    "description": "Rừng Na Uy nằm cạnh các quán Lò Sấy, Con Tù Lì trong khu Hùng Vương – Dã Chiến, nơi tập trung nhiều quán ngắm thung lũng. Quán phù hợp để ghé kết hợp khi đi một vòng các quán view ở khu này. Thông tin giờ mở cửa và giá chưa được nguồn nào xác nhận rõ.",
+    "address": "116 Hùng Vương, Phường 11, Đà Lạt",
+    "area": "east",
+    "lat": 11.93819,
+    "lng": 108.48332,
+    "coordSource": "osm:node/11921029237",
+    "highlights": [
+      "View thung lũng",
+      "Cụm quán ngắm cảnh Dã Chiến"
+    ],
+    "mustTry": [],
+    "bestTime": "Chiều muộn",
+    "bestTimeTags": [
+      "afternoon",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Có thể ghé cùng nhiều quán lân cận"
+    ],
+    "notes": [
+      "Chưa có nguồn xác nhận giờ mở cửa, nên kiểm tra trước"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "thung lũng",
+      "rừng thông",
+      "Dã Chiến"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 60000,
+    "priceMax": 80000,
+    "priceNote": "Khoảng 60.000–80.000đ (Vietnam Airlines travel guide)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Thơm",
+    "nameEn": "Thom Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "quiet"
+    ],
+    "shortDescription": "Quán cà phê nhỏ nhẹ nhàng trên đường Đống Đa, bài trí thơ mộng, hợp ngồi trò chuyện.",
+    "shortDescriptionEn": "A gentle little café on Dong Da Street with poetic decor, good for quiet conversation.",
+    "description": "Thơm là quán cà phê nhỏ với cách bài trí nhẹ nhàng, nhiều chi tiết dịu mắt. Quán nằm ở khu Đống Đa phía nam trung tâm, gần đường 3/4. Phù hợp với người tìm chỗ yên tĩnh thay vì các quán đông khách check-in.",
+    "address": "3bis Đống Đa, Phường 3, Đà Lạt",
+    "area": "south",
+    "lat": 11.9237,
+    "lng": 108.4449,
+    "coordSource": "osm:way/1308548095",
+    "highlights": [
+      "Không gian nhẹ nhàng",
+      "Yên tĩnh"
+    ],
+    "mustTry": [
+      "Cà phê"
+    ],
+    "bestTime": "Buổi sáng hoặc chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Ít ồn ào"
+    ],
+    "notes": [
+      "Giờ mở cửa chưa được nguồn xác nhận"
+    ],
+    "suitableFor": [
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "yên tĩnh",
+      "nhẹ nhàng"
+    ],
+    "indoor": "both",
+    "view": false,
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cafe-da-lat"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 39000,
+    "priceMax": 55000,
+    "priceNote": "Khoảng 39.000–55.000đ/món (MIA.vn, 12/2026)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "19:30"
+    },
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Airdream Forest Station",
+    "nameEn": "Airdream Forest Station",
+    "category": "cafe",
+    "subcategories": [
+      "pine-view",
+      "valley-view",
+      "quiet"
+    ],
+    "shortDescription": "Quán nhà kính tối giản giữa thông già trên đồi, có lối đi gỗ nhìn xuống thung lũng.",
+    "shortDescriptionEn": "Minimalist glasshouse café among old pines on a hill, with wooden walkways over the valley.",
+    "description": "Airdream Forest Station là quán kiến trúc nhà kính đặt giữa những cây thông lâu năm trên đường Trần Quang Diệu. Lối đi gỗ dẫn ra khu ngồi nhìn xuống thung lũng xanh. Ngoài cà phê và trà trái cây, quán có pizza gấp phô mai ăn kèm mật ong.",
+    "address": "07 Trần Quang Diệu, Đà Lạt",
+    "area": "east",
+    "lat": 11.94243,
+    "lng": 108.46394,
+    "coordSource": "osm:node/13906434601",
+    "highlights": [
+      "Nhà kính giữa rừng thông",
+      "Lối đi gỗ nhìn thung lũng",
+      "Sương sớm và nắng chiều"
+    ],
+    "mustTry": [
+      "Pizza gấp phô mai mật ong",
+      "Trà xoài chanh dây",
+      "Cà phê đen"
+    ],
+    "bestTime": "Sáng sớm hoặc chiều muộn",
+    "bestTimeTags": [
+      "morning",
+      "sunset"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Gần trung tâm",
+      "Có đồ ăn nhẹ"
+    ],
+    "notes": [
+      "Đóng cửa khá sớm (19:30)"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nhà kính",
+      "rừng thông",
+      "thung lũng"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "MIA.vn – Review Airdream cafe Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/review-airdream-cafe-da-lat-22242"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Mytour ghi khoảng 80.000–110.000đ/đồ uống; nguồn khác ghi khác, giá có thể đã thay đổi",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Các nguồn ghi khoảng 06:00–08:00 đến 17:00, không thống nhất",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Mê Linh Coffee Garden",
+    "nameEn": "Me Linh Coffee Garden",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "farm"
+    ],
+    "shortDescription": "Vườn cà phê ở Tà Nung với các bục ngắm cảnh nhìn ra đồi cà phê và thung lũng.",
+    "shortDescriptionEn": "A coffee garden in Ta Nung with viewing decks over coffee slopes and valleys.",
+    "description": "Mê Linh Coffee Garden nằm ở xã Tà Nung, cách trung tâm khoảng 20 km theo hướng đèo Tà Nung. Quán gắn với vườn cà phê và nổi tiếng với cà phê chồn, khách có thể xem cây cà phê và ngồi trên các bục nhìn ra đồi. Giá đồ uống cao hơn mặt bằng chung theo nhiều đánh giá.",
+    "address": "Tổ 20, Thôn 4, xã Tà Nung, Đà Lạt",
+    "area": "west",
+    "lat": 11.89975,
+    "lng": 108.34784,
+    "coordSource": "osm:node/13757722501",
+    "highlights": [
+      "Vườn cà phê và cà phê chồn",
+      "Bục ngắm đồi thung lũng",
+      "Kết hợp đi Tà Nung"
+    ],
+    "mustTry": [
+      "Cà phê chồn",
+      "Cà phê sữa"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Cảnh đồi rộng",
+      "Tìm hiểu cây cà phê"
+    ],
+    "notes": [
+      "Xa trung tâm khoảng 20 km",
+      "Giá cao hơn mặt bằng"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "Tà Nung",
+      "vườn cà phê",
+      "cà phê chồn"
+    ],
+    "indoor": "outdoor",
+    "view": true,
+    "sources": [
+      {
+        "title": "MIA.vn – Mê Linh Coffee Garden",
+        "url": "https://mia.vn/cam-nang-du-lich/me-linh-coffee-garden-thien-duong-song-ao-sieu-hot-tai-da-lat-1529"
+      },
+      {
+        "title": "Mytour – Mê Linh Coffee Garden",
+        "url": "https://mytour.vn/vi/blog/bai-viet/me-linh-coffee-garden-noi-song-ao-noi-tieng-khong-the-bo-qua-o-da-lat.html"
+      },
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnam Coracle (2022) ghi từ khoảng 50.000đ/đồ uống",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Dalat Mountain View",
+    "nameEn": "Dalat Mountain View",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "pine-view",
+      "cloud"
+    ],
+    "shortDescription": "Quán trên đường Hoàng Hoa Thám có sàn gỗ nhìn xuống thung lũng thông sâu và rìa thành phố.",
+    "shortDescriptionEn": "Café on Hoang Hoa Tham Street with a deck over a deep pine valley and the city edge.",
+    "description": "Dalat Mountain View có sảnh lớn và sàn gỗ hướng ra thung lũng phủ thông ở phía đông nam thành phố. Sáng sớm những ngày ẩm có thể có sương mây trên thung lũng. Quán nằm cùng con đường với nhiều quán view khác nên dễ kết hợp.",
+    "address": "25 Hoàng Hoa Thám, Đà Lạt",
+    "area": "east",
+    "lat": 11.93853,
+    "lng": 108.46336,
+    "coordSource": "osm:node/10846172405",
+    "highlights": [
+      "Sàn gỗ nhìn thung lũng thông",
+      "Sương sớm",
+      "Gần trung tâm"
+    ],
+    "mustTry": [
+      "Cà phê"
+    ],
+    "bestTime": "Sáng sớm",
+    "bestTimeTags": [
+      "sunrise",
+      "morning"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Không quá xa trung tâm"
+    ],
+    "notes": [
+      "Giờ mở cửa chưa được nguồn xác nhận"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "family"
+    ],
+    "tags": [
+      "săn mây",
+      "thung lũng",
+      "Hoàng Hoa Thám"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      },
+      {
+        "title": "MIA.vn – Top quán cafe săn mây Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-san-may-da-lat-21061"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnam Coracle (2022) ghi khoảng 25.000–30.000đ/đồ uống, có thể đã thay đổi",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "The Coffee Gió Đà Lạt",
+    "nameEn": "The Coffee Gio Da Lat",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view"
+    ],
+    "shortDescription": "Quán nhiều tầng bậc thang trên Hoàng Hoa Thám, nhìn ra thung lũng, nhà vườn và đồi thông.",
+    "shortDescriptionEn": "Multi-level terraced café on Hoang Hoa Tham with views of the valley, gardens and pine hills.",
+    "description": "Quán xây theo nhiều tầng bậc trên sườn đồi, mỗi tầng có chỗ ngồi hướng ra thung lũng và đồi thông xa xa. Vietnam Coracle ghi nhận mức giá khá mềm so với các quán view. Nằm cạnh Dalat Mountain View và The Hillside nên dễ so sánh và chọn chỗ.",
+    "address": "33 Hoàng Hoa Thám, Đà Lạt",
+    "area": "east",
+    "lat": 11.93866,
+    "lng": 108.46352,
+    "coordSource": "osm:node/11899893285",
+    "highlights": [
+      "Nhiều tầng bậc thang",
+      "View thung lũng"
+    ],
+    "mustTry": [
+      "Cà phê"
+    ],
+    "bestTime": "Buổi sáng hoặc chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Giá mềm theo nguồn"
+    ],
+    "notes": [
+      "Giờ mở cửa chưa được nguồn xác nhận"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "thung lũng",
+      "Hoàng Hoa Thám"
+    ],
+    "indoor": "outdoor",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": {
+      "open": "08:00",
+      "close": "23:00"
+    },
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "The Hillside Cafe",
+    "nameEn": "The Hillside Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "vintage"
+    ],
+    "shortDescription": "Quán gỗ tre trên đồi đường Hoàng Hoa Thám, phong cách vintage hòa với thiên nhiên.",
+    "shortDescriptionEn": "Wood-and-bamboo hillside café on Hoang Hoa Tham Street with a vintage, nature-blended feel.",
+    "description": "The Hillside dùng nhiều vật liệu gỗ, tre và cây xanh, tạo không gian thoáng nhìn ra núi đồi. Quán được giới trẻ chọn làm điểm hẹn và chụp ảnh. Mở đến khá muộn nên có thể ghé cả buổi tối.",
+    "address": "26 Hoàng Hoa Thám, Phường 10, Đà Lạt",
+    "area": "east",
+    "lat": 11.93823,
+    "lng": 108.46343,
+    "coordSource": "osm:node/11921053068",
+    "highlights": [
+      "Thiết kế gỗ tre",
+      "View đồi núi",
+      "Mở đến tối muộn"
+    ],
+    "mustTry": [
+      "Cà phê"
+    ],
+    "bestTime": "Chiều hoặc tối",
+    "bestTimeTags": [
+      "afternoon",
+      "evening"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Không gian thoáng"
+    ],
+    "notes": [
+      "Không nhầm với Hill Hill Dalat ở 132 Hoàng Hoa Thám"
+    ],
+    "suitableFor": [
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "vintage",
+      "gỗ tre",
+      "Hoàng Hoa Thám"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Cafe Đà Lạt",
+        "url": "https://www.vietnamairlines.com/hk/vi/plan-book/travel/travel-guide/cafe-da-lat"
+      },
+      {
+        "title": "Wanderlog – The Hillside Cafe Đà Lạt",
+        "url": "https://wanderlog.com/place/details/7195904/the-hillside-cafe-%C4%91%C3%A0-l%E1%BA%A1t"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnam Coracle (2022) ghi khoảng 50.000–70.000đ/đồ uống; tour rang pha có giá riêng trên Klook",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Twin Beans Farm",
+    "nameEn": "Twin Beans Farm",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "farm",
+      "quiet"
+    ],
+    "shortDescription": "Trang trại cà phê Arabica ở Đạ Sar, Lạc Dương, có quán nhìn ra thung lũng và lớp rang pha cà phê.",
+    "shortDescriptionEn": "Arabica coffee farm in Da Sar, Lac Duong, with a valley-view café and roasting workshops.",
+    "description": "Twin Beans Farm nằm trong thung lũng thông gần khu Lang Biang, cách trung tâm khoảng 20 km. Ngoài uống cà phê nhìn ra nông trại và đồi núi, khách có thể đặt tour tham quan vườn, rang và pha cà phê. Hợp cho người muốn một buổi sáng yên tĩnh ngoài phố.",
+    "address": "Xã Đạ Sar, huyện Lạc Dương, Lâm Đồng",
+    "area": "north",
+    "lat": 12.06004,
+    "lng": 108.47035,
+    "coordSource": "osm:way/1593663315",
+    "highlights": [
+      "Vườn cà phê Arabica",
+      "Workshop rang và pha",
+      "View thung lũng thông"
+    ],
+    "mustTry": [
+      "Cà phê Arabica của trang trại"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Trải nghiệm cà phê từ cây đến ly",
+      "Yên tĩnh"
+    ],
+    "notes": [
+      "Cách trung tâm khoảng 20 km (40 phút)",
+      "Giờ mở cửa chưa được xác nhận, nên liên hệ trước"
+    ],
+    "suitableFor": [
+      "solo",
+      "couple",
+      "friends",
+      "family"
+    ],
+    "tags": [
+      "nông trại",
+      "Lạc Dương",
+      "arabica"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      },
+      {
+        "title": "Klook – Coffee roasting & tasting by Twin Beans Farm",
+        "url": "https://www.klook.com/activity/166994-hands-on-coffee-roasting-tasting-experience-by-twin-beans-farm"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Cloud9 Cầu Đất",
+    "nameEn": "Cloud9 & Cloud View Glamping",
+    "category": "cafe",
+    "subcategories": [
+      "cloud",
+      "camping"
+    ],
+    "shortDescription": "Khu cà phê kiêm glamping trên đồi Cầu Đất – Trạm Hành, gần các điểm săn mây nổi tiếng.",
+    "shortDescriptionEn": "Café and glamping site on the Cau Dat – Tram Hanh hills, close to well-known cloud-hunting spots.",
+    "description": "Cloud9 nằm ở vùng đồi Trạm Hành thuộc phường Xuân Trường, gần Cầu Gỗ và Cầu Đất Panorama. Nơi đây vừa là điểm uống cà phê ngắm biển mây buổi sớm, vừa có lều glamping để nghỉ qua đêm. Cách trung tâm khoảng 25 km nên cần xuất phát rất sớm nếu muốn đón mây.",
+    "address": "Khu vực đồi chè Trạm Hành, phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.89293,
+    "lng": 108.56698,
+    "coordSource": "osm:way/1391378372",
+    "highlights": [
+      "Săn mây lúc bình minh",
+      "Glamping qua đêm",
+      "Gần đồi chè Cầu Đất"
+    ],
+    "mustTry": [
+      "Cà phê nóng"
+    ],
+    "bestTime": "Bình minh",
+    "bestTimeTags": [
+      "sunrise",
+      "morning"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Có chỗ ngủ lại để đón mây sớm"
+    ],
+    "notes": [
+      "Xa trung tâm khoảng 25 km, đường đêm lạnh",
+      "Mây phụ thuộc thời tiết",
+      "Giờ mở cửa quán và giá chưa được nguồn xác nhận"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "săn mây",
+      "Cầu Đất",
+      "glamping"
+    ],
+    "indoor": "outdoor",
+    "view": true,
+    "sources": [
+      {
+        "title": "Trip.com – Cloud9 and Cloud View Glamping",
+        "url": "https://uk.trip.com/hotels/tram-hanh-hotel-detail-119237139/cloud9-and-cloud-view-glamping"
+      },
+      {
+        "title": "Expedia – Cloud9 & Cloud View Glamping",
+        "url": "https://www.expedia.com/Da-Lat-Hotels-Cloud9-Cloud-View-Glamping.h111710671.Hotel-Information"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": 60000,
+    "priceMax": 80000,
+    "priceNote": "Đồ uống khoảng 60.000–80.000đ (Toplist)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Nhạc tối từ thứ 4 đến chủ nhật (Foody); giờ cụ thể các nguồn ghi khác nhau",
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Mộc Căn Nhà Xưa",
+    "nameEn": "Moc Can Nha Xua Guitar Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "acoustic",
+      "vintage"
+    ],
+    "shortDescription": "Quán guitar trong căn nhà cũ giữa vườn nhỏ, buổi tối khách có thể cùng hát và đàn.",
+    "shortDescriptionEn": "A guitar café in an old house with a small garden where guests can sing and play in the evenings.",
+    "description": "Mộc Căn Nhà Xưa là căn nhà cũ trên sườn đồi thông đường Ba Tháng Tư, nổi tiếng với những buổi tối đàn hát mộc. Khách có thể ngồi nghe hoặc tự cầm đàn hát cùng nhóm nhạc của quán. Không khí gần gũi, hợp với người yêu nhạc acoustic.",
+    "address": "31B Ba Tháng Tư, Phường 3, Đà Lạt",
+    "area": "south",
+    "lat": 11.92479,
+    "lng": 108.447,
+    "coordSource": "osm:node/11918234758",
+    "highlights": [
+      "Đàn hát mộc buổi tối",
+      "Khách được cùng hát",
+      "Nhà xưa giữa vườn"
+    ],
+    "mustTry": [
+      "Trà nóng",
+      "Cà phê"
+    ],
+    "bestTime": "Buổi tối",
+    "bestTimeTags": [
+      "evening",
+      "night"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Không khí âm nhạc thân mật"
+    ],
+    "notes": [
+      "Đồ uống hơi cao giá theo một số nguồn"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "acoustic",
+      "guitar",
+      "nhà xưa"
+    ],
+    "indoor": "indoor",
+    "view": false,
+    "sources": [
+      {
+        "title": "Toplist – Quán cafe nghe nhạc acoustic tại Đà Lạt",
+        "url": "https://toplist.vn/top-list/quan-cafe-quan-ruou-nghe-nhac-acoustic-lang-man-nhat-tai-da-lat-33411.htm"
+      },
+      {
+        "title": "Foody – Cafe có nhạc sống Lâm Đồng",
+        "url": "https://www.foody.vn/lam-dong/cafe-co-nhac-song"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnam Coracle (2022) ghi khoảng 55.000–65.000đ/đồ uống; Foody đánh giá giá khá cao",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": true,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Thủy Tạ",
+    "nameEn": "Thuy Ta Restaurant & Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "sunset",
+      "lake-view"
+    ],
+    "shortDescription": "Nhà hàng – cà phê nằm trên mặt hồ Xuân Hương, chỗ ngồi ngoài trời nhìn thẳng ra hồ.",
+    "shortDescriptionEn": "Restaurant and café built over Xuan Huong Lake, with outdoor seats facing the water.",
+    "description": "Thủy Tạ là công trình nằm sát mặt nước hồ Xuân Hương, từ lâu đã là điểm hẹn quen của người Đà Lạt. Ngồi ngoài hiên có thể ngắm hồ lúc sáng sớm hoặc hoàng hôn. Giá đồ uống cao hơn mặt bằng chung và phục vụ đôi khi chậm theo đánh giá trên Foody.",
+    "address": "Bờ hồ Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.94001,
+    "lng": 108.44209,
+    "coordSource": "osm:node/1150940211",
+    "highlights": [
+      "Ngồi ngay trên mặt hồ Xuân Hương",
+      "Ngắm hồ lúc bình minh, hoàng hôn",
+      "Vị trí trung tâm"
+    ],
+    "mustTry": [
+      "Cà phê"
+    ],
+    "bestTime": "Sáng sớm hoặc hoàng hôn",
+    "bestTimeTags": [
+      "sunrise",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "View hồ hiếm có",
+      "Dễ kết hợp dạo hồ"
+    ],
+    "notes": [
+      "Giá cao hơn mặt bằng",
+      "Phục vụ có lúc chậm (Foody)"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "hồ Xuân Hương",
+      "trung tâm",
+      "biểu tượng"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Foody – Thủy Tạ nhà hàng cafe",
+        "url": "https://www.foody.vn/lam-dong/thuy-ta-nha-hang-cafe"
+      },
+      {
+        "title": "Báo Lâm Đồng – Thủy Tạ Đà Lạt",
+        "url": "https://baolamdong.vn/thuy-ta-da-lat-tu-dam-ech-den-ca-phe-run-388586.html"
+      },
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Cà phê F Cánh Đồng Hoa",
+    "nameEn": "F Flower Field Cafe",
+    "category": "cafe",
+    "subcategories": [
+      "checkin",
+      "flower-garden"
+    ],
+    "shortDescription": "Quán cà phê cạnh cánh đồng hoa trên đường lánh nạn đèo Mimosa, nhiều góc chụp ảnh.",
+    "shortDescriptionEn": "Café beside a flower field on the Mimosa Pass escape road, with many photo spots.",
+    "description": "Quán nằm bên cánh đồng hoa ở khu vực đèo Mimosa phía nam thành phố. Khách đến chủ yếu để dạo giữa hoa và chụp ảnh, rồi ngồi uống nước ngắm đồi. Loại hoa thay đổi theo mùa nên cảnh mỗi lúc một khác.",
+    "address": "Đường lánh nạn 1, đèo Mimosa, Đà Lạt",
+    "area": "south",
+    "lat": 11.9078,
+    "lng": 108.45958,
+    "coordSource": "osm:node/5676981613",
+    "highlights": [
+      "Cánh đồng hoa",
+      "Góc chụp ảnh",
+      "Không khí ngoại ô"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng nắng nhẹ",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Cảnh hoa đẹp cho ảnh"
+    ],
+    "notes": [
+      "Hoa theo mùa, có thể không nở rộ quanh năm",
+      "Giờ mở cửa và giá chưa được nguồn xác nhận"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "family"
+    ],
+    "tags": [
+      "cánh đồng hoa",
+      "đèo Mimosa",
+      "check-in"
+    ],
+    "indoor": "outdoor",
+    "view": true,
+    "sources": [
+      {
+        "title": "VinWonders – Quán cà phê đẹp ở Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/quan-ca-phe-dep-o-da-lat/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Tour nửa ngày 700.000đ/người, gồm bữa trưa (vietnam.travel); giá đồ uống chưa được nguồn nêu",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "K'Ho Coffee",
+    "nameEn": "K'Ho Coffee",
+    "category": "cafe",
+    "subcategories": [
+      "quiet",
+      "farm",
+      "specialty"
+    ],
+    "shortDescription": "Hợp tác xã cà phê của người K'Ho dưới chân Lang Biang, phục vụ cà phê Arabica tự trồng và rang.",
+    "shortDescriptionEn": "A K'Ho community coffee cooperative at the foot of Langbiang, serving Arabica they grow and roast.",
+    "description": "K'Ho Coffee do gia đình chị Rolan thành lập năm 2012 tại làng dưới chân núi Lang Biang, cách trung tâm khoảng 10 km. Cà phê Arabica được trồng, sơ chế và rang ngay tại chỗ, có tour nửa ngày tham quan vườn. Nơi đây yên tĩnh, phù hợp người muốn hiểu thêm về cà phê Đà Lạt và cộng đồng bản địa.",
+    "address": "Làng Bonneur'C, Lạc Dương (chân núi Lang Biang)",
+    "area": "north",
+    "lat": 12.00999,
+    "lng": 108.41306,
+    "coordSource": "osm:node/4798005122",
+    "highlights": [
+      "Cà phê Arabica của người K'Ho",
+      "Tour vườn và sơ chế",
+      "Gần núi Lang Biang"
+    ],
+    "mustTry": [
+      "Cà phê Arabica pha tay"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Câu chuyện cộng đồng bản địa",
+      "Cà phê đặc sản"
+    ],
+    "notes": [
+      "Cách trung tâm khoảng 10 km",
+      "Tour nên đặt trước"
+    ],
+    "suitableFor": [
+      "solo",
+      "couple",
+      "family"
+    ],
+    "tags": [
+      "Lang Biang",
+      "arabica",
+      "cộng đồng"
+    ],
+    "indoor": "both",
+    "view": false,
+    "sources": [
+      {
+        "title": "Vietnam Tourism – A tour for coffee lovers in Da Lat",
+        "url": "https://vietnam.travel/things-to-do/da-lat-tour-coffee-lovers"
+      },
+      {
+        "title": "Lonely Planet – K'Ho Coffee",
+        "url": "https://www.lonelyplanet.com/vietnam/dalat/attractions/kho-coffee/a/poi-sig/1526225/1316169"
+      },
+      {
+        "title": "Vietnam Coracle – 19 coffee shops in Da Lat with a view",
+        "url": "https://vietnamcoracle.com/19-coffee-shops-in-da-lat-with-a-view"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": {
+      "open": "08:00",
+      "close": "21:00"
+    },
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "name": "Gâu Garden",
+    "nameEn": "Gau Garden Coffee",
+    "category": "cafe",
+    "subcategories": [
+      "valley-view",
+      "cloud",
+      "pet-friendly"
+    ],
+    "shortDescription": "Quán cà phê sân vườn có nhiều chó cưng trên đường Trần Quang Diệu, nhìn ra thung lũng.",
+    "shortDescriptionEn": "Garden café with resident dogs on Tran Quang Dieu Street, overlooking the valley.",
+    "description": "Gâu Garden là quán sân vườn nơi khách có thể chơi với những chú chó của quán. Khu vườn nằm trên dốc nhìn ra thung lũng, được MIA.vn đưa vào danh sách quán săn mây gần trung tâm. Hợp với nhóm bạn trẻ và gia đình có trẻ thích thú cưng.",
+    "address": "2/2 Trần Quang Diệu, Phường 10, Đà Lạt",
+    "area": "east",
+    "lat": 11.94188,
+    "lng": 108.4671,
+    "coordSource": "osm:node/5955859585",
+    "highlights": [
+      "Chơi với chó cưng",
+      "Sân vườn nhìn thung lũng"
+    ],
+    "mustTry": [
+      "Cà phê",
+      "Bữa sáng"
+    ],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Thú vị với người yêu chó",
+      "Gần trung tâm"
+    ],
+    "notes": [
+      "Người sợ chó nên cân nhắc",
+      "Foody ghi ít tương tác gần đây, nên kiểm tra fanpage"
+    ],
+    "suitableFor": [
+      "friends",
+      "family",
+      "couple"
+    ],
+    "tags": [
+      "thú cưng",
+      "sân vườn",
+      "săn mây"
+    ],
+    "indoor": "both",
+    "view": true,
+    "sources": [
+      {
+        "title": "Mytour – Gâu Garden Coffee",
+        "url": "https://mytour.vn/vi/blog/bai-viet/gau-garden-coffee-diem-hen-cua-nhung-ban-tre-dam-me-thu-cung.html"
+      },
+      {
+        "title": "MIA.vn – Top quán cafe săn mây Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-san-may-da-lat-21061"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Dalat_Palace_Hotel.jpg/1600px-Dalat_Palace_Hotel.jpg",
+        "alt": "Khách sạn Dalat Palace nhìn từ bên ngoài",
+        "credit": "Diane Selwyn",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg"
+      }
+    ],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Dalat Palace Heritage Hotel",
+    "nameEn": "Dalat Palace Heritage Hotel",
+    "category": "stay",
+    "subcategories": [
+      "hotel",
+      "heritage",
+      "luxury"
+    ],
+    "shortDescription": "Khách sạn di sản khánh thành năm 1922 bên hồ Xuân Hương, kiến trúc Pháp cổ điển.",
+    "shortDescriptionEn": "Heritage hotel opened in 1922 on Xuan Huong Lake, with classic French architecture.",
+    "description": "Dalat Palace là một trong những khách sạn lâu đời nhất Đà Lạt, khởi công năm 1916 và khánh thành năm 1922, từng mang tên Sofitel Dalat Palace. Tòa nhà nằm trên đồi nhìn xuống hồ Xuân Hương, nội thất mang phong cách cổ điển châu Âu. Phù hợp với khách muốn trải nghiệm lưu trú sang trọng gắn với lịch sử thành phố.",
+    "address": "2 Trần Phú, Phường 3, Đà Lạt",
+    "area": "center",
+    "lat": 11.93758,
+    "lng": 108.44048,
+    "coordSource": "wikidata:Q5210229",
+    "highlights": [
+      "Kiến trúc Pháp từ 1922",
+      "View hồ Xuân Hương",
+      "Vườn rộng trên đồi"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Lịch sử và vị trí đẹp",
+      "Đi bộ ra hồ"
+    ],
+    "notes": [
+      "Mức giá cao cấp, nên xem giá trên trang đặt phòng"
+    ],
+    "suitableFor": [
+      "couple",
+      "family"
+    ],
+    "tags": [
+      "di sản",
+      "cao cấp",
+      "hồ Xuân Hương"
+    ],
+    "view": true,
+    "sources": [
+      {
+        "title": "Wikipedia – Dalat Palace Hotel",
+        "url": "https://en.wikipedia.org/wiki/Dalat_Palace_Hotel"
+      },
+      {
+        "title": "Expedia – Dalat Palace Heritage Hotel",
+        "url": "https://www.expedia.com/Da-Lat-Hotels-Dalat-Palace-Heritage-Hotel.h24366.Hotel-Information"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dalat_Hotel_Du_Parc_06.jpg/1600px-Dalat_Hotel_Du_Parc_06.jpg",
+        "alt": "Mặt tiền khách sạn Du Parc Đà Lạt",
+        "credit": "Diane Selwyn",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_Hotel_Du_Parc_06.jpg"
+      }
+    ],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Du Parc Hotel Dalat",
+    "nameEn": "Du Parc Hotel Dalat",
+    "category": "stay",
+    "subcategories": [
+      "hotel",
+      "heritage"
+    ],
+    "shortDescription": "Khách sạn kiến trúc Art Deco thời Pháp trên đường Trần Phú, gần nhà thờ Con Gà và hồ Xuân Hương.",
+    "shortDescriptionEn": "French-era Art Deco hotel on Tran Phu Street near the Rooster Church and Xuan Huong Lake.",
+    "description": "Du Parc là khách sạn cổ mang phong cách Art Deco nằm cạnh trung tâm hội nghị trên đường Trần Phú. Vị trí thuận tiện để đi bộ tới nhà thờ Con Gà, hồ Xuân Hương và chợ Đà Lạt. Phù hợp với khách thích không khí cổ điển nhưng muốn mức giá mềm hơn các khách sạn di sản hạng sang.",
+    "address": "15 Trần Phú, Phường 3, Đà Lạt",
+    "area": "center",
+    "lat": 11.93671,
+    "lng": 108.43902,
+    "coordSource": "osm:node/1152351891",
+    "highlights": [
+      "Kiến trúc Art Deco",
+      "Gần nhà thờ Con Gà",
+      "Nhà hàng Le Bistro"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Vị trí trung tâm",
+      "Không khí cổ điển"
+    ],
+    "notes": [
+      "Thông tin đỗ xe không thống nhất giữa các trang đặt phòng"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "solo"
+    ],
+    "tags": [
+      "di sản",
+      "Art Deco",
+      "trung tâm"
+    ],
+    "view": false,
+    "sources": [
+      {
+        "title": "MIA.vn – Du Parc Hotel Dalat review",
+        "url": "https://mia.vn/cam-nang-du-lich/du-parc-hotel-dalat-review-19738"
+      },
+      {
+        "title": "Trip.com – Du Parc Hotel Dalat",
+        "url": "https://nz.trip.com/hotels/dalat-hotel-detail-993584/du-parc-hotel-dalat"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnam Coracle (01/2025) ghi khoảng 80–140 USD/đêm tùy loại phòng và mùa",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Ana Mandara Villas Dalat Resort & Spa",
+    "nameEn": "Ana Mandara Villas Dalat Resort & Spa",
+    "category": "stay",
+    "subcategories": [
+      "resort",
+      "villa",
+      "heritage"
+    ],
+    "shortDescription": "Khu nghỉ dưỡng gồm các biệt thự Pháp cổ được phục dựng trên đồi thông đường Lê Lai.",
+    "shortDescriptionEn": "Resort of restored French colonial villas on a pine-covered hill off Le Lai Street.",
+    "description": "Ana Mandara Villas gồm nhiều biệt thự thời Pháp được phục dựng, nằm rải rác trên ngọn đồi thông phía tây trung tâm. Mỗi biệt thự có vài phòng, giữ nét kiến trúc xưa kết hợp tiện nghi hiện đại và spa. Hợp với cặp đôi hoặc gia đình muốn nghỉ yên tĩnh mà vẫn gần phố.",
+    "address": "2 Lê Lai, Phường 5, Đà Lạt",
+    "area": "west",
+    "lat": 11.94423,
+    "lng": 108.4236,
+    "coordSource": "osm:node/12882531037",
+    "highlights": [
+      "Biệt thự Pháp cổ phục dựng",
+      "Đồi thông yên tĩnh",
+      "Spa"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Không gian riêng tư",
+      "Kiến trúc đặc trưng"
+    ],
+    "notes": [
+      "Cách chợ Đà Lạt vài km, nên đi taxi hoặc xe đưa đón"
+    ],
+    "suitableFor": [
+      "couple",
+      "family"
+    ],
+    "tags": [
+      "biệt thự",
+      "resort",
+      "đồi thông"
+    ],
+    "view": true,
+    "sources": [
+      {
+        "title": "Vietnam Coracle – Ana Mandara Villas Dalat",
+        "url": "https://vietnamcoracle.com/ana-mandara-villas-dalat"
+      },
+      {
+        "title": "Booking.com – Ana Mandara Villas Dalat Resort & Spa",
+        "url": "https://www.booking.com/hotel/vn/ana-mandara-villa-dalat-resort-spa.html"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Terracotta Hotel & Resort Dalat",
+    "nameEn": "Terracotta Hotel & Resort Dalat",
+    "category": "stay",
+    "subcategories": [
+      "resort",
+      "hotel"
+    ],
+    "shortDescription": "Khu nghỉ dưỡng bên hồ Tuyền Lâm, xa ồn ào trung tâm, có phòng và biệt thự giữa rừng thông.",
+    "shortDescriptionEn": "Resort on Tuyen Lam Lake, away from the city bustle, with rooms and villas among pines.",
+    "description": "Terracotta nằm trong khu du lịch hồ Tuyền Lâm, phía nam trung tâm Đà Lạt. Khuôn viên rộng bên hồ, bao quanh là đồi thông, phù hợp nghỉ dưỡng và tổ chức sự kiện. Thuận tiện để kết hợp tham quan Thiền viện Trúc Lâm và hồ Tuyền Lâm.",
+    "address": "Phân khu chức năng 7.9, Khu du lịch hồ Tuyền Lâm, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.89509,
+    "lng": 108.4374,
+    "coordSource": "osm:way/473755191",
+    "highlights": [
+      "Bên hồ Tuyền Lâm",
+      "Rừng thông bao quanh",
+      "Gần Thiền viện Trúc Lâm"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Yên tĩnh, thiên nhiên"
+    ],
+    "notes": [
+      "Cách trung tâm khá xa, cần phương tiện riêng"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "Tuyền Lâm",
+      "resort",
+      "hồ"
+    ],
+    "view": true,
+    "sources": [
+      {
+        "title": "Agoda – Terracotta Hotel and Resort Dalat",
+        "url": "https://www.agoda.com/terracotta-hotel-and-resort-dalat/hotel/dalat-vn.html"
+      },
+      {
+        "title": "Trip.com – Terracotta Hotel & Resort Dalat",
+        "url": "https://ph.trip.com/hotels/dalat-hotel-detail-2509600/terracotta-hotel-and-resort-dalat"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Dalat Edensee Lake Resort & Spa",
+    "nameEn": "Dalat Edensee Lake Resort & Spa",
+    "category": "stay",
+    "subcategories": [
+      "resort"
+    ],
+    "shortDescription": "Resort phong cách châu Âu bên hồ Tuyền Lâm, có spa và khuôn viên rộng giữa thiên nhiên.",
+    "shortDescriptionEn": "European-style lakeside resort at Tuyen Lam Lake with a spa and spacious natural grounds.",
+    "description": "Edensee nằm trong khu du lịch hồ Tuyền Lâm, kiến trúc mang hơi hướng châu Âu giữa rừng thông và mặt hồ. Resort có spa, nhà hàng và nhiều khoảng xanh để đi dạo. Thích hợp cho kỳ nghỉ thư giãn vài ngày ngoài trung tâm.",
+    "address": "Khu VII.2, Khu du lịch hồ Tuyền Lâm, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.88588,
+    "lng": 108.42388,
+    "coordSource": "osm:way/473736708",
+    "highlights": [
+      "Bên hồ Tuyền Lâm",
+      "Spa",
+      "Khuôn viên rộng"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Yên tĩnh, cảnh hồ đẹp"
+    ],
+    "notes": [
+      "Xa trung tâm, cần xe di chuyển"
+    ],
+    "suitableFor": [
+      "family",
+      "couple"
+    ],
+    "tags": [
+      "Tuyền Lâm",
+      "resort",
+      "spa"
+    ],
+    "view": true,
+    "sources": [
+      {
+        "title": "Hotels.com – Dalat Edensee Lake Resort & Spa",
+        "url": "https://www.hotels.com/ho384092"
+      },
+      {
+        "title": "Trip.com – Dalat Edensee Lake Resort & Spa",
+        "url": "https://au.trip.com/hotels/dalat-hotel-detail-713940/dalat-edensee-lake-resort-and-spa"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": true,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Grand Mercure Dalat",
+    "nameEn": "Grand Mercure Dalat",
+    "category": "stay",
+    "subcategories": [
+      "resort",
+      "hotel",
+      "villa"
+    ],
+    "shortDescription": "Khách sạn 5 sao của Accor gồm 12 biệt thự kiểu Pháp và vườn, gần trung tâm.",
+    "shortDescriptionEn": "Accor's 5-star property of 12 French-style villas with gardens, close to the centre.",
+    "description": "Grand Mercure Dalat (trước đây là Mercure Dalat Resort) có 131 phòng và suite bố trí trong 12 biệt thự phong cách Pháp giữa vườn. Khách sạn có nhà hàng, bar, quán cà phê, phòng họp và bãi đỗ xe. Vị trí trên đường Nguyễn Du, gần trung tâm thành phố.",
+    "address": "03 Nguyễn Du, Phường 9, Đà Lạt",
+    "area": "center",
+    "lat": 11.94543,
+    "lng": 108.45955,
+    "coordSource": "osm:way/542725585",
+    "highlights": [
+      "12 biệt thự kiểu Pháp",
+      "Vườn rộng",
+      "Thương hiệu Accor"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Gần trung tâm",
+      "Tiện nghi đầy đủ"
+    ],
+    "notes": [
+      "Một số trang vẫn dùng tên cũ Mercure Dalat Resort"
+    ],
+    "suitableFor": [
+      "family",
+      "couple"
+    ],
+    "tags": [
+      "biệt thự",
+      "cao cấp",
+      "Accor"
+    ],
+    "view": false,
+    "sources": [
+      {
+        "title": "Accor – Grand Mercure Dalat",
+        "url": "https://all.accor.com/hotel/B8H0/index.en.shtml"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Colline Dalat",
+    "nameEn": "Colline Dalat",
+    "category": "stay",
+    "subcategories": [
+      "hotel"
+    ],
+    "shortDescription": "Khách sạn 4 sao ngay trung tâm, vài phút đi bộ tới chợ Đà Lạt, có sân thượng và hồ bơi.",
+    "shortDescriptionEn": "Central 4-star hotel a few minutes walk from Da Lat Market, with a rooftop and pool.",
+    "description": "Colline nằm trên đường Phan Bội Châu, rất gần chợ Đà Lạt và cách hồ Xuân Hương một quãng ngắn. Khách sạn có khoảng 150 phòng, nhà hàng, quán cà phê sân vườn và sân thượng. Lựa chọn thuận tiện cho khách muốn đi bộ khám phá trung tâm.",
+    "address": "10 Phan Bội Châu, Phường 1, Đà Lạt",
+    "area": "center",
+    "lat": 11.94397,
+    "lng": 108.43813,
+    "coordSource": "osm:node/13799888704",
+    "highlights": [
+      "Sát chợ Đà Lạt",
+      "Sân thượng",
+      "Hồ bơi"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Vị trí trung tâm"
+    ],
+    "notes": [
+      "Một số khách phản hồi về cách âm"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "trung tâm",
+      "4 sao"
+    ],
+    "view": false,
+    "sources": [
+      {
+        "title": "Traveloka – Colline Dalat",
+        "url": "https://www.traveloka.com/en-au/hotel/vietnam/colline-dalat-3000020014998"
+      },
+      {
+        "title": "Expedia – Colline Dalat",
+        "url": "https://expedia.com/Da-Lat-hotels-Colline-Dalat.h33375518.Hotel-information"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Ladalat Hotel",
+    "nameEn": "Ladalat Hotel",
+    "category": "stay",
+    "subcategories": [
+      "hotel",
+      "luxury"
+    ],
+    "shortDescription": "Khách sạn cao cấp trên đường Mai Anh Đào, hướng về khu Thung lũng Tình Yêu, có hồ bơi và spa.",
+    "shortDescriptionEn": "Upscale hotel on Mai Anh Dao Street facing the Valley of Love area, with pool and spa.",
+    "description": "Ladalat nằm ở phía bắc trung tâm, trên đường Mai Anh Đào, theo hướng Thung lũng Tình Yêu. Khách sạn có hồ bơi, spa, phòng gym, nhiều nhà hàng và lounge trên tầng thượng. Phòng nhìn ra đồi núi, phù hợp với gia đình và khách nghỉ dưỡng.",
+    "address": "106A Mai Anh Đào, Phường 8, Đà Lạt",
+    "area": "north",
+    "lat": 11.97743,
+    "lng": 108.45055,
+    "coordSource": "osm:node/5447660821",
+    "highlights": [
+      "Lounge tầng thượng",
+      "Hồ bơi, spa",
+      "Gần Thung lũng Tình Yêu"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Tiện nghi nhiều",
+      "Phòng rộng"
+    ],
+    "notes": [
+      "Cách chợ Đà Lạt vài km"
+    ],
+    "suitableFor": [
+      "family",
+      "couple"
+    ],
+    "tags": [
+      "cao cấp",
+      "Mai Anh Đào"
+    ],
+    "view": true,
+    "sources": [
+      {
+        "title": "MIA.vn – Ladalat Hotel",
+        "url": "https://mia.vn/cam-nang-du-lich/ladalat-hotel-dam-chim-trong-cung-dien-long-lay-sang-trong-5887"
+      },
+      {
+        "title": "Vietnambooking – Khách sạn Ladalat",
+        "url": "https://www.vietnambooking.com/hotel/vietnam/khach-san-ladalat.html"
+      },
+      {
+        "title": "Website Ladalat Hotel",
+        "url": "https://ladalathotel.com.vn/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vietnambooking hiển thị phòng từ khoảng 1.322.800đ/đêm (giá thay đổi theo ngày)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Mường Thanh Holiday Đà Lạt",
+    "nameEn": "Muong Thanh Holiday Da Lat Hotel",
+    "category": "stay",
+    "subcategories": [
+      "hotel"
+    ],
+    "shortDescription": "Khách sạn tiêu chuẩn 4 sao kiến trúc Pháp cách hồ Xuân Hương và chợ Đà Lạt khoảng 100 m.",
+    "shortDescriptionEn": "4-star-standard French-style hotel about 100 m from Xuan Huong Lake and Da Lat Market.",
+    "description": "Mường Thanh Holiday nằm trên đường Phan Bội Châu, trong khu trung tâm sát hồ Xuân Hương và chợ. Tòa nhà mang dáng kiến trúc Pháp, có khoảng 71 phòng, nhà hàng, bar và hồ bơi. Hợp với khách muốn ở trung tâm để đi bộ mua sắm, ăn uống buổi tối.",
+    "address": "42 Phan Bội Châu, Phường 1, Đà Lạt",
+    "area": "center",
+    "lat": 11.94375,
+    "lng": 108.44,
+    "coordSource": "osm:node/1152347479",
+    "highlights": [
+      "Sát hồ Xuân Hương và chợ",
+      "Kiến trúc kiểu Pháp",
+      "Hồ bơi"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Vị trí rất trung tâm"
+    ],
+    "notes": [
+      "Giá thay đổi theo mùa, nên so sánh trên nhiều trang"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "trung tâm",
+      "4 sao"
+    ],
+    "view": false,
+    "sources": [
+      {
+        "title": "MIA.vn – Muong Thanh Holiday Da Lat",
+        "url": "https://mia.vn/cam-nang-du-lich/muong-thanh-holiday-da-lat-hotel-thien-duong-nghi-duong-dang-cap-bac-nhat-6120"
+      },
+      {
+        "title": "Vietnambooking – Mường Thanh Holiday Đà Lạt",
+        "url": "https://www.vietnambooking.com/hotel/vietnam/khach-san-muong-thanh-holiday-da-lat.html"
+      },
+      {
+        "title": "Website Mường Thanh Holiday Đà Lạt",
+        "url": "https://holidaydalat.muongthanh.com/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Tigon Dalat Hostel",
+    "nameEn": "Tigon Dalat Hostel",
+    "category": "stay",
+    "subcategories": [
+      "hostel",
+      "homestay",
+      "budget"
+    ],
+    "shortDescription": "Hostel giá rẻ được khách balo đánh giá cao nhờ chủ thân thiện, sạch sẽ và không khí gần gũi.",
+    "shortDescriptionEn": "Budget hostel popular with backpackers for friendly staff, cleanliness and a cosy social vibe.",
+    "description": "Tigon nằm trong hẻm đường Khởi Nghĩa Bắc Sơn, phía nam hồ Xuân Hương. Hostel có phòng tập thể và phòng riêng, kèm bữa sáng, khu vườn, sân hiên và cho thuê xe đạp. Phù hợp với khách đi một mình hoặc nhóm bạn trẻ muốn tiết kiệm.",
+    "address": "13/1 Khởi Nghĩa Bắc Sơn, Đà Lạt",
+    "area": "center",
+    "lat": 11.93611,
+    "lng": 108.45075,
+    "coordSource": "osm:node/6631198326",
+    "highlights": [
+      "Không khí thân thiện",
+      "Bữa sáng",
+      "Thuê xe đạp"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Giá tiết kiệm",
+      "Dễ kết bạn"
+    ],
+    "notes": [
+      "Giờ yên lặng 23:00–06:00 (Booking.com)",
+      "Giờ nhận phòng khác nhau giữa các trang"
+    ],
+    "suitableFor": [
+      "solo",
+      "friends"
+    ],
+    "tags": [
+      "hostel",
+      "giá rẻ",
+      "backpacker"
+    ],
+    "view": false,
+    "sources": [
+      {
+        "title": "Booking.com – Tigon Dalat Hostel",
+        "url": "https://booking.com/hotel/vn/tigon-dalat-hostel-thanh-pho-da-lat12.html"
+      },
+      {
+        "title": "Hostelworld – Tigon Dalat Hostel",
+        "url": "https://www.hostelworld.com/hostels/p/291772/tigon-dalat-hostel/"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": true,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Zen Valley Dalat",
+    "nameEn": "Zen Valley Dalat",
+    "category": "stay",
+    "subcategories": [
+      "hotel"
+    ],
+    "shortDescription": "Khách sạn tầm trung trên đường Khe Sanh, gần trung tâm, có hồ bơi, nhà hàng và spa.",
+    "shortDescriptionEn": "Mid-range hotel on Khe Sanh Street near the centre, with a pool, restaurant and spa.",
+    "description": "Zen Valley nằm ở phường 10, trên đường Khe Sanh phía đông nam trung tâm. Khách sạn có hồ bơi, nhà hàng, lễ tân 24 giờ và dịch vụ massage. Là lựa chọn tầm trung cho gia đình hoặc nhóm bạn.",
+    "address": "38 Khe Sanh, Phường 10, Đà Lạt",
+    "area": "east",
+    "lat": 11.92965,
+    "lng": 108.45907,
+    "coordSource": "osm:node/10846138905",
+    "highlights": [
+      "Hồ bơi",
+      "Spa, massage",
+      "Gần trung tâm"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Giá tầm trung",
+      "Có chỗ đỗ xe"
+    ],
+    "notes": [
+      "Hạng sao ghi khác nhau giữa các trang (3–3,5 sao)"
+    ],
+    "suitableFor": [
+      "family",
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "tầm trung",
+      "hồ bơi"
+    ],
+    "view": false,
+    "sources": [
+      {
+        "title": "Booking.com – Zen Valley Dalat",
+        "url": "https://sp.booking.com/hotel/vn/zen-valley-dalat.en-gb.html"
+      },
+      {
+        "title": "Traveloka – Zen Valley Dalat",
+        "url": "https://www.traveloka.com/en-au/hotel/vietnam/zen-valley-dalat-1000000531611"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  },
+  {
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "parking": null,
+    "images": [],
+    "lastChecked": "2026-12-19",
+    "mustTry": [],
+    "indoor": "indoor",
+    "durationMin": null,
+    "name": "Dalat Wonder Resort",
+    "nameEn": "Dalat Wonder Resort",
+    "category": "stay",
+    "subcategories": [
+      "resort",
+      "villa"
+    ],
+    "shortDescription": "Resort bên hồ Tuyền Lâm với các biệt thự trải dọc mặt hồ, cách xa phố thị.",
+    "shortDescriptionEn": "Lakeside resort at Tuyen Lam with villas lining the water, away from the city.",
+    "description": "Dalat Wonder Resort nằm trên đường Hoa Hồng trong khu du lịch hồ Tuyền Lâm. Các dãy biệt thự và phòng nhìn ra mặt hồ, xung quanh là rừng thông. Phù hợp cho gia đình hoặc nhóm muốn nghỉ dưỡng, kết hợp đi dạo quanh hồ.",
+    "address": "19 Hoa Hồng, Khu du lịch hồ Tuyền Lâm, Phường 4, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.89562,
+    "lng": 108.41456,
+    "coordSource": "osm:node/14482580701",
+    "highlights": [
+      "Biệt thự ven hồ",
+      "Rừng thông xung quanh"
+    ],
+    "bestTime": "Quanh năm",
+    "bestTimeTags": [],
+    "pros": [
+      "Cảnh hồ yên bình"
+    ],
+    "notes": [
+      "Xa trung tâm, cần phương tiện",
+      "Số phòng ghi khác nhau giữa các nguồn"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "Tuyền Lâm",
+      "resort",
+      "ven hồ"
+    ],
+    "view": true,
+    "sources": [
+      {
+        "title": "MIA.vn – Da Lat Wonder Resort",
+        "url": "https://mia.vn/cam-nang-du-lich/da-lat-wonder-resort-13075"
+      },
+      {
+        "title": "Trip.com – Dalat Wonder Resort",
+        "url": "https://ph.trip.com/hotels/dalat-hotel-detail-23782017/dalat-wonder-resort"
+      }
+    ],
+    "rating": null,
+    "reviewCount": null
+  }
+]

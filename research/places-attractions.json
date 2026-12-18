@@ -1,0 +1,3264 @@
+[
+  {
+    "name": "Hồ Xuân Hương",
+    "nameEn": "Xuan Huong Lake",
+    "category": "attraction",
+    "subcategories": [
+      "lake",
+      "free",
+      "couple",
+      "family"
+    ],
+    "shortDescription": "Hồ nước trung tâm Đà Lạt, có đường dạo bộ vòng quanh, hợp đi bộ, đạp xe hay ngồi ngắm thông buổi sớm.",
+    "shortDescriptionEn": "The city's central lake, ringed by a walking path ideal for strolls, cycling and early-morning views.",
+    "description": "Hồ Xuân Hương nằm ngay lõi thành phố, là điểm mốc để định hướng khi đi quanh trung tâm. Con đường ven hồ dài vài cây số, hai bên là thông và các bãi cỏ, nên rất hợp để đi bộ chậm vào sáng sớm khi còn sương hoặc lúc chiều tối. Từ hồ có thể đi bộ sang Quảng trường Lâm Viên, Vườn hoa thành phố và khu chợ trung tâm.",
+    "address": "Đường Trần Quốc Toản, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9450803,
+    "lng": 108.4487222,
+    "coordSource": "osm:relation/2390139",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Không thu phí khi dạo quanh hồ",
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Khu vực công cộng, mở cả ngày",
+    "highlights": [
+      "Đi bộ hoặc đạp xe vòng quanh hồ",
+      "Ngắm sương sớm trên mặt hồ",
+      "Kết hợp ghé Quảng trường Lâm Viên ngay bên cạnh"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm hoặc chiều muộn",
+    "bestTimeTags": [
+      "sunrise",
+      "morning",
+      "sunset"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Miễn phí",
+      "Ngay trung tâm, dễ kết hợp nhiều điểm",
+      "Hợp mọi lứa tuổi"
+    ],
+    "notes": [
+      "Buổi sáng sớm khá lạnh, nên mang áo khoác",
+      "Cuối tuần và lễ Tết đường quanh hồ đông xe"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "hồ",
+      "dạo bộ",
+      "trung tâm",
+      "miễn phí"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Da_Lat_-_Xuan_Huong_Lake.jpg/1280px-Da_Lat_-_Xuan_Huong_Lake.jpg",
+        "alt": "Hồ Xuân Hương giữa trung tâm Đà Lạt",
+        "credit": "P. Hughes",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Xuan_Huong_Lake.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Hồ Xuân Hương (Q10772055)",
+        "url": "https://www.wikidata.org/wiki/Q10772055"
+      },
+      {
+        "title": "Vinwonders – Địa điểm du lịch Đà Lạt (12/2025)",
+        "url": "https://vinwonders.com/?p=78193"
+      },
+      {
+        "title": "Finhay – Địa điểm du lịch Đà Lạt 2026",
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Quảng trường Lâm Viên",
+    "nameEn": "Lam Vien Square",
+    "category": "attraction",
+    "subcategories": [
+      "checkin",
+      "free",
+      "family",
+      "couple"
+    ],
+    "shortDescription": "Quảng trường rộng bên Hồ Xuân Hương với khối kính hình nụ atiso và hoa dã quỳ, biểu tượng check-in của Đà Lạt.",
+    "shortDescriptionEn": "Lakeside square with giant glass artichoke and wild sunflower structures, Da Lat's signature photo spot.",
+    "description": "Quảng trường Lâm Viên nằm đối diện Hồ Xuân Hương trên đường Trần Quốc Toản. Hai công trình kính lớn mô phỏng nụ hoa atiso và bông dã quỳ là điểm chụp ảnh quen thuộc, buổi tối được thắp đèn. Đây cũng là nơi thường tổ chức các sự kiện lớn như Festival Hoa Đà Lạt.",
+    "address": "Đường Trần Quốc Toản, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9390123,
+    "lng": 108.4448299,
+    "coordSource": "osm:way/1303837487",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Khu quảng trường không thu phí",
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Quảng trường mở cả ngày; khu nụ hoa atiso 7:00–22:00 (theo MoMo)",
+    "highlights": [
+      "Chụp ảnh với nụ hoa atiso và khối dã quỳ",
+      "Ngắm Hồ Xuân Hương từ bậc thềm quảng trường",
+      "Xem đèn chiếu sáng buổi tối"
+    ],
+    "mustTry": [],
+    "bestTime": "Chiều muộn đến tối",
+    "bestTimeTags": [
+      "afternoon",
+      "sunset",
+      "evening"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Miễn phí",
+      "Không gian rộng, trẻ em dễ chạy chơi",
+      "Gần chợ và hồ"
+    ],
+    "notes": [
+      "Gió mạnh và lạnh vào buổi tối",
+      "Dịp lễ hội rất đông người"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "quảng trường",
+      "check-in",
+      "biểu tượng",
+      "miễn phí"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/29-12-2011_City_Square_1.JPG/1280px-29-12-2011_City_Square_1.JPG",
+        "alt": "Quảng trường Lâm Viên dịp Festival Hoa",
+        "credit": "Diane Selwyn",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:29-12-2011_City_Square_1.JPG"
+      }
+    ],
+    "sources": [
+      {
+        "title": "MoMo – Quảng trường Lâm Viên",
+        "url": "https://momo.vn/blog/quang-truong-lam-vien-c101dt856"
+      },
+      {
+        "title": "Vinpearl – Quảng trường Lâm Viên",
+        "url": "https://vinpearl.com/vi/quang-truong-lam-vien"
+      },
+      {
+        "title": "mia.vn – Quảng trường Lâm Viên",
+        "url": "https://mia.vn/cam-nang-du-lich/quang-truong-lam-vien-bieu-tuong-cua-thanh-pho-da-lat-tho-mong-1340"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Ga Đà Lạt",
+    "nameEn": "Da Lat Railway Station",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "checkin",
+      "family"
+    ],
+    "shortDescription": "Nhà ga kiến trúc Pháp thập niên 1930, nơi chạy tuyến tàu du lịch Đà Lạt – Trại Mát.",
+    "shortDescriptionEn": "1930s French-era station with a heritage tourist train running to Trai Mat.",
+    "description": "Ga Đà Lạt nổi bật với ba mái nhọn cách điệu từ nhà rông Tây Nguyên và mặt kính màu, là một trong những nhà ga cổ đẹp nhất Việt Nam. Khách có thể mua vé tham quan nhà ga, chụp ảnh với các toa tàu cũ, hoặc đi tàu du lịch khoảng 7 km đến ga Trại Mát để ghé Chùa Linh Phước. Tuyến tàu có cả chuyến ban đêm.",
+    "address": "1 Quang Trung, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.94177,
+    "lng": 108.45484,
+    "coordSource": "osm:relation/17877171",
+    "priceMin": 50000,
+    "priceMax": 150000,
+    "priceNote": "Tàu Đà Lạt – Trại Mát 60.000–150.000đ/lượt, đã gồm tham quan ga (Bộ Xây dựng, 3/2025); vé chỉ tham quan ga khoảng 50.000đ/người (Vinpearl)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:00"
+    },
+    "hoursText": "Tàu ngày có nhiều chuyến; tàu đêm khởi hành khoảng 18:15–21:20 (VnExpress)",
+    "highlights": [
+      "Chụp ảnh kiến trúc nhà ga và toa tàu cổ",
+      "Đi tàu ngắm vườn rau, nhà kính đến Trại Mát",
+      "Thử chuyến tàu đêm"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Kiến trúc đặc sắc",
+      "Kết hợp được với Chùa Linh Phước",
+      "Hợp gia đình có trẻ nhỏ"
+    ],
+    "notes": [
+      "Lịch tàu và giá có thể thay đổi, nên hỏi tại ga",
+      "Cuối tuần nên mua vé sớm"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nhà ga",
+      "tàu hỏa",
+      "kiến trúc Pháp",
+      "di sản"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ga_Da_Lat_1330.JPG/1280px-Ga_Da_Lat_1330.JPG",
+        "alt": "Nhà ga Đà Lạt với ba mái nhọn",
+        "credit": "Schwede66",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ga_Da_Lat_1330.JPG"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Da_Lat_Railway_Station-2.JPG/1280px-Da_Lat_Railway_Station-2.JPG",
+        "alt": "Toa tàu cổ tại ga Đà Lạt",
+        "credit": "Lars Curfs (Grashoofd)",
+        "license": "CC BY-SA 3.0 nl",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_Railway_Station-2.JPG"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bộ Xây dựng – Đường sắt giảm giá vé tàu cổ Đà Lạt",
+        "url": "https://moc.gov.vn/vn/tin-tuc/1184/84128/duong-sat-giam-gia-ve-tau-co-da-lat-toi-40.aspx"
+      },
+      {
+        "title": "VnExpress – Mở tàu đêm Đà Lạt – Trại Mát",
+        "url": "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+      },
+      {
+        "title": "Vinpearl – Ga xe lửa Đà Lạt",
+        "url": "https://vinpearl.com/vi/ga-xe-lua-da-lat-toa-do-check-in-sieu-xin"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Nhà thờ Chánh tòa Đà Lạt (Nhà thờ Con Gà)",
+    "nameEn": "Da Lat Cathedral (Rooster Church)",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "pagoda-church",
+      "free",
+      "checkin"
+    ],
+    "shortDescription": "Nhà thờ chính tòa xây thời Pháp, nổi tiếng với tượng con gà trên đỉnh tháp chuông, ngay trung tâm.",
+    "shortDescriptionEn": "French-era cathedral famous for the rooster atop its bell tower, right in the city centre.",
+    "description": "Nhà thờ Chánh tòa Đà Lạt nằm trên đường Trần Phú, gần bưu điện thành phố. Người dân quen gọi là Nhà thờ Con Gà vì có tượng gà trống trên đỉnh tháp chuông cao. Tường màu vàng nhạt và cửa kính màu bên trong là điểm nhấn kiến trúc; đây là nhà thờ đang hoạt động nên cần giữ trật tự khi vào.",
+    "address": "15 Trần Phú, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.93615,
+    "lng": 108.4377,
+    "coordSource": "osm:way/452519411",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Ngắm tháp chuông có tượng gà",
+      "Chụp ảnh kiến trúc Roman pha Gothic",
+      "Dạo bộ khu Trần Phú – Bưu điện"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Ngay trung tâm",
+      "Không thu vé"
+    ],
+    "notes": [
+      "Ăn mặc lịch sự, giữ yên lặng trong giờ lễ"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nhà thờ",
+      "kiến trúc Pháp",
+      "di sản"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Cathedral_of_Da_Lat_10.jpg/1280px-Cathedral_of_Da_Lat_10.jpg",
+        "alt": "Nhà thờ Chánh tòa Đà Lạt",
+        "credit": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat_10.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "VOV – Beautiful churches in Da Lat",
+        "url": "https://english.vov.vn/en/travel/beautiful-churches-in-the-central-highland-city-of-da-lat-35342.vov"
+      },
+      {
+        "title": "Wikimedia Commons – Cathedral of Da Lat",
+        "url": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat_11.jpg"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Nhà thờ Domaine de Marie",
+    "nameEn": "Domaine de Marie Church",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "pagoda-church",
+      "free",
+      "checkin",
+      "couple"
+    ],
+    "shortDescription": "Nhà thờ màu hồng trên đồi Mai Hắc Đế, kiến trúc Pháp hài hòa nhà sàn, khuôn viên nhiều hoa.",
+    "shortDescriptionEn": "Pink hilltop church blending French and highland styles, set in a flower-filled garden.",
+    "description": "Domaine de Marie là tu viện của dòng nữ tu Bác ái Vinh Sơn, nổi bật với tường hồng và mái ngói đỏ. Khuôn viên rộng, nhiều bậc thang và vườn hoa, nên được nhiều người chọn để chụp ảnh. Đây vẫn là nơi sinh hoạt tôn giáo, du khách cần giữ yên tĩnh.",
+    "address": "1 Mai Hắc Đế, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.94966,
+    "lng": 108.43013,
+    "coordSource": "osm:way/361692265",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Vào tham quan miễn phí (Trip.com, Finhay)",
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Khoảng 7:30–11:30 và 13:30–17:30 (Trip.com, nên kiểm tra lại)",
+    "highlights": [
+      "Chụp ảnh tường hồng và tượng Đức Mẹ",
+      "Dạo vườn hoa quanh nhà thờ",
+      "Ngắm thành phố từ đồi"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng hoặc đầu giờ chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 40,
+    "pros": [
+      "Miễn phí",
+      "Kiến trúc lạ mắt",
+      "Gần trung tâm"
+    ],
+    "notes": [
+      "Đóng cửa buổi trưa",
+      "Ăn mặc kín đáo"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "nhà thờ",
+      "màu hồng",
+      "kiến trúc Pháp"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Domaine_de_Marie_00.JPG/1280px-Domaine_de_Marie_00.JPG",
+        "alt": "Nhà thờ Domaine de Marie màu hồng",
+        "credit": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Domaine_de_Marie_%2822441534963%29.jpg/1280px-Domaine_de_Marie_%2822441534963%29.jpg",
+        "alt": "Mặt tiền nhà thờ Domaine de Marie",
+        "credit": "Sandra Cohen-Rose and Colin Rose from Montreal, Canada",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_(22441534963).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia – Domaine de Marie",
+        "url": "https://en.wikipedia.org/wiki/Domaine_de_Marie"
+      },
+      {
+        "title": "mia.vn – Nhà thờ Domaine de Marie",
+        "url": "https://mia.vn/cam-nang-du-lich/nha-tho-domaine-de-marie-dau-an-chau-au-giua-long-da-lat-1361"
+      },
+      {
+        "title": "Trip.com – Domaine de Marie Church",
+        "url": "https://pk.trip.com/moments/poi-domaine-de-marie-church-15056981"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Dinh Bảo Đại (Dinh III)",
+    "nameEn": "Bao Dai Summer Palace (Palace III)",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "museum",
+      "family"
+    ],
+    "shortDescription": "Biệt điện mùa hè của vua Bảo Đại giữa rừng thông, còn giữ nhiều nội thất và vật dụng xưa.",
+    "shortDescriptionEn": "Emperor Bao Dai's pine-shaded summer villa, preserving much of its original furniture.",
+    "description": "Dinh III là biệt điện của vua Bảo Đại, xây cuối thập niên 1930 theo phong cách Art Deco. Bên trong trưng bày phòng làm việc, phòng ngủ và nhiều vật dụng của gia đình hoàng tộc. Khuôn viên có vườn hoa kiểu Pháp và rừng thông, thích hợp cho người quan tâm lịch sử.",
+    "address": "1 Triệu Việt Vương, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.93009,
+    "lng": 108.4297,
+    "coordSource": "osm:way/463866431",
+    "priceMin": 30000,
+    "priceMax": 50000,
+    "priceNote": "Tham khảo 30.000–50.000đ/người lớn tùy nguồn (Vietnambooking; Finhay 2026)",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "17:30"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Xem nội thất nguyên bản của hoàng tộc",
+      "Vườn hoa kiểu Pháp phía trước dinh",
+      "Tìm hiểu lịch sử triều Nguyễn cuối cùng"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Giá vé thấp",
+      "Có giá trị lịch sử",
+      "Gần trung tâm"
+    ],
+    "notes": [
+      "Phải mang bao giày khi vào trong",
+      "Cuối tuần đông đoàn khách"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "dinh thự",
+      "Bảo Đại",
+      "lịch sử",
+      "Art Deco"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Bao_Dai%27s_Summer_Palace_1.jpg/1280px-Bao_Dai%27s_Summer_Palace_1.jpg",
+        "alt": "Dinh III – biệt điện của vua Bảo Đại",
+        "credit": "nerdcoregirl",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bao_Dai%27s_Summer_Palace_1.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Bao_Dai%27s_Summer_Palace_-_Garden.jpg/1280px-Bao_Dai%27s_Summer_Palace_-_Garden.jpg",
+        "alt": "Vườn hoa trước Dinh III",
+        "credit": "hiyori13",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bao_Dai%27s_Summer_Palace_-_Garden.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "mia.vn – Dinh 3 Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/dinh-3-da-lat-biet-dien-vua-bao-dai-kham-pha-kien-truc-co-dien-phap-tai-da-lat-1385"
+      },
+      {
+        "title": "Vietnambooking – Dinh 3 Đà Lạt",
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/dinh-3-da-lat.html"
+      },
+      {
+        "title": "Finhay – Địa điểm du lịch Đà Lạt 2026",
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Dinh I Đà Lạt",
+    "nameEn": "Bao Dai Palace I",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "museum",
+      "pine-hill"
+    ],
+    "shortDescription": "Dinh thự trên đồi thông Trần Quang Diệu, từng là nơi nghỉ của vua Bảo Đại, có khuôn viên rộng.",
+    "shortDescriptionEn": "Hilltop villa among pines once used by Emperor Bao Dai, with spacious grounds.",
+    "description": "Dinh I nằm trên một quả đồi thông ở phía đông thành phố, gồm tòa dinh chính và khu vườn rộng. Bên trong tái hiện nội thất và trưng bày hiện vật liên quan đến vua Bảo Đại và gia đình. Dinh từng tạm ngừng đón khách rồi mở cửa trở lại, nên hãy kiểm tra trước khi đến.",
+    "address": "1 Trần Quang Diệu, Phường Xuân Hương, Đà Lạt",
+    "area": "east",
+    "lat": 11.94445,
+    "lng": 108.46986,
+    "coordSource": "osm:node/1152345096",
+    "priceMin": 90000,
+    "priceMax": 90000,
+    "priceNote": "Khoảng 90.000đ/người lớn (Finhay, mia.vn – tham khảo)",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "hoursText": "Một số nguồn ghi đến 17:30",
+    "highlights": [
+      "Dạo khuôn viên đồi thông yên tĩnh",
+      "Xem hiện vật hoàng gia",
+      "Chụp ảnh kiến trúc Pháp"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 75,
+    "pros": [
+      "Khuôn viên rộng, ít đông hơn Dinh III",
+      "Nhiều cây thông"
+    ],
+    "notes": [
+      "Cách trung tâm khoảng 3 km",
+      "Nên kiểm tra tình trạng mở cửa trước khi đi"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "dinh thự",
+      "Bảo Đại",
+      "đồi thông"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Palace_I%2C_01.jpg/1280px-Palace_I%2C_01.jpg",
+        "alt": "Dinh I trên đồi thông",
+        "credit": "Diane Selwyn",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_I,_01.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "SGGP – Dinh 1 Bảo Đại mở cửa trở lại",
+        "url": "https://www.sggp.org.vn/dinh-1-bao-dai-mo-cua-tro-lai-sau-hon-2-nam-tam-ngung-don-khach-post857458.html"
+      },
+      {
+        "title": "mia.vn – Dinh 1 Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/dinh-1-da-lat-dinh-bao-dai-dinh-thu-do-so-kieu-au-giua-rung-thong-da-lat-1281"
+      },
+      {
+        "title": "Finhay – Địa điểm du lịch Đà Lạt 2026",
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Biệt thự Hằng Nga (Crazy House)",
+    "nameEn": "Hang Nga Crazy House",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "checkin",
+      "family",
+      "friends"
+    ],
+    "shortDescription": "Công trình kiến trúc kỳ lạ mô phỏng thân cây, hang động và mạng nhện, vừa là điểm tham quan vừa là nhà nghỉ.",
+    "shortDescriptionEn": "Whimsical building shaped like tree trunks, caves and webs, part gallery, part guesthouse.",
+    "description": "Biệt thự Hằng Nga do kiến trúc sư Đặng Việt Nga thiết kế, với các khối nhà uốn lượn như rễ cây, cầu thang leo vòng và những căn phòng theo chủ đề con vật. Khách có thể đi xuyên qua các lối nhỏ, leo lên các cây cầu trên cao để nhìn ra thành phố. Một phần công trình vẫn là phòng nghỉ cho khách lưu trú.",
+    "address": "3 Huỳnh Thúc Kháng, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.93456,
+    "lng": 108.43068,
+    "coordSource": "osm:relation/20657435",
+    "priceMin": 60000,
+    "priceMax": 80000,
+    "priceNote": "Tham khảo 60.000–80.000đ/người lớn tùy nguồn; trẻ thấp hơn 1m2 miễn phí (Vinwonders, Finhay)",
+    "isFree": false,
+    "hours": {
+      "open": "08:30",
+      "close": "18:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Leo các cầu thang uốn lượn trên cao",
+      "Xem các phòng nghỉ theo chủ đề con vật",
+      "Chụp ảnh kiến trúc 'phi lý'"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Rất độc đáo",
+      "Gần trung tâm",
+      "Trẻ em thích khám phá"
+    ],
+    "notes": [
+      "Lối đi hẹp, dốc, không hợp người khó đi lại",
+      "Đông khách vào giữa ngày"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "kiến trúc",
+      "độc lạ",
+      "check-in"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Crazy_House_in_Da_Lat_-_panoramio.jpg/1280px-Crazy_House_in_Da_Lat_-_panoramio.jpg",
+        "alt": "Kiến trúc uốn lượn của Biệt thự Hằng Nga",
+        "credit": "Michael Karavanov",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crazy_House_in_Da_Lat_-_panoramio.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Hang Nga guesthouse (Q1171693)",
+        "url": "https://www.wikidata.org/wiki/Q1171693"
+      },
+      {
+        "title": "Vinwonders – Biệt thự Hằng Nga",
+        "url": "https://vinwonders.com/?p=89012"
+      },
+      {
+        "title": "Vinpearl – Biệt thự Hằng Nga",
+        "url": "https://vinpearl.com/vi/biet-thu-hang-nga"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Thiền viện Trúc Lâm Đà Lạt",
+    "nameEn": "Truc Lam Zen Monastery",
+    "category": "attraction",
+    "subcategories": [
+      "pagoda-church",
+      "free",
+      "family",
+      "nature"
+    ],
+    "shortDescription": "Thiền viện trên núi Phụng Hoàng nhìn xuống hồ Tuyền Lâm, khuôn viên nhiều hoa, vào cửa miễn phí.",
+    "shortDescriptionEn": "Hillside Zen monastery overlooking Tuyen Lam Lake, with flower gardens and free entry.",
+    "description": "Thiền viện Trúc Lâm nằm trên núi Phụng Hoàng, phía trên hồ Tuyền Lâm. Khuôn viên có chánh điện, tháp chuông và nhiều luống hoa được chăm sóc kỹ. Có thể kết hợp đi cáp treo từ đồi Robin xuống đây rồi đi bộ ra hồ.",
+    "address": "Đường Trần Thánh Tông, Phường Xuân Hương, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.9041575,
+    "lng": 108.4347865,
+    "coordSource": "osm:way/1356287796",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Không thu phí tham quan (mia.vn, Finhay)",
+    "isFree": true,
+    "hours": {
+      "open": "05:00",
+      "close": "21:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ngắm hồ Tuyền Lâm từ trên cao",
+      "Vườn hoa quanh chánh điện",
+      "Kết hợp cáp treo Đồi Robin"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Miễn phí",
+      "Không gian thanh tịnh",
+      "View hồ đẹp"
+    ],
+    "notes": [
+      "Ăn mặc kín đáo, không mặc quần short",
+      "Nhiều bậc thang"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "thiền viện",
+      "chùa",
+      "hồ Tuyền Lâm"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Ch%C3%ADnh_%C4%91i%E1%BB%87n_thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m.jpg/1280px-Ch%C3%ADnh_%C4%91i%E1%BB%87n_thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m.jpg",
+        "alt": "Chánh điện Thiền viện Trúc Lâm",
+        "credit": "Bùi Thụy Đào Nguyên",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%ADnh_%C4%91i%E1%BB%87n_thi%E1%BB%81n_vi%E1%BB%87n_Tr%C3%BAc_L%C3%A2m.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "mia.vn – Thiền viện Trúc Lâm",
+        "url": "https://mia.vn/cam-nang-du-lich/thien-vien-truc-lam-da-lat-20040"
+      },
+      {
+        "title": "Vietnamtourism – Thiền viện Trúc Lâm Đà Lạt",
+        "url": "https://www.vietnamtourism.com/vi/thien-vien-truc-lam-da-lat-lich-su-diem-tham-quan-va-cach"
+      },
+      {
+        "title": "Vinpearl – Thiền viện Trúc Lâm",
+        "url": "https://vinpearl.com/vi/thien-vien-truc-lam-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Hồ Tuyền Lâm",
+    "nameEn": "Tuyen Lam Lake",
+    "category": "attraction",
+    "subcategories": [
+      "lake",
+      "nature",
+      "camping",
+      "couple"
+    ],
+    "shortDescription": "Hồ nước lớn giữa rừng thông phía nam thành phố, nổi tiếng với chèo SUP, kayak lúc bình minh và cắm trại.",
+    "shortDescriptionEn": "Large pine-fringed lake south of the city, popular for sunrise SUP, kayaking and camping.",
+    "description": "Hồ Tuyền Lâm là hồ nước ngọt lớn nhất khu vực Đà Lạt, bao quanh bởi đồi thông. Nhiều đơn vị tổ chức tour chèo SUP hoặc kayak buổi sáng sớm để ngắm sương và bình minh, hoặc buổi chiều ngắm hoàng hôn. Bờ hồ có các khu nghỉ dưỡng, bến thuyền và bãi cỏ phù hợp dã ngoại.",
+    "address": "Khu du lịch Hồ Tuyền Lâm, Phường Xuân Hương, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.89078,
+    "lng": 108.4245,
+    "coordSource": "osm:way/125165263",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Ngắm hồ miễn phí; tour chèo SUP khoảng 400.000–750.000đ/người (Vietjet Air)",
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Khu vực mở; tour SUP thường 6:00–9:30 hoặc 15:00–18:00",
+    "highlights": [
+      "Chèo SUP/kayak đón bình minh",
+      "Đi thuyền trên hồ",
+      "Dã ngoại ven rừng thông"
+    ],
+    "mustTry": [],
+    "bestTime": "Bình minh hoặc hoàng hôn",
+    "bestTimeTags": [
+      "sunrise",
+      "morning",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Cảnh thiên nhiên rộng, yên tĩnh",
+      "Nhiều hoạt động ngoài trời"
+    ],
+    "notes": [
+      "Chỉ chèo SUP theo tour có giám sát và áo phao",
+      "Không tự ý bơi trong hồ"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "hồ",
+      "SUP",
+      "kayak",
+      "rừng thông"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_05-08-2018.jpg/1280px-H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_05-08-2018.jpg",
+        "alt": "Mặt hồ Tuyền Lâm giữa đồi thông",
+        "credit": "Plantaest",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_05-08-2018.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tuyen_Lam_Lake_HDR.jpg/1280px-Tuyen_Lam_Lake_HDR.jpg",
+        "alt": "Hồ Tuyền Lâm",
+        "credit": "Bảo Trí Nguyễn Phước",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuyen_Lam_Lake_HDR.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Hồ Tuyền Lâm (Q10772031)",
+        "url": "https://www.wikidata.org/wiki/Q10772031"
+      },
+      {
+        "title": "Vietjet Air – Hồ Tuyền Lâm ngắm hoàng hôn và chèo SUP",
+        "url": "https://www.vietjetair.com/vi/pages/den-ho-tuyen-lam-ngam-hoang-hon-va-cheo-sup-1723513016734"
+      },
+      {
+        "title": "mia.vn – Chèo SUP hồ Tuyền Lâm",
+        "url": "https://mia.vn/cam-nang-du-lich/cheo-sup-ho-tuyen-lam-19677"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Thác Datanla",
+    "nameEn": "Datanla Waterfall",
+    "category": "attraction",
+    "subcategories": [
+      "waterfall",
+      "nature",
+      "family",
+      "friends"
+    ],
+    "shortDescription": "Thác nước gần đèo Prenn, nổi tiếng với hệ thống máng trượt xuyên rừng thông xuống chân thác.",
+    "shortDescriptionEn": "Waterfall near Prenn Pass, best known for its alpine coaster through the pines.",
+    "description": "Thác Datanla cách trung tâm khoảng 5 km theo hướng đèo Prenn. Điểm hấp dẫn nhất là máng trượt chạy qua rừng thông xuống tận chân thác, ngoài ra có các trò mạo hiểm như vượt thác, đu dây. Thác không quá cao nhưng nhiều tầng, rừng xung quanh mát mẻ.",
+    "address": "Quốc lộ 20, đèo Prenn, Phường Xuân Hương, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.90117,
+    "lng": 108.44884,
+    "coordSource": "osm:node/4502225092",
+    "priceMin": 50000,
+    "priceMax": 50000,
+    "priceNote": "Vé vào cổng 50.000đ/người lớn, 25.000đ/trẻ em; máng trượt tính riêng (Vietjet Air, Finhay 2026)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:30"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Đi máng trượt xuyên rừng",
+      "Ngắm thác nhiều tầng",
+      "Thử các trò vượt thác, đu dây"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "noon"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Gần trung tâm",
+      "Trò chơi hấp dẫn cho nhóm bạn"
+    ],
+    "notes": [
+      "Máng trượt có quy định chiều cao, cân nặng",
+      "Đường xuống thác nhiều bậc dốc, trơn khi mưa"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "thác",
+      "máng trượt",
+      "mạo hiểm"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Datanla_falls_%28August_8%2C_2018%29_%2843968936702%29.jpg/1280px-Datanla_falls_%28August_8%2C_2018%29_%2843968936702%29.jpg",
+        "alt": "Thác Datanla",
+        "credit": "Damian Vo",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datanla_falls_(August_8,_2018)_(43968936702).jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Alpine_Sled%2C_Datanla_Waterfall.jpg/1280px-Alpine_Sled%2C_Datanla_Waterfall.jpg",
+        "alt": "Máng trượt tại thác Datanla",
+        "credit": "thalling55",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_Sled,_Datanla_Waterfall.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Thác Datanla (Q10825643)",
+        "url": "https://www.wikidata.org/wiki/Q10825643"
+      },
+      {
+        "title": "Vietjet Air – Khu du lịch thác Datanla",
+        "url": "https://www.vietjetair.com/vi/pages/cam-nang-du-lich-1640944806320/khu-du-lich-thac-datanla-da-lat-dia-chi-gia-ve-va-luu-y-1679389279172"
+      },
+      {
+        "title": "mia.vn – Thác Datanla",
+        "url": "https://mia.vn/cam-nang-du-lich/kham-pha-su-hap-dan-ben-trong-thac-datanla-giua-long-da-lat-mong-mo-1367"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Khu du lịch Thác Prenn",
+    "nameEn": "Prenn Waterfall",
+    "category": "attraction",
+    "subcategories": [
+      "waterfall",
+      "nature",
+      "family"
+    ],
+    "shortDescription": "Thác nước ngay chân đèo Prenn, có lối đi sau màn nước và cầu treo qua suối.",
+    "shortDescriptionEn": "Waterfall at the foot of Prenn Pass with a path behind the curtain of water and a suspension bridge.",
+    "description": "Thác Prenn nằm ngay cửa ngõ phía nam vào Đà Lạt trên quốc lộ 20. Khách có thể đi theo lối mòn vòng ra phía sau màn nước và qua cầu treo bắc ngang suối. Khu du lịch đã được đầu tư lại nên giá vé các nguồn ghi khác nhau, nên hỏi tại quầy.",
+    "address": "Quốc lộ 20, đèo Prenn, Phường Xuân Hương, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.87651,
+    "lng": 108.4701,
+    "coordSource": "osm:node/4096525696",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Các nguồn ghi giá rất khác nhau (50.000–250.000đ), nên hỏi trực tiếp",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Đi phía sau màn thác",
+      "Qua cầu treo bắc ngang suối",
+      "Rừng thông quanh khu du lịch"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "noon"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Nằm trên đường từ sân bay vào thành phố",
+      "Lối đi dễ hơn nhiều thác khác"
+    ],
+    "notes": [
+      "Cầu treo rung khá mạnh",
+      "Giá vé thay đổi, hỏi trước khi mua"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "thác",
+      "đèo Prenn",
+      "cầu treo"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Th%C3%A1c_Prenn%2C_062015.jpg/1280px-Th%C3%A1c_Prenn%2C_062015.jpg",
+        "alt": "Thác Prenn",
+        "credit": "Prenn",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A1c_Prenn,_062015.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Thác Prenn (Q10825669)",
+        "url": "https://www.wikidata.org/wiki/Q10825669"
+      },
+      {
+        "title": "mia.vn – Thác Prenn",
+        "url": "https://mia.vn/cam-nang-du-lich/kham-pha-ve-dep-hung-vi-cua-thac-prenn-da-lat-1465"
+      },
+      {
+        "title": "Vinpearl – Thác Prenn",
+        "url": "https://vinpearl.com/vi/thac-prenn-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Thác Voi",
+    "nameEn": "Elephant Falls",
+    "category": "attraction",
+    "subcategories": [
+      "waterfall",
+      "nature",
+      "friends"
+    ],
+    "shortDescription": "Thác nước hùng vĩ ở Nam Ban, đổ qua các khối đá lớn, cạnh chùa Linh Ẩn có tượng Quan Âm lớn.",
+    "shortDescriptionEn": "Powerful waterfall at Nam Ban tumbling over huge boulders, beside Linh An Pagoda.",
+    "description": "Thác Voi nằm ở Nam Ban, cách Đà Lạt khoảng 30 km về phía tây nam. Dòng nước đổ mạnh qua những tảng đá lớn, tạo khung cảnh hoang sơ hơn các thác gần thành phố. Ngay cạnh thác là chùa Linh Ẩn với tượng Quan Âm cao, vào cửa miễn phí.",
+    "address": "Thị trấn Nam Ban, Lâm Hà, Lâm Đồng",
+    "area": "south",
+    "lat": 11.8235,
+    "lng": 108.3349,
+    "coordSource": "osm:node/2706917665",
+    "priceMin": 20000,
+    "priceMax": null,
+    "priceNote": "Nguồn ghi vé vào cổng khác nhau: 20.000đ (MyTour) đến 100.000đ (Vinwonders)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ngắm thác đổ qua khối đá lớn",
+      "Leo bậc đá xuống chân thác",
+      "Ghé chùa Linh Ẩn bên cạnh"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng, mùa mưa thác nhiều nước hơn",
+    "bestTimeTags": [
+      "morning",
+      "noon"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Cảnh hoang sơ, ấn tượng",
+      "Kết hợp được chùa Linh Ẩn"
+    ],
+    "notes": [
+      "Đường xuống chân thác dốc và trơn, cần giày bám tốt",
+      "Cách trung tâm khoảng 30 km"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "thác",
+      "Nam Ban",
+      "Linh Ẩn"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Elephant_Falls_Vietnam.jpg",
+        "alt": "Thác Voi ở Nam Ban",
+        "credit": "Ian Armstrong",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_Falls_Vietnam.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Thác Voi (Q10825676)",
+        "url": "https://www.wikidata.org/wiki/Q10825676"
+      },
+      {
+        "title": "MyTour – Thác Voi Đà Lạt",
+        "url": "https://mytour.vn/vi/blog/bai-viet/thac-voi-da-lat-dong-thac-nuoc-hung-vi-voi-ve-dep-hoang-so.html"
+      },
+      {
+        "title": "Foody – Khu du lịch Thác Voi",
+        "url": "https://www.foody.vn/lam-dong/khu-du-lich-thac-voi-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Chùa Linh Phước (Chùa Ve Chai)",
+    "nameEn": "Linh Phuoc Pagoda",
+    "category": "attraction",
+    "subcategories": [
+      "pagoda-church",
+      "free",
+      "heritage",
+      "family"
+    ],
+    "shortDescription": "Ngôi chùa ở Trại Mát được khảm sành sứ, mảnh chai khắp nơi, có rồng ve chai dài và tháp chuông cao.",
+    "shortDescriptionEn": "Trai Mat pagoda covered in ceramic and glass mosaic, with a long mosaic dragon and tall bell tower.",
+    "description": "Chùa Linh Phước nằm ở Trại Mát, cách trung tâm khoảng 8 km, nổi tiếng vì toàn bộ công trình được khảm bằng mảnh sành, chai vỡ. Điểm nhấn là con rồng ve chai dài, tháp chuông nhiều tầng và tượng Quan Âm kết bằng hoa bất tử. Có thể đi tàu từ ga Đà Lạt đến ga Trại Mát rồi đi bộ vài trăm mét tới chùa.",
+    "address": "120 Tự Phước, Trại Mát, Phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.9442799,
+    "lng": 108.4993994,
+    "coordSource": "osm:way/1048566814",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Miễn phí (Vinpearl)",
+    "isFree": true,
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Rồng khảm ve chai trong sân",
+      "Leo tháp chuông nhìn ra Trại Mát",
+      "Tượng Quan Âm kết hoa bất tử"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Miễn phí",
+      "Kiến trúc khảm độc đáo",
+      "Kết hợp đi tàu cổ"
+    ],
+    "notes": [
+      "Ăn mặc kín đáo",
+      "Ngày rằm, lễ rất đông"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "chùa",
+      "Trại Mát",
+      "khảm sành sứ"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Belltower_at_the_Linh_Phuoc_Pagoda%2C_Dalat.jpg/1280px-Belltower_at_the_Linh_Phuoc_Pagoda%2C_Dalat.jpg",
+        "alt": "Tháp chuông chùa Linh Phước",
+        "credit": "thalling55",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belltower_at_the_Linh_Phuoc_Pagoda,_Dalat.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/BUDDIST_TEMPLE_TRAIMAT_VIETNAM_JAN_2012_%286818233472%29.jpg/1280px-BUDDIST_TEMPLE_TRAIMAT_VIETNAM_JAN_2012_%286818233472%29.jpg",
+        "alt": "Chùa Linh Phước ở Trại Mát",
+        "credit": "calflier001",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:BUDDIST_TEMPLE_TRAIMAT_VIETNAM_JAN_2012_(6818233472).jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikipedia – Linh Phước Temple",
+        "url": "https://en.wikipedia.org/wiki/Linh_Ph%C6%B0%E1%BB%9Bc_Temple"
+      },
+      {
+        "title": "Vinpearl – Chùa Linh Phước",
+        "url": "https://vinpearl.com/vi/chua-linh-phuoc-da-lat"
+      },
+      {
+        "title": "Vietnamtourism – Chùa Linh Phước",
+        "url": "https://www.vietnamtourism.com/vi/chua-linh-phuoc-ngoi-chua-kham-sanh-da-lat-lich-su-tham-quan"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Chùa Linh Sơn",
+    "nameEn": "Linh Son Pagoda",
+    "category": "attraction",
+    "subcategories": [
+      "pagoda-church",
+      "free",
+      "heritage"
+    ],
+    "shortDescription": "Ngôi chùa xây 1938–1940 trên đồi nhỏ gần trung tâm, có chuông đồng lớn và vườn cây yên tĩnh.",
+    "shortDescriptionEn": "Hilltop pagoda built 1938–1940 near downtown, with a large bronze bell and quiet gardens.",
+    "description": "Chùa Linh Sơn nằm trên một ngọn đồi thấp trên đường Nguyễn Văn Trỗi, cách Hồ Xuân Hương khoảng 10–15 phút đi bộ. Chùa được xây từ cuối thập niên 1930, sân có tượng Quan Âm trên đài sen, bảo tháp ba tầng và hồ nước. Đây là chùa đang sinh hoạt nên nên giữ trật tự.",
+    "address": "120 Nguyễn Văn Trỗi, Phường Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.95025,
+    "lng": 108.43702,
+    "coordSource": "osm:way/361851927",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Miễn phí",
+    "isFree": true,
+    "hours": {
+      "open": "06:00",
+      "close": "20:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Kiến trúc chùa cổ gần 90 năm",
+      "Tượng Quan Âm và bảo tháp trong sân",
+      "Không gian yên tĩnh giữa phố"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 40,
+    "pros": [
+      "Miễn phí",
+      "Đi bộ được từ trung tâm"
+    ],
+    "notes": [
+      "Nhiều bậc tam cấp",
+      "Rằm và Tết rất đông"
+    ],
+    "suitableFor": [
+      "family",
+      "solo",
+      "couple"
+    ],
+    "tags": [
+      "chùa",
+      "cổ",
+      "trung tâm"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Ch%C3%B9a_Linh_S%C6%A1n_1.jpg/1280px-Ch%C3%B9a_Linh_S%C6%A1n_1.jpg",
+        "alt": "Chánh điện chùa Linh Sơn",
+        "credit": "Bùi Thụy Đào Nguyên",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Linh_S%C6%A1n_1.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Chùa Linh Sơn (Q6554125)",
+        "url": "https://www.wikidata.org/wiki/Q6554125"
+      },
+      {
+        "title": "Vietnamtourism – Chùa Linh Sơn",
+        "url": "https://www.vietnamtourism.com/vi/chua-linh-son-o-a-lat-cam-nang-ay-u-ve-ngoi-chua-tren-oi"
+      },
+      {
+        "title": "mia.vn – Chùa Linh Sơn",
+        "url": "https://mia.vn/cam-nang-du-lich/chua-linh-son-vieng-tham-chon-thien-dinh-lau-doi-o-da-lat-1365"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Vườn hoa thành phố Đà Lạt",
+    "nameEn": "Da Lat Flower Garden",
+    "category": "attraction",
+    "subcategories": [
+      "flower-garden",
+      "family",
+      "checkin"
+    ],
+    "shortDescription": "Vườn hoa lớn ở đầu Hồ Xuân Hương, trồng hàng trăm loài hoa đặc trưng của Đà Lạt.",
+    "shortDescriptionEn": "Large garden at the head of Xuan Huong Lake showcasing hundreds of Da Lat flower species.",
+    "description": "Vườn hoa thành phố nằm ở phía bắc Hồ Xuân Hương, là nơi trưng bày nhiều loài hoa như cẩm tú cầu, hồng, lan, dã quỳ và các tiểu cảnh tạo hình. Lối đi bằng phẳng, nhiều góc chụp ảnh nên hợp gia đình có trẻ nhỏ và người lớn tuổi. Vào dịp Festival Hoa thường có thêm các khu trưng bày đặc biệt.",
+    "address": "Đường Trần Quốc Toản, Phường Lâm Viên, Đà Lạt",
+    "area": "center",
+    "lat": 11.9518163,
+    "lng": 108.4494401,
+    "coordSource": "osm:way/473547263",
+    "priceMin": 40000,
+    "priceMax": 50000,
+    "priceNote": "Tham khảo 40.000đ/người lớn (Vinwonders 2026) – 50.000đ (mia.vn)",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "18:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ngắm hàng trăm loài hoa",
+      "Chụp ảnh tiểu cảnh",
+      "Kết hợp dạo Hồ Xuân Hương"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng nắng nhẹ",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Đường đi bằng phẳng",
+      "Gần trung tâm"
+    ],
+    "notes": [
+      "Dịp lễ Tết giá vé có thể thay đổi"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "vườn hoa",
+      "hoa",
+      "gia đình"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/1-1-2012_Flower_Park_1.JPG/1280px-1-1-2012_Flower_Park_1.JPG",
+        "alt": "Vườn hoa thành phố Đà Lạt",
+        "credit": "Diane Selwyn",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1-1-2012_Flower_Park_1.JPG"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vinwonders – Vườn hoa thành phố Đà Lạt",
+        "url": "https://vinwonders.com/vi/bai-viet-du-lich/vuon-hoa-thanh-pho-da-lat/"
+      },
+      {
+        "title": "mia.vn – Vườn hoa thành phố Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/vuon-hoa-thanh-pho-da-lat-check-in-xu-so-ngan-hoa-tuyet-dep-giua-long-da-lat-1395"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Thung lũng Tình Yêu",
+    "nameEn": "Valley of Love",
+    "category": "attraction",
+    "subcategories": [
+      "couple",
+      "checkin",
+      "lake",
+      "pine-hill"
+    ],
+    "shortDescription": "Khu du lịch thung lũng rừng thông bao quanh hồ Đa Thiện, nhiều tiểu cảnh dành cho các cặp đôi.",
+    "shortDescriptionEn": "Pine valley park around Da Thien Lake with romantic photo sets, popular with couples.",
+    "description": "Thung lũng Tình Yêu nằm trên đường Mai Anh Đào, cách trung tâm khoảng 5 km về phía bắc. Khu du lịch có rừng thông, hồ Đa Thiện, vườn hoa và nhiều tiểu cảnh chụp ảnh; giá vé gói thường bao gồm xe điện và một số trò chơi. Đây là điểm quen thuộc của các cặp đôi và đoàn khách.",
+    "address": "5–7 Mai Anh Đào, Phường Lâm Viên, Đà Lạt",
+    "area": "north",
+    "lat": 11.9781853,
+    "lng": 108.4499229,
+    "coordSource": "osm:node/1160978742",
+    "priceMin": 100000,
+    "priceMax": 250000,
+    "priceNote": "Khoảng 250.000đ/người lớn (gói gồm dịch vụ) theo mia.vn, MyTour; Vietnam Airlines (2025) ghi 100.000–510.000đ tùy loại vé",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Dạo rừng thông quanh hồ Đa Thiện",
+      "Chụp ảnh tiểu cảnh lãng mạn",
+      "Đạp vịt trên hồ"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Nhiều góc ảnh",
+      "Hợp đoàn đông người"
+    ],
+    "notes": [
+      "Giá vé cao hơn nhiều điểm khác",
+      "Đông khách vào cuối tuần"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "thung lũng",
+      "cặp đôi",
+      "hồ",
+      "rừng thông"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Valley_of_Love_in_Dalat%2C_Vietnam.jpg/1280px-The_Valley_of_Love_in_Dalat%2C_Vietnam.jpg",
+        "alt": "Thung lũng Tình Yêu",
+        "credit": "User: (WT-shared) Iron Dwarf at wts wikivoyage",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Valley_of_Love_in_Dalat,_Vietnam.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Thung lũng Tình Yêu",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/thung-lung-tinh-yeu"
+      },
+      {
+        "title": "mia.vn – Thung lũng Tình Yêu",
+        "url": "https://mia.vn/cam-nang-du-lich/dua-nhau-di-tron-o-thung-lung-tinh-yeu-tai-da-lat-1314"
+      },
+      {
+        "title": "Vinpearl – Thung lũng Tình Yêu",
+        "url": "https://vinpearl.com/vi/thung-lung-tinh-yeu"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Đường hầm điêu khắc (Đường hầm đất sét) & Hồ Vô Cực",
+    "nameEn": "Clay Tunnel & Infinity Lake",
+    "category": "attraction",
+    "subcategories": [
+      "checkin",
+      "family",
+      "friends"
+    ],
+    "shortDescription": "Khu tượng đất đỏ tái hiện lịch sử, kiến trúc Đà Lạt, kèm Hồ Vô Cực phản chiếu trời mây.",
+    "shortDescriptionEn": "Red-clay sculpture park depicting Da Lat history and landmarks, plus the mirror-like Infinity Lake.",
+    "description": "Đường hầm điêu khắc nằm trong khu du lịch Đà Lạt Star gần hồ Tuyền Lâm, với nhiều công trình được nặn từ đất đỏ bazan mô phỏng nhà ga, nhà thờ, Dinh Bảo Đại và các câu chuyện về lịch sử thành phố. Cùng một vé, khách có thể ra Hồ Vô Cực, nơi mặt nước tạo hiệu ứng như nối liền với bầu trời. Khu này rất hợp chụp ảnh.",
+    "address": "Khu du lịch Đà Lạt Star, đường Hoa Hồng, Phường Xuân Hương, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.8828709,
+    "lng": 108.4112222,
+    "coordSource": "osm:node/4368051989",
+    "priceMin": 90000,
+    "priceMax": 130000,
+    "priceNote": "Tham khảo 90.000đ (mia.vn) – 130.000đ (Finhay 2026)/người lớn, gồm cả Hồ Vô Cực",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Xem mô hình đất sét các công trình Đà Lạt",
+      "Chụp ảnh ở Hồ Vô Cực",
+      "Tìm hiểu lịch sử thành phố qua tượng"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng trời trong",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Độc đáo",
+      "Một vé hai điểm"
+    ],
+    "notes": [
+      "Ít bóng râm, nên mang mũ",
+      "Cách trung tâm khoảng 9 km"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "đất sét",
+      "điêu khắc",
+      "Hồ Vô Cực",
+      "check-in"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Đường hầm điêu khắc",
+        "url": "https://mia.vn/cam-nang-du-lich/duong-ham-dieu-khac-19769"
+      },
+      {
+        "title": "Vinwonders – Hồ Vô Cực Đà Lạt",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/ho-vo-cuc-da-lat/"
+      },
+      {
+        "title": "Finhay – Địa điểm du lịch Đà Lạt 2026",
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Hồ Than Thở & Đồi thông Hai Mộ",
+    "nameEn": "Than Tho Lake & Two Graves Pine Hill",
+    "category": "attraction",
+    "subcategories": [
+      "lake",
+      "pine-hill",
+      "couple"
+    ],
+    "shortDescription": "Hồ nhỏ giữa rừng thông gắn với truyền thuyết tình yêu, cạnh đồi thông có hai ngôi mộ nổi tiếng.",
+    "shortDescriptionEn": "Small pine-ringed lake tied to a tragic love legend, next to the famous Two Graves Pine Hill.",
+    "description": "Hồ Than Thở nằm ở phía đông bắc thành phố, quanh hồ là rừng thông già và những bãi cỏ. Tên hồ gắn với nhiều câu chuyện tình buồn, và ngay gần đó là Đồi thông Hai Mộ, nơi có mộ đôi Lê Văn Tâm – Mai Nương. Không gian yên tĩnh, hợp đi dạo và chụp ảnh nhẹ nhàng.",
+    "address": "Đường Hồ Xuân Hương, Phường Lâm Viên, Đà Lạt",
+    "area": "east",
+    "lat": 11.95702,
+    "lng": 108.47832,
+    "coordSource": "osm:way/473771570",
+    "priceMin": 20000,
+    "priceMax": 20000,
+    "priceNote": "Khoảng 20.000đ/người lớn, 10.000đ/trẻ em (Vinpearl, Vinwonders)",
+    "isFree": false,
+    "hours": {
+      "open": "08:00",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Dạo quanh hồ giữa rừng thông",
+      "Viếng Đồi thông Hai Mộ",
+      "Nghe kể truyền thuyết về hồ"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Giá vé thấp",
+      "Không gian thơ, ít ồn ào"
+    ],
+    "notes": [
+      "Cảnh quan một số đoạn chưa được chăm sóc kỹ"
+    ],
+    "suitableFor": [
+      "couple",
+      "solo",
+      "family"
+    ],
+    "tags": [
+      "hồ",
+      "rừng thông",
+      "truyền thuyết"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/S%C6%B0%C6%A1ng_tr%C3%AAn_m%E1%BA%B7t_h%E1%BB%93_Than_Th%E1%BB%9F.jpg/1280px-S%C6%B0%C6%A1ng_tr%C3%AAn_m%E1%BA%B7t_h%E1%BB%93_Than_Th%E1%BB%9F.jpg",
+        "alt": "Sương trên mặt hồ Than Thở",
+        "credit": "Bem photography:",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C6%B0%C6%A1ng_tr%C3%AAn_m%E1%BA%B7t_h%E1%BB%93_Than_Th%E1%BB%9F.jpg"
+      },
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Doi_thong_2_mo.jpg",
+        "alt": "Đồi thông Hai Mộ",
+        "credit": "Mai Trung Dung",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doi_thong_2_mo.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vinpearl – Hồ Than Thở",
+        "url": "https://vinpearl.com/vi/ho-than-tho-da-lat"
+      },
+      {
+        "title": "Vinwonders – Đồi thông hai mộ",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/doi-thong-hai-mo-da-lat/"
+      },
+      {
+        "title": "mia.vn – Hồ Than Thở",
+        "url": "https://mia.vn/cam-nang-du-lich/ho-than-tho-da-lat-19624"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Bảo tàng Lâm Đồng",
+    "nameEn": "Lam Dong Museum",
+    "category": "attraction",
+    "subcategories": [
+      "museum",
+      "heritage",
+      "family"
+    ],
+    "shortDescription": "Bảo tàng tỉnh trưng bày văn hóa các dân tộc Tây Nguyên, khảo cổ và lịch sử Đà Lạt; có Cung Nam Phương Hoàng hậu.",
+    "shortDescriptionEn": "Provincial museum on Central Highlands cultures and Da Lat history, including Queen Nam Phuong's villa.",
+    "description": "Bảo tàng Lâm Đồng nằm trên đường Hùng Vương, trưng bày hiện vật khảo cổ, nhạc cụ, cồng chiêng và đời sống của các dân tộc bản địa như K'Ho, Mạ, Churu. Trong khuôn viên có biệt thự từng được gọi là Cung Nam Phương Hoàng hậu. Đây là lựa chọn tốt cho ngày mưa.",
+    "address": "4 Hùng Vương, Phường Xuân Hương, Đà Lạt",
+    "area": "east",
+    "lat": 11.94057,
+    "lng": 108.4599,
+    "coordSource": "osm:node/1152350875",
+    "priceMin": 10000,
+    "priceMax": 10000,
+    "priceNote": "10.000đ/người lớn, trẻ em miễn phí (mia.vn, cập nhật 12/2023)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Khoảng 7:30–11:30 và 13:30–17:00 (mia.vn, Trip.com)",
+    "highlights": [
+      "Không gian văn hóa cồng chiêng Tây Nguyên",
+      "Hiện vật khảo cổ Cát Tiên",
+      "Biệt thự Cung Nam Phương Hoàng hậu"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng hoặc ngày mưa",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Rẻ",
+      "Có giá trị tìm hiểu văn hóa",
+      "Trong nhà, tránh mưa"
+    ],
+    "notes": [
+      "Nghỉ trưa 11:30–13:30"
+    ],
+    "suitableFor": [
+      "family",
+      "solo",
+      "couple"
+    ],
+    "tags": [
+      "bảo tàng",
+      "văn hóa",
+      "Tây Nguyên"
+    ],
+    "indoor": "indoor",
+    "parking": null,
+    "view": false,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Lam_Dong_Museum_01.JPG/1280px-Lam_Dong_Museum_01.JPG",
+        "alt": "Bảo tàng Lâm Đồng",
+        "credit": "Diane Selwyn (talk)",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lam_Dong_Museum_01.JPG"
+      }
+    ],
+    "sources": [
+      {
+        "title": "mia.vn – Tham quan bảo tàng Lâm Đồng",
+        "url": "https://mia.vn/cam-nang-du-lich/tham-quan-bao-tang-lam-dong-14093"
+      },
+      {
+        "title": "Vinpearl – Bảo tàng Lâm Đồng",
+        "url": "https://vinpearl.com/vi/bao-tang-lam-dong-da-lat"
+      },
+      {
+        "title": "Nhân Dân – Nơi lưu giữ ký ức nam Tây Nguyên",
+        "url": "https://nhandan.vn/noi-luu-giu-ky-uc-nam-tay-nguyen-post899294.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "XQ Sử quán Đà Lạt",
+    "nameEn": "XQ Historical Village",
+    "category": "attraction",
+    "subcategories": [
+      "museum",
+      "heritage",
+      "family"
+    ],
+    "shortDescription": "Không gian tranh thêu tay XQ với các nhà gỗ, vườn hoa, có thể xem nghệ nhân thêu trực tiếp.",
+    "shortDescriptionEn": "XQ hand-embroidery village of wooden houses and gardens where you can watch artisans at work.",
+    "description": "XQ Sử quán trên đường Mai Anh Đào là nơi trưng bày tranh thêu tay của thương hiệu XQ, gồm nhiều ngôi nhà gỗ nằm giữa vườn cây. Khách có thể xem nghệ nhân thêu, tìm hiểu kỹ thuật thêu và mua tranh. Không gian yên tĩnh, hợp người thích nghệ thuật thủ công.",
+    "address": "80A Mai Anh Đào, Phường Lâm Viên, Đà Lạt",
+    "area": "north",
+    "lat": 11.97726,
+    "lng": 108.44743,
+    "coordSource": "osm:node/4135863789",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "mia.vn ghi khoảng 20.000–100.000đ tùy khu, trẻ em miễn phí",
+    "isFree": false,
+    "hours": {
+      "open": "08:00",
+      "close": "17:30"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Xem nghệ nhân thêu tay",
+      "Ngắm tranh thêu tinh xảo",
+      "Dạo nhà gỗ giữa vườn"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Trong nhà, hợp ngày mưa",
+      "Yên tĩnh"
+    ],
+    "notes": [
+      "Khu bán hàng giá khá cao"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "tranh thêu",
+      "nghệ thuật",
+      "thủ công"
+    ],
+    "indoor": "both",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – XQ Sử quán",
+        "url": "https://mia.vn/cam-nang-du-lich/xq-su-quan-chiem-nguong-nghe-thuat-theu-tranh-truyen-thong-dinh-cao-1543"
+      },
+      {
+        "title": "MyTour – XQ Sử quán",
+        "url": "https://mytour.vn/vi/blog/bai-viet/xq-su-quan-trai-nghiem-nghe-thuat-theu-tranh-truyen-thong-dinh-cao.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Làng Cù Lần",
+    "nameEn": "Cu Lan Village",
+    "category": "attraction",
+    "subcategories": [
+      "nature",
+      "family",
+      "friends",
+      "pine-hill"
+    ],
+    "shortDescription": "Khu du lịch sinh thái dưới chân Langbiang với nhà gỗ, suối, rừng thông và các trò chơi ngoài trời.",
+    "shortDescriptionEn": "Eco-tourism village below Langbiang with wooden houses, streams, pines and outdoor activities.",
+    "description": "Làng Cù Lần nằm ở vùng Lạc Dương, cách trung tâm khoảng 20 km, mô phỏng một ngôi làng giữa rừng với nhà gỗ, cầu treo và suối. Khách có thể đi xe jeep xuyên rừng, cưỡi ngựa, chèo thuyền hoặc ăn uống tại nhà hàng trong làng. Phù hợp nhóm bạn và gia đình muốn ở cả ngày giữa thiên nhiên.",
+    "address": "Đường tỉnh 722, Phường Lang Biang, Đà Lạt",
+    "area": "north",
+    "lat": 12.0265094,
+    "lng": 108.3626621,
+    "coordSource": "osm:way/1509937793",
+    "priceMin": 60000,
+    "priceMax": 100000,
+    "priceNote": "Vé tham khảo 60.000đ (MoMo) – 100.000đ (mia.vn)/người lớn",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Dạo làng gỗ giữa rừng",
+      "Đi xe jeep, cưỡi ngựa",
+      "Chèo thuyền trên suối"
+    ],
+    "mustTry": [],
+    "bestTime": "Cả ngày, tránh mưa lớn",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 180,
+    "pros": [
+      "Không khí trong lành",
+      "Nhiều hoạt động"
+    ],
+    "notes": [
+      "Đường vào hơi xa, nên đi xe máy hoặc taxi",
+      "Dịch vụ trò chơi tính phí riêng"
+    ],
+    "suitableFor": [
+      "family",
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "sinh thái",
+      "làng",
+      "Langbiang"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "MoMo – Làng Cù Lần",
+        "url": "https://www.momo.vn/blog/lang-cu-lan-da-lat-c101dt828"
+      },
+      {
+        "title": "mia.vn – Làng Cù Lần",
+        "url": "https://mia.vn/cam-nang-du-lich/lang-cu-lan-da-lat-khu-du-lich-sinh-thai-nam-yen-binh-duoi-dinh-langbiang-hung-vi-1373"
+      },
+      {
+        "title": "Vinwonders – Làng Cù Lần",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/lang-cu-lan-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Nông trại cún Puppy Farm",
+    "nameEn": "Puppy Farm",
+    "category": "attraction",
+    "subcategories": [
+      "family",
+      "checkin",
+      "flower-garden"
+    ],
+    "shortDescription": "Nông trại nhiều giống chó cảnh được chơi cùng, kết hợp vườn hoa và luống rau, rất hợp trẻ em.",
+    "shortDescriptionEn": "Farm where you can play with many dog breeds, plus flower and vegetable gardens; great for kids.",
+    "description": "Puppy Farm nằm ở khu vực Cam Ly – Phước Thành, nuôi nhiều giống chó cảnh để khách vuốt ve, cho ăn và chụp ảnh. Ngoài khu cún còn có vườn hoa, nhà kính trồng dâu và rau. Thời gian thăm cún được chia theo khung giờ sáng và chiều.",
+    "address": "Đường Cam Ly – Phước Thành, Phường Lang Biang, Đà Lạt",
+    "area": "west",
+    "lat": 11.9626641,
+    "lng": 108.389072,
+    "coordSource": "osm:node/11836926101",
+    "priceMin": 100000,
+    "priceMax": 100000,
+    "priceNote": "Tham khảo 100.000đ/người lớn, 50.000đ trẻ 1,2–1,4m (Vinpearl)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:30"
+    },
+    "hoursText": "Khung giờ chơi với cún: 8:30–11:30 và 13:30–16:30 (MyTour)",
+    "highlights": [
+      "Chơi và cho cún ăn",
+      "Vườn hoa, nhà kính dâu",
+      "Chụp ảnh cùng thú cưng"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Trẻ em rất thích",
+      "Không gian xanh"
+    ],
+    "notes": [
+      "Đến đúng khung giờ thăm cún",
+      "Không phù hợp người sợ hoặc dị ứng lông chó"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends"
+    ],
+    "tags": [
+      "nông trại",
+      "cún",
+      "trẻ em"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vinpearl – Nông trại cún Puppy Farm",
+        "url": "https://vinpearl.com/vi/nong-trai-cun-puppy-farm-da-lat"
+      },
+      {
+        "title": "mia.vn – Puppy Farm Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/puppy-farm-da-lat-18863"
+      },
+      {
+        "title": "MyTour – Puppy Farm",
+        "url": "https://mytour.vn/vi/blog/bai-viet/danh-gia-nong-trai-cun-puppy-farm-thien-duong-cun-yeu-da-lat.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Mongo Land Đà Lạt",
+    "nameEn": "Mongo Land Dalat",
+    "category": "attraction",
+    "subcategories": [
+      "checkin",
+      "friends",
+      "couple",
+      "nature"
+    ],
+    "shortDescription": "Khu du lịch phong cách thảo nguyên Mông Cổ ở Tà Nung, với lều tròn, đồi cỏ và trang phục cho thuê.",
+    "shortDescriptionEn": "Mongolian-steppe themed park at Ta Nung with yurts, grassy hills and costume rental.",
+    "description": "Mongo Land nằm ở Tà Nung, cách trung tâm khoảng 15 km về phía tây. Khu này dựng nhiều lều tròn kiểu Mông Cổ trên đồi cỏ thoai thoải, xen vườn hoa và hồ nhỏ. Khách có thể thuê trang phục, làm tóc để chụp ảnh theo chủ đề.",
+    "address": "Tà Nung, Phường Cam Ly, Đà Lạt",
+    "area": "west",
+    "lat": 11.91564,
+    "lng": 108.33922,
+    "coordSource": "osm:node/11365555079",
+    "priceMin": 100000,
+    "priceMax": 120000,
+    "priceNote": "Khoảng 100.000–120.000đ/người lớn (Vietnambooking, mia.vn)",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Chụp ảnh với lều Mông Cổ",
+      "Thuê trang phục thảo nguyên",
+      "Ngắm đồi cỏ và vườn hoa"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng trời nắng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Bối cảnh lạ",
+      "Kết hợp được cung đường Tà Nung"
+    ],
+    "notes": [
+      "Đường đèo Tà Nung quanh co",
+      "Thuê trang phục tính phí riêng"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "family"
+    ],
+    "tags": [
+      "Mông Cổ",
+      "Tà Nung",
+      "check-in"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Mongo Land Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/plan-book/travel/travel-guide/mongo-land-da-lat"
+      },
+      {
+        "title": "mia.vn – Mongo Land Dalat",
+        "url": "https://mia.vn/cam-nang-du-lich/mongo-land-dalat-review-a-z-gia-ve-19518"
+      },
+      {
+        "title": "Vietnambooking – Mongo Land Đà Lạt",
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/mongo-land-da-lat.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Vườn hoa cẩm tú cầu Trại Mát",
+    "nameEn": "Trai Mat Hydrangea Garden",
+    "category": "attraction",
+    "subcategories": [
+      "flower-garden",
+      "checkin",
+      "couple"
+    ],
+    "shortDescription": "Vườn cẩm tú cầu trên sườn đồi ở Trại Mát, nhiều luống hoa xanh tím, gần ga Trại Mát.",
+    "shortDescriptionEn": "Hillside hydrangea garden at Trai Mat with blue-violet blooms, close to Trai Mat station.",
+    "description": "Vườn cẩm tú cầu nằm ở khu Trại Mát, có thể đi tiếp sau khi xuống tàu ở ga Trại Mát và theo biển chỉ dẫn. Các luống hoa trải theo sườn đồi, phía xa là thung lũng và nhà kính. Giá vé thấp, hợp kết hợp với Chùa Linh Phước trong cùng buổi.",
+    "address": "Tự Phước, Trại Mát, Phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.9461533,
+    "lng": 108.5130702,
+    "coordSource": "osm:node/5666385423",
+    "priceMin": 20000,
+    "priceMax": 30000,
+    "priceNote": "Tham khảo 20.000–30.000đ/người lớn (mia.vn, Vinwonders, Vinpearl)",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "17:00"
+    },
+    "hoursText": "Vinpearl ghi đến 17:30",
+    "highlights": [
+      "Chụp ảnh giữa luống cẩm tú cầu",
+      "Ngắm thung lũng Trại Mát",
+      "Kết hợp đi tàu và Chùa Linh Phước"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng hoặc chiều nắng nhẹ",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Rẻ",
+      "Gần ga Trại Mát"
+    ],
+    "notes": [
+      "Độ nở của hoa thay đổi theo mùa"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "cẩm tú cầu",
+      "vườn hoa",
+      "Trại Mát"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Cánh đồng hoa cẩm tú cầu Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/kham-pha-ve-dep-cua-nhung-canh-dong-hoa-cam-tu-cau-da-lat-1316"
+      },
+      {
+        "title": "Vinpearl – Vườn hoa cẩm tú cầu",
+        "url": "https://vinpearl.com/vi/vuon-hoa-cam-tu-cau-da-lat"
+      },
+      {
+        "title": "Vinwonders – Cánh đồng hoa cẩm tú cầu",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/canh-dong-hoa-cam-tu-cau-da-lat/"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Ga Trại Mát",
+    "nameEn": "Trai Mat Railway Station",
+    "category": "attraction",
+    "subcategories": [
+      "heritage",
+      "family"
+    ],
+    "shortDescription": "Ga cuối của tuyến tàu du lịch từ Đà Lạt, cửa ngõ đến Chùa Linh Phước và vườn hoa Trại Mát.",
+    "shortDescriptionEn": "Terminus of the heritage tourist train from Da Lat, gateway to Linh Phuoc Pagoda.",
+    "description": "Ga Trại Mát là điểm dừng cuối của tuyến tàu du lịch dài khoảng 7 km từ ga Đà Lạt. Tàu thường dừng ở đây đủ thời gian để khách đi bộ đến Chùa Linh Phước và dạo chợ nhỏ quanh ga trước khi quay về. Ngồi tàu là cách thú vị để nhìn vườn rau và nhà kính ven đường.",
+    "address": "Trại Mát, Phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.9460777,
+    "lng": 108.502033,
+    "coordSource": "osm:node/3377406129",
+    "priceMin": 60000,
+    "priceMax": 150000,
+    "priceNote": "Vé tàu Đà Lạt – Trại Mát 60.000–150.000đ/lượt (Bộ Xây dựng, 3/2025)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Theo lịch tàu từ ga Đà Lạt",
+    "highlights": [
+      "Đi tàu cổ ngắm vườn rau",
+      "Đi bộ tới Chùa Linh Phước",
+      "Dạo khu chợ quanh ga"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Trải nghiệm tàu hỏa hiếm có",
+      "Gần nhiều điểm tham quan"
+    ],
+    "notes": [
+      "Thời gian dừng ở ga có giới hạn, theo dõi giờ tàu về"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "tàu hỏa",
+      "Trại Mát",
+      "nhà ga"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": false,
+    "images": [],
+    "sources": [
+      {
+        "title": "Tuổi Trẻ – Trồng hoa dọc đường sắt Đà Lạt – Trại Mát",
+        "url": "https://tuoitre.vn/ga-da-lat.html"
+      },
+      {
+        "title": "Bộ Xây dựng – Đường sắt giảm giá vé tàu cổ Đà Lạt",
+        "url": "https://moc.gov.vn/vn/tin-tuc/1184/84128/duong-sat-giam-gia-ve-tau-co-da-lat-toi-40.aspx"
+      },
+      {
+        "title": "VnExpress – Mở tàu đêm Đà Lạt – Trại Mát",
+        "url": "https://vnexpress.net/mo-tau-dem-da-lat-trai-mat-4733423.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Thung lũng Vàng",
+    "nameEn": "Golden Valley",
+    "category": "attraction",
+    "subcategories": [
+      "nature",
+      "lake",
+      "pine-hill",
+      "camping"
+    ],
+    "shortDescription": "Khu du lịch sinh thái bên hồ Suối Vàng, rừng thông, suối và vườn hoa, cách trung tâm khoảng 20 km.",
+    "shortDescriptionEn": "Eco-park beside Suoi Vang Lake with pine forest, streams and gardens, about 20 km from town.",
+    "description": "Thung lũng Vàng nằm trên đường Ankroet, thuộc vùng Lạc Dương, bao quanh hồ Suối Vàng và rừng thông. Khu du lịch có suối nhỏ, cầu gỗ, vườn hoa và nhiều tiểu cảnh chụp ảnh. Gần đây có các khu cắm trại, glamping nên hợp người muốn nghỉ qua đêm giữa thiên nhiên.",
+    "address": "Đường Ankroet, Phường Lang Biang, Đà Lạt",
+    "area": "north",
+    "lat": 12.0067009,
+    "lng": 108.3827889,
+    "coordSource": "osm:node/4293297115",
+    "priceMin": 70000,
+    "priceMax": 70000,
+    "priceNote": "70.000đ/người lớn, 30.000đ trẻ dưới 1,2m (Vinpearl 2025)",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "18:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Dạo rừng thông bên hồ",
+      "Cầu gỗ và suối nhỏ",
+      "Kết hợp cắm trại quanh khu Suối Vàng"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Thiên nhiên rộng, mát",
+      "Ít đông hơn khu trung tâm"
+    ],
+    "notes": [
+      "Cách trung tâm khá xa",
+      "Ăn uống trong khu có hạn, nên mang nước"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "sinh thái",
+      "Suối Vàng",
+      "rừng thông"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vinpearl – Thung lũng Vàng",
+        "url": "https://vinpearl.com/vi/thung-lung-vang-da-lat"
+      },
+      {
+        "title": "mia.vn – Thung lũng Vàng",
+        "url": "https://mia.vn/cam-nang-du-lich/thung-lung-vang-thung-lung-day-tho-mong-tai-cao-nguyen-lam-vien-1315"
+      },
+      {
+        "title": "Vietnambooking – Thung Lũng Vàng",
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/thung-lung-vang-da-lat.html"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Thác Cam Ly",
+    "nameEn": "Cam Ly Waterfall",
+    "category": "attraction",
+    "subcategories": [
+      "waterfall",
+      "heritage"
+    ],
+    "shortDescription": "Thác nước gần trung tâm nhất Đà Lạt, gắn với lịch sử hình thành thành phố, gần lăng Nguyễn Hữu Hào.",
+    "shortDescriptionEn": "The waterfall closest to downtown, linked to the city's early history.",
+    "description": "Thác Cam Ly nằm trên đường Hoàng Văn Thụ, chỉ cách trung tâm vài cây số. Đây là một trong những thác được biết đến sớm nhất của Đà Lạt; thác không cao nhưng có nhiều tầng đá. Gần đó là lăng Nguyễn Hữu Hào (cha của Nam Phương Hoàng hậu).",
+    "address": "Đường Hoàng Văn Thụ, Phường Cam Ly, Đà Lạt",
+    "area": "west",
+    "lat": 11.9418516,
+    "lng": 108.4204763,
+    "coordSource": "osm:node/4097464935",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Một nguồn ghi 60.000đ/người lớn (MyTour), chưa xác minh được năm",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Các nguồn ghi khác nhau (7:00–17:00 hoặc 7:00–19:00)",
+    "highlights": [
+      "Ngắm thác ngay sát thành phố",
+      "Tìm hiểu lịch sử Đà Lạt",
+      "Ghé lăng Nguyễn Hữu Hào gần đó"
+    ],
+    "mustTry": [],
+    "bestTime": "Mùa mưa thác nhiều nước",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Gần trung tâm",
+      "Dễ đi"
+    ],
+    "notes": [
+      "Mùa khô lượng nước ít",
+      "Nên kiểm tra giá vé và giờ mở cửa trước"
+    ],
+    "suitableFor": [
+      "family",
+      "solo",
+      "couple"
+    ],
+    "tags": [
+      "thác",
+      "lịch sử",
+      "gần trung tâm"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Cam_ly_waterfall.jpg/1280px-Cam_ly_waterfall.jpg",
+        "alt": "Thác Cam Ly",
+        "credit": "Le Anh Tuan",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cam_ly_waterfall.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "mia.vn – Thác Cam Ly",
+        "url": "https://mia.vn/cam-nang-du-lich/thac-cam-ly-da-lat-truyen-thuyet-cua-su-tuong-nho-1295"
+      },
+      {
+        "title": "Vinwonders – Cam Ly Waterfall",
+        "url": "https://vinwonders.com/en/wonderpedia/news/cam-ly-waterfall-da-lat/"
+      },
+      {
+        "title": "Trip.com – Cam Ly Waterfall",
+        "url": "https://nz.trip.com/moments/poi-cam-ly-waterfall-56068642"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Khu du lịch Cao Nguyên Hoa Đà Lạt",
+    "nameEn": "Dalat Flower Highland",
+    "category": "attraction",
+    "subcategories": [
+      "flower-garden",
+      "checkin",
+      "family"
+    ],
+    "shortDescription": "Khu vườn hoa và sinh thái ở đầu đèo Tà Nung, nhiều cánh đồng hoa theo mùa và tiểu cảnh.",
+    "shortDescriptionEn": "Flower and eco park at the top of Ta Nung Pass with seasonal flower fields and photo sets.",
+    "description": "Cao Nguyên Hoa nằm ở đầu đèo Tà Nung, cách trung tâm khoảng 11 km về phía tây. Khu du lịch trồng nhiều loại hoa theo mùa trên các sườn đồi, xen kẽ các tiểu cảnh và lối đi bộ. Có thể kết hợp với Mongo Land hoặc cung đường Tà Nung trong cùng buổi.",
+    "address": "Tiểu khu 158, đèo Tà Nung, Phường Cam Ly, Đà Lạt",
+    "area": "west",
+    "lat": 11.926564,
+    "lng": 108.3715298,
+    "coordSource": "osm:node/13059586149",
+    "priceMin": 100000,
+    "priceMax": 140000,
+    "priceNote": "Khoảng 100.000đ (Vinpearl, mia.vn) – 140.000đ (Vinwonders)/người lớn",
+    "isFree": false,
+    "hours": {
+      "open": "07:00",
+      "close": "18:30"
+    },
+    "hoursText": "mia.vn ghi 7:30–17:30",
+    "highlights": [
+      "Cánh đồng hoa theo mùa",
+      "Lối đi bộ trên đồi",
+      "Kết hợp cung đường Tà Nung"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Nhiều hoa, nhiều góc ảnh"
+    ],
+    "notes": [
+      "Đường đèo quanh co, lái xe cẩn thận"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends"
+    ],
+    "tags": [
+      "vườn hoa",
+      "Tà Nung"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "Vietnam Airlines – Cao Nguyên Hoa Đà Lạt",
+        "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/cao-nguyen-hoa-da-lat"
+      },
+      {
+        "title": "mia.vn – Cao Nguyên Hoa Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/cao-nguyen-hoa-da-lat-13076"
+      },
+      {
+        "title": "Vinpearl – Cao Nguyên Hoa Đà Lạt",
+        "url": "https://vinpearl.com/vi/cao-nguyen-hoa-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Khu du lịch Rừng thông Núi Voi",
+    "nameEn": "Elephant Mountain Pine Forest",
+    "category": "attraction",
+    "subcategories": [
+      "nature",
+      "pine-hill",
+      "waterfall",
+      "family"
+    ],
+    "shortDescription": "Khu rừng thông dưới chân Núi Voi có thác nhiều tầng, quần thể thông đỏ và trò chơi trên cây.",
+    "shortDescriptionEn": "Pine forest at the foot of Elephant Mountain with a multi-tier waterfall, rare red pines and ropes course.",
+    "description": "Khu du lịch Rừng thông Núi Voi nằm cách trung tâm khoảng 15 km, gần sân bay Liên Khương. Khu vực có rừng thông rộng, thác nước nhiều tầng và quần thể thông đỏ quý hiếm được bảo tồn. Ngoài đi bộ trong rừng, khách có thể chơi đua xe go-kart, chèo kayak và trò chơi vượt chướng ngại trên cây.",
+    "address": "Thôn K'Long, xã Hiệp Thạnh, Lâm Đồng",
+    "area": "south",
+    "lat": 11.8288,
+    "lng": 108.43386,
+    "coordSource": "osm:way/1575789503",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Đi bộ trong rừng thông",
+      "Ngắm thác nhiều tầng",
+      "Trò chơi vượt chướng ngại trên cây"
+    ],
+    "mustTry": [],
+    "bestTime": "Buổi sáng",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 150,
+    "pros": [
+      "Rừng nguyên sinh mát mẻ",
+      "Nhiều hoạt động cho gia đình"
+    ],
+    "notes": [
+      "Cách trung tâm khá xa",
+      "Nên liên hệ trước để biết giá và giờ"
+    ],
+    "suitableFor": [
+      "family",
+      "friends",
+      "couple"
+    ],
+    "tags": [
+      "rừng thông",
+      "thông đỏ",
+      "Núi Voi"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Khu du lịch Rừng thông Núi Voi",
+        "url": "https://mia.vn/cam-nang-du-lich/khu-du-lich-rung-thong-nui-voi-1342"
+      },
+      {
+        "title": "Báo Văn Hóa – Quần thể thông đỏ trên núi Voi",
+        "url": "https://baovanhoa.vn/du-lich/kham-pha-quan-the-thong-do-2500-tren-nui-voi-214921.html"
+      },
+      {
+        "title": "Tatinta – Elephant Mountain Pine Forest",
+        "url": "https://tatinta.com/en/diem-den/khu-du-lich-rung-thong-nui-voi-da-lat/8400"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Đồi Đa Phú",
+    "nameEn": "Da Phu Hill",
+    "category": "viewpoint",
+    "subcategories": [
+      "cloud-hunting",
+      "free",
+      "pine-hill"
+    ],
+    "shortDescription": "Ngọn đồi gần trung tâm, điểm săn mây buổi sớm quen thuộc với biển mây phủ thung lũng.",
+    "shortDescriptionEn": "Hill near town, a go-to spot for watching seas of cloud fill the valley at dawn.",
+    "description": "Đồi Đa Phú cách trung tâm khoảng 10 km về phía tây bắc, là một trong những điểm săn mây gần thành phố nhất. Nên có mặt từ khoảng 4:30–5:30 sáng để thấy mây phủ thung lũng và đón bình minh. Mùa khô (khoảng cuối tháng 10 đến tháng 4) thường dễ gặp mây hơn.",
+    "address": "Đa Phú, Phường Lang Biang, Đà Lạt",
+    "area": "north",
+    "lat": 11.9821284,
+    "lng": 108.4040549,
+    "coordSource": "osm:node/11810221807",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": "Ngoài trời, nên đến trước 5:30 sáng",
+    "highlights": [
+      "Ngắm biển mây phủ thung lũng",
+      "Đón bình minh trên đồi",
+      "Chụp ảnh cỏ và thông lúc sương"
+    ],
+    "mustTry": [],
+    "bestTime": "4:30–6:30 sáng, mùa khô",
+    "bestTimeTags": [
+      "sunrise"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Gần trung tâm hơn các điểm săn mây khác",
+      "Không thu phí"
+    ],
+    "notes": [
+      "Đường đất dốc, trơn khi mưa",
+      "Sáng sớm rất lạnh, mang áo ấm và đèn pin",
+      "Mây phụ thuộc thời tiết, không phải ngày nào cũng có"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "săn mây",
+      "bình minh",
+      "đồi"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Kinh nghiệm săn mây Đồi Đa Phú",
+        "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-san-may-tren-doi-da-phu-chi-tiet-va-day-du-nhat-1584"
+      },
+      {
+        "title": "Vietnambooking – Đồi Đa Phú",
+        "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/doi-da-phu.html"
+      },
+      {
+        "title": "Báo Mới – Săn mây trên đồi Đa Phú",
+        "url": "https://baomoi.com/san-may-tren-doi-da-phu-o-da-lat-c38062748.epi"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Cầu Đất Farm (cầu gỗ săn mây)",
+    "nameEn": "Cau Dat Farm (Cloud-Hunting Bridge)",
+    "category": "viewpoint",
+    "subcategories": [
+      "cloud-hunting",
+      "tea-hill",
+      "checkin"
+    ],
+    "shortDescription": "Nông trại chè ở Cầu Đất có cầu gỗ bắc giữa hai triền đồi, điểm đón bình minh và mây sáng sớm.",
+    "shortDescriptionEn": "Cau Dat tea farm with a wooden bridge between two hillsides, a classic sunrise and cloud spot.",
+    "description": "Cầu Đất Farm nằm trên quốc lộ 20, cách trung tâm khoảng 25 km về phía đông nam. Cây cầu gỗ dài khoảng 30 m nối hai triền đồi chè là góc chụp nổi tiếng khi mây trôi bên dưới lúc bình minh. Khu farm có quán cà phê, vườn hoa và có thu phí vào cổng.",
+    "address": "Quốc lộ 20, Phát Chi, Phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.8847044,
+    "lng": 108.563305,
+    "coordSource": "osm:node/6253507485",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Có thu phí vào cổng; mức giá các nguồn chưa thống nhất",
+    "isFree": false,
+    "hours": null,
+    "hoursText": "Săn mây khoảng 5:30–6:30 sáng",
+    "highlights": [
+      "Đứng trên cầu gỗ giữa biển mây",
+      "Ngắm đồi chè xanh",
+      "Uống cà phê ngắm bình minh"
+    ],
+    "mustTry": [],
+    "bestTime": "Bình minh, mùa khô",
+    "bestTimeTags": [
+      "sunrise",
+      "morning"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Cảnh mây và đồi chè đẹp",
+      "Có quán cà phê, chỗ nghỉ"
+    ],
+    "notes": [
+      "Phải đi từ rất sớm (25 km)",
+      "Nên xem dự báo thời tiết trước khi đi"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "săn mây",
+      "Cầu Đất",
+      "cầu gỗ",
+      "đồi chè"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Cầu gỗ săn mây Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/cau-go-san-may-da-lat-tien-canh-tuyet-dep-cua-vung-cao-1522"
+      },
+      {
+        "title": "mia.vn – Khám phá Cầu Đất Farm",
+        "url": "https://mia.vn/cam-nang-du-lich/kham-pha-cau-dat-farm-14120"
+      },
+      {
+        "title": "Vietjet Air – Săn mây Cầu Đất",
+        "url": "https://www.vietjetair.com/vi/pages/cam-nang-du-lich-1640944806320/san-may-cau-dat-da-lat-duong-di-kinh-nghiem-va-luu-y-1679389577125"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Đồi chè Cầu Đất",
+    "nameEn": "Cau Dat Tea Hills",
+    "category": "viewpoint",
+    "subcategories": [
+      "tea-hill",
+      "cloud-hunting",
+      "free",
+      "heritage"
+    ],
+    "shortDescription": "Đồi chè trăm năm ở Cầu Đất, những luống chè uốn lượn và nhà máy chè từ thời Pháp, vào cửa miễn phí.",
+    "shortDescriptionEn": "Century-old tea hills at Cau Dat with rolling rows and a French-era tea factory; free entry.",
+    "description": "Đồi chè Cầu Đất nằm ở phía đông nam Đà Lạt, gắn với nhà máy chè được người Pháp lập từ đầu thế kỷ 20. Những luống chè trải dài trên đồi là cảnh quan đặc trưng, buổi sớm thường có sương và mây. Khách có thể tham quan, chụp ảnh tự do và tìm hiểu quy trình làm chè.",
+    "address": "Thôn Cầu Đất, Phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.8777526,
+    "lng": 108.5603366,
+    "coordSource": "osm:node/6546337786",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Tham quan miễn phí; tour trà khoảng 90.000đ/người (bảng giá 2024)",
+    "isFree": true,
+    "hours": {
+      "open": "07:30",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Đi dạo giữa luống chè",
+      "Đón sương sớm trên đồi",
+      "Tìm hiểu nhà máy chè lâu đời"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm hoặc chiều muộn",
+    "bestTimeTags": [
+      "sunrise",
+      "morning",
+      "sunset"
+    ],
+    "durationMin": 90,
+    "pros": [
+      "Miễn phí",
+      "Cảnh đồi chè rộng"
+    ],
+    "notes": [
+      "Địa hình trống, ít bóng râm",
+      "Cách trung tâm khoảng 25 km"
+    ],
+    "suitableFor": [
+      "couple",
+      "family",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "đồi chè",
+      "Cầu Đất",
+      "săn mây"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%C4%90%E1%BB%93i_ch%C3%A8_C%E1%BA%A7u_%C4%90%E1%BA%A5t%2C_th%C3%A1ng_11_n%C4%83m_2011_-_1.jpg",
+        "alt": "Đồi chè Cầu Đất",
+        "credit": "ℍmoong",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_ch%C3%A8_C%E1%BA%A7u_%C4%90%E1%BA%A5t,_th%C3%A1ng_11_n%C4%83m_2011_-_1.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vinwonders – Đồi chè Cầu Đất",
+        "url": "https://vinwonders.com/vi/wonderpedia/news/doi-che-cau-dat/"
+      },
+      {
+        "title": "Vinpearl – Đồi chè Cầu Đất",
+        "url": "https://vinpearl.com/vi/doi-che-cau-dat"
+      },
+      {
+        "title": "mia.vn – Kinh nghiệm khám phá đồi chè Cầu Đất",
+        "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-kham-pha-doi-che-cau-dat-chi-tiet-nhat-1621"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Cánh đồng điện gió Cầu Đất",
+    "nameEn": "Cau Dat Wind Farm",
+    "category": "viewpoint",
+    "subcategories": [
+      "free",
+      "checkin",
+      "tea-hill"
+    ],
+    "shortDescription": "Những trụ tua-bin gió khổng lồ giữa đồi chè Cầu Đất, góc chụp ảnh rộng và lộng gió.",
+    "shortDescriptionEn": "Giant wind turbines rising over the Cau Dat tea hills, a wide, breezy photo spot.",
+    "description": "Cụm tua-bin điện gió nằm xen giữa các đồi chè vùng Cầu Đất. Những trụ trắng cao trên nền trời xanh và đồi chè tạo khung cảnh khác hẳn trung tâm Đà Lạt. Nên kết hợp với Đồi chè Cầu Đất và Cầu Đất Farm trong cùng buổi sáng.",
+    "address": "Thôn Trường Thọ, Phường Xuân Trường, Đà Lạt",
+    "area": "east",
+    "lat": 11.87897,
+    "lng": 108.56074,
+    "coordSource": "osm:node/12879155634 (một tua-bin trong cụm điện gió)",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Chụp ảnh tua-bin giữa đồi chè",
+      "Ngắm toàn cảnh vùng Cầu Đất",
+      "Kết hợp săn mây buổi sớm"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm hoặc chiều",
+    "bestTimeTags": [
+      "morning",
+      "afternoon",
+      "sunset"
+    ],
+    "durationMin": 45,
+    "pros": [
+      "Miễn phí",
+      "Khung cảnh lạ"
+    ],
+    "notes": [
+      "Không vào khu vực kỹ thuật có rào chắn",
+      "Gió mạnh, mang áo khoác"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "điện gió",
+      "Cầu Đất",
+      "check-in"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Điện gió Cầu Đất",
+        "url": "https://mia.vn/cam-nang-du-lich/muon-co-anh-xinh-den-ngay-dien-gio-cau-dat-da-lat-4942"
+      },
+      {
+        "title": "MyTour – Điện gió Cầu Đất",
+        "url": "https://mytour.vn/vi/blog/bai-viet/muon-co-buc-anh-dep-dung-bo-lo-dien-gio-cau-dat-da-lat.html"
+      },
+      {
+        "title": "Finhay – Địa điểm du lịch Đà Lạt 2026",
+        "url": "https://www.finhay.com.vn/dia-diem-du-lich-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Khu du lịch Núi Langbiang (đồi Radar)",
+    "nameEn": "Langbiang Mountain – Radar Hill",
+    "category": "viewpoint",
+    "subcategories": [
+      "cloud-hunting",
+      "nature",
+      "family",
+      "friends"
+    ],
+    "shortDescription": "Đi xe jeep lên đồi Radar trên núi Langbiang để ngắm toàn cảnh cao nguyên Lâm Viên và Đà Lạt.",
+    "shortDescriptionEn": "Take a jeep up to Radar Hill on Langbiang for sweeping views over the Lam Vien plateau.",
+    "description": "Khu du lịch Langbiang nằm ở Lạc Dương, cách trung tâm khoảng 12 km. Từ cổng, khách có thể đi xe jeep khoảng 15 phút mỗi chiều lên đồi Radar để ngắm thung lũng Lạc Dương, hồ Đan Kia – Suối Vàng và thành phố ở xa. Người thích vận động có thể đi bộ theo đường nhựa.",
+    "address": "Khu du lịch Langbiang, Phường Lang Biang, Đà Lạt",
+    "area": "north",
+    "lat": 12.0325584,
+    "lng": 108.4137888,
+    "coordSource": "osm:node/2090212777",
+    "priceMin": 50000,
+    "priceMax": 60000,
+    "priceNote": "Vé cổng khoảng 50.000–60.000đ/người lớn; xe jeep khoảng 120.000đ/người khứ hồi (Vietnamtourism, Vinpearl 12/2024, Finhay 2026)",
+    "isFree": false,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Đi xe jeep lên đồi Radar",
+      "Ngắm toàn cảnh cao nguyên",
+      "Nhìn xuống hồ Đan Kia – Suối Vàng"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm trời quang",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Tầm nhìn rộng",
+      "Không cần leo núi nếu đi jeep"
+    ],
+    "notes": [
+      "Trên đỉnh gió mạnh, lạnh",
+      "Giá jeep thay đổi theo thời điểm"
+    ],
+    "suitableFor": [
+      "family",
+      "friends",
+      "couple",
+      "solo"
+    ],
+    "tags": [
+      "Langbiang",
+      "jeep",
+      "ngắm cảnh"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Lang_Biang_mountain_and_tourist_Jeeps_in_Da_Lat_Vietnam_-_panoramio.jpg/1280px-Lang_Biang_mountain_and_tourist_Jeeps_in_Da_Lat_Vietnam_-_panoramio.jpg",
+        "alt": "Xe jeep chở khách trên núi Langbiang",
+        "credit": "The Erica Chang",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lang_Biang_mountain_and_tourist_Jeeps_in_Da_Lat_Vietnam_-_panoramio.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Vietnamtourism – Núi Lang Biang: đi bộ hay đi jeep",
+        "url": "https://www.vietnamtourism.com/vi/nui-lang-biang-gan-da-lat-truyen-thuyet-di-bo-hay-di-jeep"
+      },
+      {
+        "title": "Vinpearl – Đỉnh Langbiang",
+        "url": "https://vinpearl.com/vi/dinh-langbiang-da-lat"
+      },
+      {
+        "title": "mia.vn – Đỉnh Langbiang",
+        "url": "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-langbiang-noc-nha-cua-da-lat-1326"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Đỉnh Lang Biang (trekking)",
+    "nameEn": "Lang Biang Summit Trek",
+    "category": "viewpoint",
+    "subcategories": [
+      "nature",
+      "cloud-hunting",
+      "camping"
+    ],
+    "shortDescription": "Đỉnh cao khoảng 2.167 m của núi Lang Biang, cung trekking xuyên rừng cho người có thể lực tốt.",
+    "shortDescriptionEn": "The roughly 2,167 m summit of Lang Biang, a forest trek for fit hikers.",
+    "description": "Ngoài đồi Radar, núi Lang Biang còn có đỉnh chính cao khoảng 2.167 m, chỉ đến được bằng cách đi bộ xuyên rừng. Cung đường dốc, nhiều đoạn đất đá, phù hợp người quen trekking và nên đi cùng hướng dẫn viên. Trên đỉnh có thể nhìn bao quát cao nguyên khi trời quang.",
+    "address": "Núi Lang Biang, Phường Lang Biang, Đà Lạt",
+    "area": "north",
+    "lat": 12.0472573,
+    "lng": 108.4405826,
+    "coordSource": "osm:node/2688028631 / wikidata:Q10841746",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": null,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Trekking xuyên rừng nguyên sinh",
+      "Chinh phục đỉnh cao nhất khu vực",
+      "Ngắm mây vờn sườn núi"
+    ],
+    "mustTry": [],
+    "bestTime": "Mùa khô, xuất phát sáng sớm",
+    "bestTimeTags": [
+      "morning"
+    ],
+    "durationMin": 360,
+    "pros": [
+      "Trải nghiệm thiên nhiên thật sự"
+    ],
+    "notes": [
+      "Không nên đi một mình, nên có hướng dẫn viên",
+      "Mang đủ nước, giày trekking",
+      "Tránh mùa mưa vì đường trơn"
+    ],
+    "suitableFor": [
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "trekking",
+      "Langbiang",
+      "leo núi"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Lang_Biang_mountain_1.jpg",
+        "alt": "Núi Lang Biang",
+        "credit": "Nomad Tales",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lang_Biang_mountain_1.jpg"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Núi Lang Biang (Q10841746)",
+        "url": "https://www.wikidata.org/wiki/Q10841746"
+      },
+      {
+        "title": "Vietnamtourism – Lang Biang: hike or jeep",
+        "url": "https://www.vietnamtourism.com/en/lang-biang-mountain-near-da-lat-the-legend-hike-or-jeep-fees"
+      },
+      {
+        "title": "mia.vn – Núi Langbiang",
+        "url": "https://mia.vn/cam-nang-du-lich/nui-langbiang-da-lat-kinh-nghiem-du-lich-tu-a-den-a-12239"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Cáp treo Đà Lạt – Đồi Robin",
+    "nameEn": "Da Lat Cable Car – Robin Hill",
+    "category": "viewpoint",
+    "subcategories": [
+      "family",
+      "couple",
+      "pine-hill"
+    ],
+    "shortDescription": "Tuyến cáp treo dài khoảng 2,3 km từ đồi Robin xuống Thiền viện Trúc Lâm, bay qua rừng thông.",
+    "shortDescriptionEn": "A roughly 2.3 km cable car from Robin Hill down to Truc Lam Monastery over the pine forest.",
+    "description": "Ga cáp treo nằm trên đồi Robin cạnh đèo Prenn, từ đây có thể nhìn xuống thành phố và rừng thông. Mỗi chiều mất khoảng 12 phút, cabin đi qua các thung lũng và vườn rau trước khi đến ga gần Thiền viện Trúc Lâm. Nên đi buổi sáng để tránh mây mù và mưa chiều.",
+    "address": "Đèo Prenn (đồi Robin), Phường Xuân Hương, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.9230389,
+    "lng": 108.4434298,
+    "coordSource": "osm:node/357447237",
+    "priceMin": 80000,
+    "priceMax": 160000,
+    "priceNote": "Tham khảo: một chiều ~80.000đ, khứ hồi ~100.000–160.000đ/người lớn tùy nguồn (mia.vn, Vinpearl, Greensm 2/2025)",
+    "isFree": false,
+    "hours": {
+      "open": "07:30",
+      "close": "17:00"
+    },
+    "hoursText": null,
+    "highlights": [
+      "Ngồi cabin ngắm rừng thông",
+      "Toàn cảnh thành phố từ đồi Robin",
+      "Xuống tham quan Thiền viện Trúc Lâm"
+    ],
+    "mustTry": [],
+    "bestTime": "7:00–9:00 hoặc 15:00–16:30",
+    "bestTimeTags": [
+      "morning",
+      "afternoon"
+    ],
+    "durationMin": 60,
+    "pros": [
+      "Dễ đi với trẻ em, người lớn tuổi",
+      "Kết hợp Thiền viện và hồ Tuyền Lâm"
+    ],
+    "notes": [
+      "Có thể tạm dừng khi gió mạnh hoặc mưa giông",
+      "Cuối tuần xếp hàng lâu"
+    ],
+    "suitableFor": [
+      "family",
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "cáp treo",
+      "Robin",
+      "ngắm cảnh"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t_%282%29.JPG/1280px-C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t_%282%29.JPG",
+        "alt": "Cáp treo Đà Lạt từ đồi Robin",
+        "credit": "Prenn",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A1p_treo_%C4%90%C3%A0_L%E1%BA%A1t_(2).JPG"
+      }
+    ],
+    "sources": [
+      {
+        "title": "mia.vn – Đồi Robin",
+        "url": "https://mia.vn/cam-nang-du-lich/doi-robin-ngam-nhin-toan-canh-da-lat-tho-mong-tu-tren-cao-1375"
+      },
+      {
+        "title": "mia.vn – Cáp treo Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/cap-treo-da-lat-co-gi-dac-sac-19550"
+      },
+      {
+        "title": "Greensm – Thiền viện Trúc Lâm Đà Lạt (2/2025)",
+        "url": "https://www.greensm.com/vn-vi/news/thien-vien-truc-lam-da-lat"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Hồ Suối Vàng (Đan Kia – Suối Vàng)",
+    "nameEn": "Suoi Vang Lake (Dankia)",
+    "category": "viewpoint",
+    "subcategories": [
+      "lake",
+      "camping",
+      "nature",
+      "free"
+    ],
+    "shortDescription": "Hồ chứa rộng giữa đồi cỏ và rừng thông phía tây bắc, điểm cắm trại, ngắm bình minh và sương sớm.",
+    "shortDescriptionEn": "Wide reservoir amid grassy hills and pines northwest of town, loved for camping and misty sunrises.",
+    "description": "Hồ Suối Vàng thuộc vùng Đan Kia, cách trung tâm khoảng 20 km, nằm cạnh hồ Đan Kia nên hay bị nhầm lẫn. Bờ hồ có đồi cỏ, rừng thông và cây thông đứng một mình nổi tiếng, buổi sáng mặt hồ thường phủ sương. Khu vực được nhiều nhóm chọn để cắm trại cuối tuần.",
+    "address": "Đan Kia, Phường Lang Biang, Đà Lạt",
+    "area": "north",
+    "lat": 11.9997289,
+    "lng": 108.3680865,
+    "coordSource": "osm:way/141724809",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Ngắm sương sớm trên mặt hồ",
+      "Cắm trại ven hồ",
+      "Chụp ảnh đồi cỏ và thông"
+    ],
+    "mustTry": [],
+    "bestTime": "Bình minh và chiều muộn",
+    "bestTimeTags": [
+      "sunrise",
+      "sunset"
+    ],
+    "durationMin": 120,
+    "pros": [
+      "Không gian rộng, hoang sơ",
+      "Hợp cắm trại"
+    ],
+    "notes": [
+      "Có khu vực rừng cấm xâm nhập, tuân thủ biển báo",
+      "Đêm rất lạnh",
+      "Mang rác về, cẩn thận khi đốt lửa"
+    ],
+    "suitableFor": [
+      "couple",
+      "friends",
+      "solo"
+    ],
+    "tags": [
+      "hồ",
+      "cắm trại",
+      "Đan Kia",
+      "bình minh"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Hồ Suối Vàng",
+        "url": "https://mia.vn/cam-nang-du-lich/ho-suoi-vang-net-dep-tho-mong-o-xu-so-ngan-hoa-1321"
+      },
+      {
+        "title": "Tuổi Trẻ – Lắp biển cấm xâm nhập rừng khu vực đồi cỏ",
+        "url": "https://tuoitre.vn/doi-co-hong.html"
+      },
+      {
+        "title": "MoMo – Cắm trại ở Đà Lạt",
+        "url": "https://www.momo.vn/blog/top-dia-diem-cam-trai-o-da-lat-sieu-dep-c101dt296"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Đỉnh Pinhatt",
+    "nameEn": "Pinhatt Peak",
+    "category": "viewpoint",
+    "subcategories": [
+      "nature",
+      "camping",
+      "cloud-hunting"
+    ],
+    "shortDescription": "Đỉnh cao khoảng 1.619 m gần hồ Tuyền Lâm, cung trekking ngắn có tầm nhìn về thành phố.",
+    "shortDescriptionEn": "A roughly 1,619 m peak near Tuyen Lam Lake, a short trek with views back to the city.",
+    "description": "Đỉnh Pinhatt là điểm cao trong dãy núi Voi, gần khu hồ Tuyền Lâm và đèo Prenn. Lối lên là đường sỏi rồi đường mòn dốc, thường mất 30–45 phút đến hơn một giờ tùy sức. Trên đỉnh có khoảng bằng phẳng, nhìn về phía Đà Lạt; sáng sớm có thể gặp mây.",
+    "address": "Gần đèo Prenn, khu vực hồ Tuyền Lâm, Đà Lạt",
+    "area": "tuyen-lam",
+    "lat": 11.87911,
+    "lng": 108.42958,
+    "coordSource": "osm:node/7202547685",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": null,
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Trekking ngắn trong rừng thông",
+      "Ngắm thành phố từ đỉnh núi",
+      "Cắm trại trên đỉnh"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm, mùa khô",
+    "bestTimeTags": [
+      "sunrise",
+      "morning"
+    ],
+    "durationMin": 180,
+    "pros": [
+      "Gần trung tâm",
+      "Không thu phí"
+    ],
+    "notes": [
+      "Không leo một mình",
+      "Mang đủ nước, không có dịch vụ trên đường",
+      "Đường trơn sau mưa"
+    ],
+    "suitableFor": [
+      "friends",
+      "solo",
+      "couple"
+    ],
+    "tags": [
+      "trekking",
+      "đỉnh núi",
+      "Tuyền Lâm"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [],
+    "sources": [
+      {
+        "title": "mia.vn – Đỉnh Pinhatt",
+        "url": "https://mia.vn/cam-nang-du-lich/dinh-pinhatt-hanh-trinh-chinh-phuc-nhung-con-doc-hiem-tro-1430"
+      },
+      {
+        "title": "Local Vietnam – Pinhatt Viewpoint trail guide",
+        "url": "https://localvietnam.com/lam-dong/dalat/pinhatt-viewpoint/"
+      },
+      {
+        "title": "Audley Travel – Trek to Pinhatt Mountain",
+        "url": "https://www.audleytravel.com/vietnam/things-to-do/trek-to-pinhatt-mountain"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  },
+  {
+    "name": "Đồi Cù",
+    "nameEn": "Cu Hill",
+    "category": "viewpoint",
+    "subcategories": [
+      "free",
+      "checkin",
+      "pine-hill"
+    ],
+    "shortDescription": "Vùng đồi cỏ uốn lượn ngay cạnh Hồ Xuân Hương, nay là sân golf, ngắm từ các con đường quanh đồi.",
+    "shortDescriptionEn": "Rolling grassy hills next to Xuan Huong Lake, now a golf course, best viewed from surrounding roads.",
+    "description": "Đồi Cù là dải đồi cỏ thoai thoải phía bắc Hồ Xuân Hương, được người Pháp quy hoạch làm sân golf từ thập niên 1940. Từ các con đường quanh đồi có thể ngắm những thảm cỏ xanh, hàng thông và mặt hồ phía dưới. Khu sân golf thuộc quản lý riêng nên không tự ý đi vào bên trong.",
+    "address": "Đường Phù Đổng Thiên Vương / Hồ Xuân Hương, Đà Lạt",
+    "area": "center",
+    "lat": 11.9467725,
+    "lng": 108.4446208,
+    "coordSource": "osm:node/11048391402 / wikidata:Q10841893",
+    "priceMin": null,
+    "priceMax": null,
+    "priceNote": "Ngắm từ đường công cộng không mất phí",
+    "isFree": true,
+    "hours": null,
+    "hoursText": null,
+    "highlights": [
+      "Ngắm đồi cỏ xanh và hàng thông",
+      "Nhìn xuống Hồ Xuân Hương",
+      "Đi bộ kết hợp vòng hồ"
+    ],
+    "mustTry": [],
+    "bestTime": "Sáng sớm hoặc chiều muộn",
+    "bestTimeTags": [
+      "morning",
+      "sunset"
+    ],
+    "durationMin": 30,
+    "pros": [
+      "Ngay trung tâm",
+      "Miễn phí"
+    ],
+    "notes": [
+      "Sân golf là khu vực riêng, không vào khi chưa được phép"
+    ],
+    "suitableFor": [
+      "couple",
+      "solo",
+      "family"
+    ],
+    "tags": [
+      "đồi cỏ",
+      "sân golf",
+      "trung tâm"
+    ],
+    "indoor": "outdoor",
+    "parking": null,
+    "view": true,
+    "images": [
+      {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/3-1-2012_Doi_Cu_1.JPG/1280px-3-1-2012_Doi_Cu_1.JPG",
+        "alt": "Đồi Cù cạnh Hồ Xuân Hương",
+        "credit": "Diane Selwyn",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:3-1-2012_Doi_Cu_1.JPG"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Wikidata – Đồi Cù (Q10841893)",
+        "url": "https://www.wikidata.org/wiki/Q10841893"
+      },
+      {
+        "title": "mia.vn – Đồi Cù Đà Lạt",
+        "url": "https://mia.vn/cam-nang-du-lich/doi-cu-da-lat-noi-song-ao-trieu-view-voi-khong-gian-tho-mong-1538"
+      }
+    ],
+    "lastChecked": "2026-12-19"
+  }
+]

@@ -1,0 +1,734 @@
+{
+ "hero-mist-town": {
+  "file": "File:Đà Lạt 2016 (30354280344).jpg",
+  "alt": "Thành phố Đà Lạt chìm trong sương sớm, mái nhà nhô lên giữa biển mây",
+  "credit": "Anh Khoa",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_2016_(30354280344).jpg",
+  "width": 2048,
+  "height": 1202,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA4APu1iqk2ppaQiMAgBMB2JagCdMoR3ACm5mY0ZmAeAAP37BS5AmAbW9T1YbCRJL+mHce6G6IYye2GXX2JxggZXYplUO1zJCIAOIRfo+KrZemsUdfaIUEFrioXznSIAAA==",
+  "illustrative": false
+ },
+ "cloud-sea": {
+  "file": "File:Đà Lạt 2016 (31674973442).jpg",
+  "alt": "Biển mây trắng bao quanh một ngọn đồi, nhìn qua cành thông",
+  "credit": "Anh Khoa",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_2016_(31674973442).jpg",
+  "width": 2048,
+  "height": 1205,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUDX/wGz+y8QvxrEN5VuAAP4zgVAUI4uXqcCLGAJQvsnImNkgzR5eaGF1Hqr+0HwTULmTB9DCtdWr2j0YUuqpgc9wOtGjyCsX03AVxQEJo85OqyESisCbIsrKw4ooL+WR0G7QhxPHTS8tBqkfBQc0sAAA",
+  "illustrative": false
+ },
+ "cloud-valley": {
+  "file": "File:Đà Lạt 2016 (31012429873).jpg",
+  "alt": "Mây phủ kín thung lũng, mái nhà ẩn hiện bên đồi thông",
+  "credit": "Anh Khoa",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_2016_(31012429873).jpg",
+  "width": 2048,
+  "height": 1110,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoYAA0APu1iqU2ppaQiMAgBMB2JZACdMoR8eCq92O9KPbCAAP7DiZ4o2BDj5diB1qKQ2Qb/9FDe9M6NOq4nWac5r8qqHCxfCO/a2rm42aHI3m8ZelaY/mB4TzSElkd+DkAAAA==",
+  "illustrative": false
+ },
+ "cloud-ridge": {
+  "file": "File:Đà Lạt 2016 (31784663356).jpg",
+  "alt": "Sương sớm trôi qua những triền đồi quanh Đà Lạt",
+  "credit": "Anh Khoa",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_2016_(31784663356).jpg",
+  "width": 2048,
+  "height": 1113,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQBACdASoYAA0APu1kqU2ppaOiMAgBMB2JYgCdMoADVS+HituXVppOAAD+56Cn1m74/pscCUjLeMjcUmgswHABYUZPw30OZzpot7dfTIg+ZuS7o1kj7o8Qg5eK7JuQYzT6XCP1tdDk26IJ3n3AAA==",
+  "illustrative": false
+ },
+ "pine-road": {
+  "file": "File:Đà Lạt năm 2013-Đường về-Tạm biệt thành phố ngàn thông.jpg",
+  "alt": "Con đường uốn quanh rừng thông dưới trời xanh",
+  "credit": "Phương Huy",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_n%C4%83m_2013-%C4%90%C6%B0%E1%BB%9Dng_v%E1%BB%81-T%E1%BA%A1m_bi%E1%BB%87t_th%C3%A0nh_ph%E1%BB%91_ng%C3%A0n_th%C3%B4ng.jpg",
+  "width": 3840,
+  "height": 2880,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBQCdASoYABIAPu1mqk+ppSOiMBgIATAdiWQAnQAL058uK3XfFDcOmx6YYq3SIoS2AAD+6wqy8vPIHW07nf26bA04tj5tfCSJoxEgidBe4VGjvbWcAQ6+uS5yDiO27eP7lA26r04/ms3Vw0M7P8KJ6Sv+ohwln+ZwnNDQUFxC3+7fWF/gwaJ3HzypXnLgGaWtIe3l7XIJ21TwBlebb1se09gAAA==",
+  "illustrative": false
+ },
+ "pine-forest": {
+  "file": "File:Rừng Thông Đà Lạt - panoramio.jpg",
+  "alt": "Rừng thông Đà Lạt trong nắng",
+  "credit": "VCTBR",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_Th%C3%B4ng_%C4%90%C3%A0_L%E1%BA%A1t_-_panoramio.jpg",
+  "width": 2592,
+  "height": 1944,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABwBQCdASoYABIAPu1qrFEppaQiqAqpMB2JQBdkIJAuRbku3jQakCF3Np2pfnBJxoeeDE0AAPvP/lWy4rmQ2DyPF9b6bCO1GoQoQjXLZG80nXKXh1fGUUOvbOaQbwBQhPyPdYhpDhTFji5gwkgJ6QTsEMPIWpsdcD5dOsgymC/qcNu4i6Bjriuzg3+YZrPKM9sqnHHQr+ajFFa6l9XFE5TaHgmbMyeUymccOcJ9+ON+N72FMctvVaxEi+vsY4y+uDMbTtZz2nGc5gAA",
+  "illustrative": false
+ },
+ "pine-path": {
+  "file": "File:Đà Lạt năm 2018, đường đi vào làng hoa Đà Lạt (đồi thông) (1).jpg",
+  "alt": "Lối đi giữa đồi thông dẫn vào làng hoa",
+  "credit": "Phương Huy",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_n%C4%83m_2018,_%C4%91%C6%B0%E1%BB%9Dng_%C4%91i_v%C3%A0o_l%C3%A0ng_hoa_%C4%90%C3%A0_L%E1%BA%A1t_(%C4%91%E1%BB%93i_th%C3%B4ng)_(1).jpg",
+  "width": 3120,
+  "height": 4160,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAACwBgCdASoYACAAPu1oqk8ppiOiMBgIATAdiWgAqRPAXAI56awsN8XIpHpOKeJ46ZrBbnOe+nQnqJxztAa6AAD+w/HKRahIYy7dwCaQbyz6a2taOfEVBuSw8+3bPFy6qxmESNaJEfvhCBUK42BwE6KsD8wx8bg1jcGQxB456JN6Rjz1jbChgDQQ5iViEmPPmAwnvDJEy5dp50SdtqskaWtm+902lg05cwVdawXqo3Hba3psM8x0DaF85OPA2A8lLzxqWXn5NvNUFz/TUoonQn3fEc9+dCjscOpIp90bM2RsrLSi6gWtF6J6uLobBy+Ur7HWlss7J35nYlIi8wkJgV0vzWVaFDWzs/hx0JUkEflQSCSJ9Aj9MJvzEZ0cF0OMAhA2r+AA",
+  "illustrative": false
+ },
+ "lake-dusk": {
+  "file": "File:Sunset in Da Lat.jpg",
+  "alt": "Hồ Xuân Hương lúc chạng vạng, ánh đèn thành phố in trên mặt nước",
+  "credit": "Vietnam Photo Tours | An Bui",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunset_in_Da_Lat.jpg",
+  "width": 3840,
+  "height": 2555,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYwAu/8B8gWPAjSz6HQ9oAgAA/vGk3L+QiGCCag+z7WwGE7+49mZOUQ4JUHeAXRjqI0zF0kS4zWA9haU+JZ+shi52MDjgYjzGqPI+lutErqbRvmf0Uev5kjWdDhO+oCEDN9Cl/6AJloZQPpYZP/qtOoBdq5dhEy6AAA==",
+  "illustrative": false
+ },
+ "lake-reflection": {
+  "file": "File:Dalat.jpg",
+  "alt": "Khu trung tâm Đà Lạt soi bóng xuống hồ Xuân Hương",
+  "credit": "thalling55",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat.jpg",
+  "width": 2531,
+  "height": 1851,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwBACdASoYABIAPu1qqk8ppiOmsBgIATAdiWcAygKv8Gz9pQphqomDctHEesZKS0AA/lKqSwdtBtgKMTmWoChf2K3qXRbdPXsaBdJGanh2EOQiT5OgPZaT/2Q5lb/JNfStBBE/Kwn/IBHUtQfFmrr1/gAAAA==",
+  "illustrative": false
+ },
+ "tea-fog": {
+  "file": "File:Đồi chè Cầu Đất, tháng 11 năm 2011 - 1.jpg",
+  "alt": "Đồi chè Cầu Đất trong sương mù",
+  "credit": "ℍmoong",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_ch%C3%A8_C%E1%BA%A7u_%C4%90%E1%BA%A5t,_th%C3%A1ng_11_n%C4%83m_2011_-_1.jpg",
+  "width": 1818,
+  "height": 1196,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYABAAPu1kq04ppaQiMAgBMB2JYwDE2CHfahtTu+l16omoAP7vuR6FJxXzsskjgGqyj0hsuo+LY549hOoWYTcJrQBpoCjXuxChHOgA",
+  "illustrative": false
+ },
+ "tea-sky": {
+  "file": "File:Doi che Cau Dat.jpg",
+  "alt": "Đồi chè Cầu Đất dưới bầu trời nhiều mây",
+  "credit": "Hmoong",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doi_che_Cau_Dat.jpg",
+  "width": 1600,
+  "height": 1107,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABwBQCdASoYABEAPu1gq1AppSOisBgIATAdiUAWI+Zcj4O+EGazucbCiA9vBKvrOoURpHUAAP7Ws4Iu05C9p4BFufel/8p8NVRITlcadiq0YT5cepqrcibPh6leD21MOzgA4QkQHHoZmDFPofIFiuaQUlxDGclTQtVL+w/fYcMQ6/siBB2KSA2gR/lxZYqXn+LPVGPi426dr4crZABcqPPQSn8EAAAA",
+  "illustrative": false
+ },
+ "villa-ivy": {
+  "file": "File:Đà Lạt năm 2013, kiến trúc biệt thự (2).jpg",
+  "alt": "Biệt thự cổ phủ dây leo giữa hàng thông",
+  "credit": "Phương Huy",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_n%C4%83m_2013,_ki%E1%BA%BFn_tr%C3%BAc_bi%E1%BB%87t_th%E1%BB%B1_(2).jpg",
+  "width": 3840,
+  "height": 2880,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JZQDE2BEcLYYM/gxd3VpyDxaDzkB5foAkXgAA/u/8A97JnjioQDqAeWM5MDs/RqbltMz3fdXpk3Q3p7/au3NRUXUUwvxaov4NftcnAXT2SXbDWKjIbZaGdgfowW/P03glNI3yqKb7gUTKTq1Erc5JLchTIx4e9ywVOsZokAvDUAAA",
+  "illustrative": false
+ },
+ "villa-street": {
+  "file": "File:Đà Lạt năm 2012, quang cảnh phố xá (3).jpg",
+  "alt": "Biệt thự mái ngói đỏ ven một con đường Đà Lạt",
+  "credit": "Phương Huy",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%C3%A0_L%E1%BA%A1t_n%C4%83m_2012,_quang_c%E1%BA%A3nh_ph%E1%BB%91_x%C3%A1_(3).jpg",
+  "width": 3840,
+  "height": 2880,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoYABIAPu1qrlCppaQiqAqpMB2JYwAAIEPV992gx9JXcJti8tgRY7JfmAD8OeatQZjMqXWyEE8oK2sD/uWnTA+WcE+llZ7ijY6ikA8ebgNBQRrPw0GBIk+JFgg2R5x5yePCWBN6fDqEz6IBi6buKyNKsZdCuIYJSbuuAPYyomSP/0wN+YnXmvS1wH76qNUDg8vgQAVK0jfC1AAA",
+  "illustrative": false
+ },
+ "waterfall-pongour": {
+  "file": "File:Pongour waterfall Da Lat 2023.jpg",
+  "alt": "Thác Pongour chảy qua nhiều bậc đá",
+  "credit": "Vietnam Photo Tours | An Bui",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pongour_waterfall_Da_Lat_2023.jpg",
+  "width": 3840,
+  "height": 2555,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQBUftwTrnBrNIUZlVyXPkzvgAD+5nd1C+Oy9PNxcenvYLgQOes7Zrasjw5sSZDp3TUKMnVaDQFHSyNUY/k16m8mPQrH8WRHaA53I7IQIRmmrJfz9JD2N+XhMAkqiBn82R6Q/REgWxzbrIT9YdaF+OXh26dPU331pQEioQ3LdZtHIlwZAKrf0omBkyeGJuTzM/279/L4yxCaMAA=",
+  "illustrative": false
+ },
+ "flowers": {
+  "file": "File:Flowers in Dalat 1.jpg",
+  "alt": "Chậu dạ yến thảo tím nở rộ ở Đà Lạt",
+  "credit": "Violetbonmua",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowers_in_Dalat_1.jpg",
+  "width": 3264,
+  "height": 2448,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAwBgCdASoYABIAPu1qsFAppaSiqAqpMB2JbAC1GvUluIAM920CGBcVw+vp547yiH6Li+QRwslglaugAP5WB8ixpAio9VgiRqLFG44+KjvxRGsIp1HUlvFdVlFpaRMP7nAJdCZCyk0B9cSk/RdWduR3pcLbSQfSf0ddy/wETJA71PwuJMojybE8JMEYz+w/p/+x3APLCN/gPAOzPhSHoCfQJfSHQl3V31TpfYIMxzfEx68mIbElZgX17AOIfT6RNgDyE7vQJZSVsklhgBiLJWinv10jFnZjvik6/13vgkyJPyCMa8eAAA==",
+  "illustrative": false
+ },
+ "cherry": {
+  "file": "File:Cherry blossoms in Da Lat, Vietnam (39179131334).jpg",
+  "alt": "Mai anh đào nở hồng ở Đà Lạt",
+  "credit": "Vinnie Cartabiano",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cherry_blossoms_in_Da_Lat,_Vietnam_(39179131334).jpg",
+  "width": 3840,
+  "height": 3840,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAAAQBQCdASoYABgAPu1wsFKppiSiqAgBMB2JbACdMoSCmklUQaFFMGiaiBqyx4lMYiYAAPxcs9MuflHoo6R9BCq9jhEYTHD87llj0NbRN/iJcwwCO1NLZQQOPcwAAO9MjB8b8yA908VDFjBiRDkiW+BM38xFF738Z2UpUwq9taJEy8Lw07OBeuaacdUiIX6Y7IVvYJKKbiroVcPlb7vaLV22fzD0VE6cerIbKS30CUzPq9uWOYuxwsT207Xpha2tizMNUn4PkT/3ennRAcva27v2AAA=",
+  "illustrative": false
+ },
+ "cable-view": {
+  "file": "File:Cáp Treo Đà Lạt (toan canh da lat ) - panoramio.jpg",
+  "alt": "Toàn cảnh Đà Lạt nhìn từ cáp treo",
+  "credit": "Lam Tr Th",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:C%C3%A1p_Treo_%C4%90%C3%A0_L%E1%BA%A1t_(toan_canh_da_lat_)_-_panoramio.jpg",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoYABAAPu1iqU2ppaQiMAgBMB2JYwCdACHePSp/i41biUw1/oAA/uhKptfZ/WD1rlR5pRjwZgydG8UGwecs9oAVaeVW+qanAdKTBe2Gu5WrslL87TxArVJ2v9UBAUUK20YE0icIBVYBnLQ/vp5+xA8vhNLY60IAAAA=",
+  "illustrative": false
+ },
+ "dish-banh-trang-nuong": {
+  "file": "File:Banh trang nuong dalat.jpg",
+  "alt": "Bánh tráng nướng trên vỉ than ở Đà Lạt",
+  "credit": "Blueconcorde",
+  "license": "CC0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_trang_nuong_dalat.jpg",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAQBQCdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdIMgqQPa0gcdAuj0SUKqac/xrfx2wAP5y/yCTzO3x5rS+aUAzxL54IvayIBfy4UmTYSP3YXMoW/no1Yhz99NBGgBTDkPb0daM5kWLaxakm6Xy/jzBiDqe8sMHREEL9JyLSx8Yq4MSLlRAOSZgPc4nPYoQLfmVgmr42q2t1Tu4/xCSdCUvtQyiJI19JnCkIh4E8XsEgb9ITIk6VAAA",
+  "illustrative": false
+ },
+ "dish-nem-nuong-2": {
+  "file": "File:Nem Nuong 2018-07-29.jpg",
+  "alt": "Một phần nem nướng với rau, bánh tráng và nước chấm",
+  "credit": "Index Librorum Permissorum",
+  "license": "CC0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nem_Nuong_2018-07-29.jpg",
+  "width": 3840,
+  "height": 2866,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAADwBACdASoYABIAPu1mq08ppaOiKA1RMB2JZgAD5pEJ9bMtBrZDJBbm3zxLtb5ysAAA/ryYVpSG0cKEt7gXbFEweVWU27bFzy11ruQwkbHuDPYCADDYBnQG+3cKlO+QfVGP25G6xGGE07wyy/p4jaJ/O8ZehcADw2CI/pdoRKCd0D8hizTr9qBl7B6bCgaMoJVEGIm+0upXp2JqObvcmazT41R1CdvS78z0xNNRkDj6ybwKR5mJmlknGIjIBoaXU5HUqnNRbA8LgAAA",
+  "illustrative": true
+ },
+ "dish-banh-mi": {
+  "file": "File:Bánh mì xíu mại-meatball-sandwich.jpg",
+  "alt": "Ổ bánh mì kẹp xíu mại, rau thơm và đồ chua",
+  "credit": "Nummymuffin",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_x%C3%ADu_m%E1%BA%A1i-meatball-sandwich.jpg",
+  "width": 1024,
+  "height": 727,
+  "widths": [
+   480,
+   960
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwBACdASoYABEAPu1qr1AppaSiqAqpMB2JbDcAAwDtYAW0ycwd2qhkvxWtpPzLJ+wA/rNp6Nauvo4YRXzH9Pv9Xh01Cx9q72YhKgkHXyQPao+7t+jYqrLyNoauKiKt6te6bZQaTJg4MKFFFaEJCmZ7Si4nDpVkJoPIIqJMh0RcQffRyJF6DjxhfbuQbdudnjm7lR0E7Q62KGga3AjMJe4mBGIQ2svj8k1w+p19PeEO97e5rFugiDMSG0gAAA==",
+  "illustrative": true
+ },
+ "dish-lau": {
+  "file": "File:Fondue vietnamienne (2).jpg",
+  "alt": "Bàn lẩu với nhiều đĩa thịt và rau",
+  "credit": "Ji-Elle",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fondue_vietnamienne_(2).jpg",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAADwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdMoMnSn/LsEXuHbLVbtFFtbVcR4AA+5mSZfH3+7T3Ptj2diFvK84sNsA2VP3tvqEXph9zO9D+Nh8hf/gMTyVwx4NB461gAXxq4pulaL9QG5TG16kASfB4mm9sB3KVaR+vSJy0ip9xRuSpkdhEgDTa3Zq4+QF55/UwdmZRT4BA2CPMNAQqAfAMUcmo8y/RbH+TqBVN7gVmgqTX+eenfb/pq3wvMAA=",
+  "illustrative": true
+ },
+ "coffee": {
+  "file": "File:Morning Break (Unsplash).jpg",
+  "alt": "Tách cà phê đặt trên tờ báo",
+  "credit": "Bino Storyteller curiousbino",
+  "license": "CC0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morning_Break_(Unsplash).jpg",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JYgCdMoADTiFUqTiw/oyR6IAAAP7pwD2Wbjt6PNqNDOlV4JKmZSuIFx6sW+umRiQLDzeTHUvJ/6qZDAAnqSxkoXpt62THIafJBKH8OCyRtnY1TClj5LxPXlUlsOTN2gAAAA==",
+  "illustrative": true
+ },
+ "market": {
+  "file": "File:Chợ Đà Lạt toàn cảnh.jpg",
+  "alt": "Khu vực trước chợ Đà Lạt nhộn nhịp",
+  "illustrative": false,
+  "credit": "DHN",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_%C4%90%C3%A0_L%E1%BA%A1t_to%C3%A0n_c%E1%BA%A3nh.jpg",
+  "width": 3264,
+  "height": 2448,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAABwBQCdASoYABIAPu1ur1IppiQiqAgBMB2JZwDHMYz4ZZ0fznH7WxW8vP2aVQIrL/bLKH8QAP7I5iXOqZcWsZtEwSVTUod38EuMjM3ChQviYU1kIjexBndApINM6uBEbCGzD/tKT5buzfpcW1P2o7yN31cRpXjIAlN9L2tzOZogCG5OHyzDPntPOFK0ZyWUvFde+h8mh6Y0rXZCs3LtdbPDk06Wzj6Q63mpWq3krvolU1zsj3TldwKtaOBbsAAA"
+ },
+ "dish-nem-nuong": {
+  "file": "File:Nem nướng.jpg",
+  "alt": "Nem nướng xiên que ăn kèm rau và nước chấm",
+  "illustrative": true,
+  "credit": "Buihaidang192",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nem_n%C6%B0%E1%BB%9Bng.jpg",
+  "width": 3024,
+  "height": 4032,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRjIBAABXRUJQVlA4ICYBAAAQBwCdASoYACAAPu1gp02ppSMiMAgBMB2JbACxHxGsjWpG0BpAmhhGMdQUr1Jk/6t+OV3bpvU0mYikT2mKAuPrAAD+6YaEwWbkgIENQwi4leTkeX1iqrUajf9Dc8oICyd4qwGhnAmS/Hh2ADA50biTyv8R1kKQrG8tkrmBgSbjAxcfiMjq6eQBLHmaO+eW2qQLSITmfeSLae/ueXqFsYxyWoIbckPlE0MwKJt68UVnLsL944joe0Bj3pBOOVRukatBZeLaxnHF0gPR36SLoinxNLg5PskHcgBVoXK0gqlpdqhtPrpSwxyZ1fuz2O04XBpb/O09/xTC0JQc7FL20uATLRS4xc1CAVJw6AKbkLXnb3AHYBoguBXQBO7L6z3fvbT4jkMAAAA="
+ },
+ "dish-lau-bo": {
+  "file": "File:Lẩu bò tại quán Bò cười (3).jpg",
+  "alt": "Nồi lẩu bò đang sôi",
+  "illustrative": true,
+  "credit": "Phương Huy (thảo luận)",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%E1%BA%A9u_b%C3%B2_t%E1%BA%A1i_qu%C3%A1n_B%C3%B2_c%C6%B0%E1%BB%9Di_(3).jpg",
+  "width": 3120,
+  "height": 3586,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRg4BAABXRUJQVlA4IAIBAADwBgCdASoYABwAPu1qrVCppaQiqAqpMB2JbACdMoMuo8AbwoN20WFb8uChhUFsd2LGhS5PxG/0157tZwS7CYnQAP7mGwl+E5+lvKgQHdFs3MA1edGUtMWxeP9qjKGc3c5Y98lwhccDRqQciGTmg3SQq3+eq0uT3vegNPg9vWF9psrbt1U4/dWpXoRTo6zyBHrQ3pgLSKz7dr0n3uujcqcIAn1jnx14Fm4g/uVTuLTd1HtsKddFSQCDSG+HopPOrtQ+gK9j1z4EPrKXh17wMs2agbmy8wS/MFmuIM4yVqBeZirrEBdDYQklK+cokyNCutriqejt6krXjjcQ6tdgL/gAAAA="
+ },
+ "dish-banh-can": {
+  "file": "File:Banh can tui ve.jpg",
+  "alt": "Tranh vẽ khuôn bánh căn bằng đất",
+  "illustrative": true,
+  "credit": "Meoooooooooo",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banh_can_tui_ve.jpg",
+  "width": 2516,
+  "height": 2448,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADQBACdASoYABcAPu1urlKppiQiqAgBMB2JZQAALnSEMR/1zT0mJ+NoRM3M9IY7SAD5Yd5EgJvpjbIQE8x7AeStvpf/RKSUag1Xu1j7xIChTQBg9aavLMJd4DLF24hUtyGTwzppEM5VwlU5QAlrGI46gT1J0/M4lkkjWK8d0y6yeZnaSDvLxeQKgOSs/uukq07NRHV2va/J72FICaycDQbP3wNoO7AxcAAAAA=="
+ },
+ "lt-001-0": {
+  "file": "File:Dalat Palace Hotel.jpg",
+  "alt": "Khách sạn Dalat Palace nhìn từ bên ngoài",
+  "illustrative": false,
+  "credit": "Diane Selwyn (talk)",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_Palace_Hotel.jpg",
+  "width": 3066,
+  "height": 2063,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdAYzQpknZumfbjhPxrWcjhADOO2ZfdLsQlhxc7CGQjxaOOE1ovVhmLH2MZOSh/r0LZpsOPRI94bn82B55E6/cEDPWYU/dBqdBcZXg1XA93mygEsljlZvXXMKx4u/81dvHvU80H23jLIgWZHOEBUZENijFTXhCf5R2ZCvST+WDW1nh9NA0cbs9KTLjnZfMJKoEeH/xqUa8WnH2fIUMNgectbjgIAAAAA=="
+ },
+ "lt-002-0": {
+  "file": "File:Dalat Hotel Du Parc 06.jpg",
+  "alt": "Mặt tiền khách sạn Du Parc Đà Lạt",
+  "illustrative": false,
+  "credit": "Diane Selwyn",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_Hotel_Du_Parc_06.jpg",
+  "width": 3072,
+  "height": 2304,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBQCdASoYABIAPu1or1AppaSiqAqpMB2JZQCyzBEcWN4qZLDQPHumkLvzd7aZbyXouAAA/u/J/UKq3rmW8LnWzDuLtF8SdFT5mj7HeuzJC3AE3nBpH6KHhYtM/+nDD3VaGXPZR+9VPG+EYKxpP2tqCa6AEAJAgyBFuU0df2AAAA=="
+ },
+ "dem-001-0": {
+  "file": "File:Dalat night market - panoramio.jpg",
+  "alt": "Chợ đêm Đà Lạt",
+  "illustrative": false,
+  "credit": "The Erica Chang",
+  "license": "CC BY 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalat_night_market_-_panoramio.jpg",
+  "width": 2048,
+  "height": 1536,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAACQBQCdASoYABIAPu1ur1IppiQiqAgBMB2JZgCpFCfIAII0K39OHMsuoi4h+Cq/733FaHYk4AD+3U+WLkNGyeEUM50J2uW4DXZWjqXOYj0X1TSer78etd4qfYgeICo8WU4NuiLvRFF+J/fX657XYdwyhE8RqB1gnGmlavkSznpQ7TB1ykBBmnrY3rGAg4DSxN+AneeN7qMHvw99DYqJvzO1RYqKYo+8Zae0JTpSoEIGBnTUeYhwn6lFN1jIxYyncf+a6leonsDgUPm6V66BgKmg5gMmNYCpeHUyKbRYRpMoyb1AfV+hGb83NJ1dQeQLbYGwDtiOIgAAAA=="
+ },
+ "tq-001-0": {
+  "file": "File:Da Lat - Xuan Huong Lake.jpg",
+  "alt": "Hồ Xuân Hương giữa trung tâm Đà Lạt",
+  "illustrative": false,
+  "credit": "P. Hughes",
+  "license": "CC BY 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Lat_-_Xuan_Huong_Lake.jpg",
+  "width": 3840,
+  "height": 2550,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JQAALelnpyPxvD9JGODoA/u/CWLqEepOEHOfynCo0L8SNNsSvkhZbEsI+y7QqBIu9GABz/tJ3FcgYlUP5aTE2bqN++R67Bt6n1pwNXIceOg/++/c2sZxWICrNlOqJ14xMRvZ4SzP9ZxkttO3EwgsgAAA="
+ },
+ "tq-002-0": {
+  "file": "File:29-12-2011 City Square 1.JPG",
+  "alt": "Quảng trường Lâm Viên dịp Festival Hoa",
+  "illustrative": false,
+  "credit": "Diane Selwyn",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:29-12-2011_City_Square_1.JPG",
+  "width": 3072,
+  "height": 2304,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABwBQCdASoYABIAPu1qq08ppiOiMBgIATAdiWUAwc2MbG+5Bt1VDsNTj5VQg1SLy/E+525cAP70H29YHuJ3oY/bMxEaeRzaY8ZKyI8NM050Vb+U8Oh9hGaX3zlOb2ucC5AHsZp52l4H28XoLB8H3zMl5Pu01ZTg8KEmRejOgqu3uB0nIAXYVxw5UXJSVdxigyHQAVTK5O9k6HtrmuNBsLf6VxVmqpKAAAA="
+ },
+ "tq-003-0": {
+  "file": "File:Ga Da Lat 1330.JPG",
+  "alt": "Nhà ga Đà Lạt với ba mái nhọn",
+  "illustrative": false,
+  "credit": "Schwede66",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ga_Da_Lat_1330.JPG",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoYABAAPu1kqU2ppaQiMAgBMB2JZQC2yB2es5AM56M78EjtYAD+qFv+/xaAJ+zj4JkscquXlVj8sIygXEsVaEyX+xoV6/3z99hT25B7ZvM4saMlWjF3crpcs3U7KgRdBCc3BEVC7+09s0i3KJo0vEL17r5yfmqLHdTjcAAA"
+ },
+ "tq-004-0": {
+  "file": "File:Cathedral of Da Lat 10.jpg",
+  "alt": "Nhà thờ Chánh tòa Đà Lạt",
+  "illustrative": false,
+  "credit": "Diane Selwyn (talk)",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Da_Lat_10.jpg",
+  "width": 2993,
+  "height": 2194,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoYABIAPu1usFKppiSiqAgBMB2JQBdmZygTOJg3aNFcDEU0vR+h8ADJxxGrLPchF/GohbKwKXa9Gthn7SaacTfd2keb1aIJ9rD9tMTdTyytJMUoWZMqA1TGjYuw+Z6s29RxRa1BgtX1rb6yQsauVRfmzO5uIIxnHO7DiHdOwAA="
+ },
+ "tq-005-0": {
+  "file": "File:Domaine de Marie 00.JPG",
+  "alt": "Nhà thờ Domaine de Marie màu hồng",
+  "illustrative": false,
+  "credit": "Diane Selwyn (talk)",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_00.JPG",
+  "width": 3072,
+  "height": 2304,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAADQBQCdASoYABIAPu1qrFEppaQiqAqpMB2JbACxHxmv/i2WTdXDTQR2san/zMH5uAED0/tQrr8AAP65J1bpz3LzF5ZRnnIenLhzszeOTVTP7tI5KKg5Frp2la4tWOTqGys95Bs8/kEc4dkEPn9xmohABK63DfVrXmtpONnNhaiyCe1fHvnoLtH11jogy6aYPUU7Eh6hZV9raj/T1XrFgqmJlbBHIvCWGivIIKD5n8k2R34hLPTqhwUqV4qq9bh5AFEJcAAA"
+ },
+ "tq-005-1": {
+  "file": "File:Domaine de Marie (22441534963).jpg",
+  "alt": "Mặt tiền nhà thờ Domaine de Marie",
+  "illustrative": false,
+  "credit": "Sandra Cohen-Rose and Colin Rose from Montreal, Canada",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Domaine_de_Marie_(22441534963).jpg",
+  "width": 3356,
+  "height": 2953,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABQBQCdASoYABUAPu1srVEppaQiqAqpMB2JYwC1A1bH0AGWadnhQ0If5DCvewk6B77UtYAA/u6joljQIU+UO6vcjEUvnHDoORW9OXY1WXfKhRfeffiqaNY5Ux+epyQBpTwUgowT4ony98dI0ofs1DdmnLj/Kc09Uhk3kUyv0xd6IMs2eZK8kiR3bG+gbZSEYxWC7nrDhfPdWQ3YeD/Qx9iVT69f3mrc4RsA/M5IvHaU/0OZ0d9ZYPlnv5cRYj1dt4F3W+QEbS9mcIRwc0XjjSx4Ao4AAA=="
+ },
+ "tq-006-0": {
+  "file": "File:Bao Dai's Summer Palace 1.jpg",
+  "alt": "Dinh III – biệt điện của vua Bảo Đại",
+  "illustrative": false,
+  "credit": "nerdcoregirl",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bao_Dai%27s_Summer_Palace_1.jpg",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZQDG9CHYEo6MJyKY7eEAAP7zcdhqNieULkNg23TF/1ohjgEzH7AwaifQVCSTtanZpIQYpIr14hKI4PpDv27aaUfAI0xA+sT/sxPxX7P9Go1YjaMZI7wRzfcb6tvcMi447Lrx6aNVfFxWE99ZdvCwYAA="
+ },
+ "tq-008-0": {
+  "file": "File:Crazy House in Da Lat - panoramio.jpg",
+  "alt": "Kiến trúc uốn lượn của Biệt thự Hằng Nga",
+  "illustrative": false,
+  "credit": "Michael Karavanov",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crazy_House_in_Da_Lat_-_panoramio.jpg",
+  "width": 3840,
+  "height": 2984,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAABwBQCdASoYABMAPu1ur1IppiQiqAgBMB2JYwC7AdwAbJiTP7GgTkDfo7xxE8fMZP5SC06AAPk3OsCOjwWG6DyFCrBBnnHDZbu16EdNJGRUmHiF5GmULxPw07JXEpEAgD1JpxRkg36Dn/nmv/+iib/tc5NwEa7Ugk+O2MnzGHiowduQiKtuI2LanrHqiPkHPTb+uOwGG3K8bsHoidM/khbtWkLu93h4/QXVFdNBa8nwEx8guMTe8mrUFxZ4wJKCp5HsWEOwHoTuFrYA"
+ },
+ "tq-010-0": {
+  "file": "File:Hồ Tuyền Lâm 05-08-2018.jpg",
+  "alt": "Mặt hồ Tuyền Lâm giữa đồi thông",
+  "illustrative": false,
+  "credit": "Plantaest",
+  "license": "CC BY-SA 4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%E1%BB%93_Tuy%E1%BB%81n_L%C3%A2m_05-08-2018.jpg",
+  "width": 2592,
+  "height": 1458,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JZQC7ACIGD/w+JTtwAAD+6n5L5gC9c+zlC74nT84eJkutbFnDcVJPHH8RvXKtzE5H/B1Sdj2og5jCSlJdiMGE5CqwAAAA"
+ },
+ "tq-010-1": {
+  "file": "File:Tuyen Lam Lake HDR.jpg",
+  "alt": "Hồ Tuyền Lâm",
+  "illustrative": false,
+  "credit": "Bảo Trí Nguyễn Phước",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuyen_Lam_Lake_HDR.jpg",
+  "width": 3840,
+  "height": 2571,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaQAHB9n6Ef+MYBdxruWKvt4AAPefrGmXK5beXEb8584lTm+0buT8i/nULL73gWmwmzoGvCGSxuMEIeeCCPVxSwhpe1p3L9xnXGtOOg4o7vV56lEE3rJAAAA="
+ },
+ "tq-011-0": {
+  "file": "File:Datanla falls (August 8, 2018) (43968936702).jpg",
+  "alt": "Thác Datanla",
+  "illustrative": false,
+  "credit": "Damian Vo",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datanla_falls_(August_8,_2018)_(43968936702).jpg",
+  "width": 3840,
+  "height": 2880,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAACwBACdASoYABIAPu1qrlCppaQiqAqpMB2JZwDJEA8mXjVEH+d+smfZ0pgtTQ4AAP7YHggeodHErxLsPVZmPVW7Gfm7s+cY+VHMnSzYxb1Vb89pnA+WRauIDTyaI6OLA6XnvwnaKH+nQly++4cUXlcxKMvkR/oeF6ca+lUwmEds/C3G7htmCx7cdOY5RVqDgxO0U1BoFJwaAGm55g1VQUawAAA="
+ },
+ "tq-015-0": {
+  "file": "File:Chùa Linh Sơn 1.jpg",
+  "alt": "Chánh điện chùa Linh Sơn",
+  "illustrative": false,
+  "credit": "Bùi Thụy Đào Nguyên",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Linh_S%C6%A1n_1.jpg",
+  "width": 3840,
+  "height": 2560,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JQBOgBDcj6qSO23Dc4JjmIADN87+SMllc2fp7yATSUNeG+9JRT4UbAlNv6NImLWG3JicPl5Q7JUzfDUsMI9e+IIfXsjbOQMZwO84EWIbS1ry1DJdgjBYSSRGc8Xu1yQ0JYL6fcbTZeLCw6FVC/J+iwnU3lrqViSMXwg2fkyj1wQGuOGsegAAA"
+ },
+ "tq-019-0": {
+  "file": "File:Sương trên mặt hồ Than Thở.jpg",
+  "alt": "Sương trên mặt hồ Than Thở",
+  "illustrative": false,
+  "credit": "Bem photography:",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:S%C6%B0%C6%A1ng_tr%C3%AAn_m%E1%BA%B7t_h%E1%BB%93_Than_Th%E1%BB%9F.jpg",
+  "width": 3840,
+  "height": 2550,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoYABAAPu1oqk6ppiQiMAgBMB2JaACdMoHgvAcbSuO6fmj+WruYAP7kEA5b2YmkQWO/+rdL0KMpddeFtT17fmHhQHaeGt2Vz69lyPiiyL0KU90YWahTr13K3ju8IE4GZLPu5/9E0ZAc4S8k7sujqGPNrCzI6jq/NYE55omXuxAAAA=="
+ },
+ "tq-019-1": {
+  "file": "File:Doi thong 2 mo.jpg",
+  "alt": "Đồi thông Hai Mộ",
+  "illustrative": false,
+  "credit": "Mai Trung Dung",
+  "license": "CC BY-SA 3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doi_thong_2_mo.jpg",
+  "width": 600,
+  "height": 400,
+  "widths": [
+   480
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoYABAAPu1iqU2ppaOiMAgBMB2JZwDLLCHYI71vXBM8IjgAAP7zb/NO657qZkVUwSSa46AeIrcJ1fPe8ZpGfemmSUAE1szqKje7Po9nUruGGgxsLqHxl2mQoUu66cw8hPIgdegA"
+ },
+ "tq-028-0": {
+  "file": "File:Cam ly waterfall.jpg",
+  "alt": "Thác Cam Ly",
+  "illustrative": false,
+  "credit": "Le Anh Tuan",
+  "license": "Public domain",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cam_ly_waterfall.jpg",
+  "width": 3840,
+  "height": 2581,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZQC7Bp4G6AOLmJr4dK75q/EiIAAA/k0jvd2mKx0YHP8LM+5YzLR639PLBQhsuJ8Bpc0L6W7Xl4z8U/p2eikxGnFyq+diiwng0kqdlKNtNpPAiorBPhAHarrXvtMn/f2w2WCgynBtvdq3jpgZ0FBy8ffSc5aGAGLzL7rzLp1P/JcW4O4yJVqsoc9Hz8/WQMqw9eAAAAA="
+ },
+ "nc-003-0": {
+  "file": "File:Đồi chè Cầu Đất, tháng 11 năm 2011 - 1.jpg",
+  "alt": "Đồi chè Cầu Đất",
+  "illustrative": false,
+  "credit": "ℍmoong",
+  "license": "CC BY 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93i_ch%C3%A8_C%E1%BA%A7u_%C4%90%E1%BA%A5t,_th%C3%A1ng_11_n%C4%83m_2011_-_1.jpg",
+  "width": 1818,
+  "height": 1196,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYABAAPu1kq04ppaQiMAgBMB2JYwDE2CHfahtTu+l16omoAP7vuR6FJxXzsskjgGqyj0hsuo+LY549hOoWYTcJrQBpoCjXuxChHOgA"
+ },
+ "nc-006-0": {
+  "file": "File:Lang Biang mountain 1.jpg",
+  "alt": "Núi Lang Biang",
+  "illustrative": false,
+  "credit": "Nomad Tales",
+  "license": "CC BY-SA 2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lang_Biang_mountain_1.jpg",
+  "width": 1500,
+  "height": 1000,
+  "widths": [
+   480,
+   960
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAQBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZACdAB6HK38p/l9bWgsewAD+xte5bGlfGRq2N5cLZHSlG9E6hmjO9LNcPNCkdz8lAQAOgCqla7aJPCaxpOyO2P8S+A73V3avWW/Qezf2dkV6uICMbI+XRAtgt/ajNLKEvMV+vq3F0qdR0abYIAAA"
+ }
+}
