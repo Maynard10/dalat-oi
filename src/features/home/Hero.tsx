@@ -30,11 +30,13 @@ export function Hero() {
   const y = useTransform(scrollYProgress, [0, 1], ['0%', reduce ? '0%' : '18%'])
   const scale = useTransform(scrollYProgress, [0, 1], [1.04, reduce ? 1.04 : 1.12])
 
-  const rise = (d: number) =>
+  // fade=false for large text: Lighthouse counts LCP only once an element is visible, so headline copy
+  // slides in without starting transparent.
+  const rise = (d: number, fade = true) =>
     reduce
       ? {}
       : {
-          initial: { opacity: 0, y: 28 },
+          initial: { opacity: fade ? 0 : 1, y: 28 },
           animate: { opacity: 1, y: 0 },
           transition: { duration: 1.1, delay: d, ease: [0.22, 1, 0.36, 1] as const },
         }
@@ -52,7 +54,7 @@ export function Hero() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0d211a] via-[#0d211a]/55 to-[#0d211a]/10" aria-hidden="true" />
 
       <div className="container-page mt-auto pb-28 pt-32 md:pb-24">
-        <motion.p {...rise(0.1)} className="mb-5">
+        <motion.p {...rise(0.1, false)} className="mb-5">
           <LiveWeather />
         </motion.p>
         {/* The title is the LCP element: it slides up inside a mask but never fades, so it paints on the first frame. */}
@@ -65,7 +67,7 @@ export function Hero() {
             {t('hero.title')}
           </motion.h1>
         </div>
-        <motion.p {...rise(0.45)} className="mt-6 max-w-xl font-display text-xl leading-snug text-cream/90 md:text-[1.75rem]">
+        <motion.p {...rise(0.45, false)} className="mt-6 max-w-xl font-display text-xl leading-snug text-cream/90 md:text-[1.75rem]">
           {t('hero.line1')}
           <br />
           {t('hero.line2')}

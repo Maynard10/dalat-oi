@@ -19,6 +19,13 @@
   - Script kiểm tra dữ liệu, 27 unit test, bộ Playwright E2E cho desktop và mobile.
   - Workflow GitHub Actions.
 
+- [x] Phase 12–13: Push lên GitHub (Maynard10/dalat-oi), deploy GitHub Pages bằng Actions. Build, E2E (desktop + mobile) và deploy đều xanh.
+- [x] Phase 14: Kiểm tra bản live.
+  - Đã sửa: bản đồ (markercluster v2, tile OSM vì CARTO đòi API key, chiều cao bản đồ), tràn ngang trên mobile (bộ lọc, Yêu thích, Nguồn), so sánh giá.
+  - E2E kiểm tra không tràn ngang trên 11 trang ở mobile.
+- [x] Ảnh: 61 ảnh Wikimedia Commons đã tải và ghi nguồn (`IMAGE_CREDITS.md`).
+- [x] Lighthouse: workflow `lighthouse.yml` (chạy thủ công) đo bản live, kết quả ở tab Actions.
+
 ## Ghi chú môi trường
 
 Máy phát triển (Windows) bật Smart App Control, chặn binary native của rolldown và oxlint.
