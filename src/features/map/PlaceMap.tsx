@@ -1,4 +1,5 @@
-import L from './leaflet'
+import L from 'leaflet'
+import { MarkerClusterGroup } from 'leaflet.markercluster'
 import 'leaflet/dist/leaflet.css'
 import { useEffect, useRef } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
@@ -139,7 +140,7 @@ export default function PlaceMap({
     layer.current?.remove()
     markers.current.clear()
     const group: L.LayerGroup = cluster && !route
-      ? L.markerClusterGroup({
+      ? new MarkerClusterGroup({
           showCoverageOnHover: false,
           maxClusterRadius: 48,
           spiderfyOnMaxZoom: true,
@@ -148,7 +149,7 @@ export default function PlaceMap({
             const size = n < 10 ? 38 : n < 30 ? 46 : 54
             return L.divIcon({ html: `<div class="cluster" style="width:${size}px;height:${size}px">${n}</div>`, className: '', iconSize: [size, size] })
           },
-        })
+        }) as unknown as L.LayerGroup
       : L.layerGroup()
     places.forEach((p, i) => {
       const icon = route
@@ -216,7 +217,7 @@ export default function PlaceMap({
     if (!m || !selectedId) return
     const mk = markers.current.get(selectedId)
     if (!mk) return
-    const grp = layer.current as L.MarkerClusterGroup
+    const grp = layer.current as unknown as MarkerClusterGroup
     const open = () => {
       m.setView(mk.getLatLng(), Math.max(m.getZoom(), 15), { animate: !reduce })
       mk.openPopup()

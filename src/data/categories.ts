@@ -33,6 +33,15 @@ export const AREAS: { id: Area; vi: string; en: string }[] = [
 
 /** Human labels for sub-category slugs used in the data. */
 export const SUBCATEGORY_LABELS: Record<string, { vi: string; en: string }> = {
+  friends: { vi: 'Nhóm bạn', en: 'Friends' },
+  luxury: { vi: 'Cao cấp', en: 'Luxury' },
+  hostel: { vi: 'Hostel', en: 'Hostel' },
+  budget: { vi: 'Bình dân', en: 'Budget' },
+  specialty: { vi: 'Cà phê đặc sản', en: 'Specialty coffee' },
+  'japanese-style': { vi: 'Phong cách Nhật', en: 'Japanese style' },
+  farm: { vi: 'Nông trại', en: 'Farm' },
+  'lake-view': { vi: 'View hồ', en: 'Lake view' },
+  'pet-friendly': { vi: 'Thân thiện thú cưng', en: 'Pet friendly' },
   'banh-can': { vi: 'Bánh căn', en: 'Bánh căn' },
   'banh-mi-xiu-mai': { vi: 'Bánh mì xíu mại', en: 'Meatball bánh mì' },
   'lau-ga-la-e': { vi: 'Lẩu gà lá é', en: 'Chicken hotpot with lá é' },

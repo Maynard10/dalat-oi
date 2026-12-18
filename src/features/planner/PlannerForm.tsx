@@ -77,7 +77,7 @@ export function PlannerForm({ o, set, onBuild, building }: { o: PlanOptions; set
         </select>
       </div>
 
-      <fieldset>
+      <fieldset className="min-w-0">
         <legend className="label">{L('Sở thích', 'Interests')}</legend>
         <div className="flex flex-wrap gap-2">
           {INTERESTS.map(([id, vi, en]) => (
@@ -94,7 +94,7 @@ export function PlannerForm({ o, set, onBuild, building }: { o: PlanOptions; set
         </div>
       </fieldset>
 
-      <fieldset>
+      <fieldset className="min-w-0">
         <legend className="label">{L('Phong cách du lịch', 'Travel style')}</legend>
         <div className="grid grid-cols-3 gap-2">
           {(

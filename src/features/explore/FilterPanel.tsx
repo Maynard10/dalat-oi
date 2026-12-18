@@ -13,7 +13,7 @@ interface Props {
 
 function Group({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <fieldset className="border-b border-line py-5 first:pt-0 last:border-b-0">
+    <fieldset className="min-w-0 border-b border-line py-5 first:pt-0 last:border-b-0">
       <legend className="mb-3 text-sm font-semibold">{title}</legend>
       <div className="flex flex-wrap gap-2">{children}</div>
     </fieldset>
