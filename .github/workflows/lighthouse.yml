@@ -1,0 +1,45 @@
+name: Lighthouse (live site)
+
+# Run by hand (Actions tab → Lighthouse → Run workflow) to audit the deployed site.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Run Lighthouse
+        run: |
+          mkdir -p reports
+          BASE=https://maynard10.github.io/dalat-oi
+          for path in / /kham-pha/ /dia-diem/ho-xuan-huong/ /lich-trinh/; do
+            name=$(echo "$path" | tr -c 'a-z0-9\n' '-' | sed 's/^-*//; s/-*$//'); name=${name:-home}
+            for preset in mobile desktop; do
+              extra=""; [ "$preset" = desktop ] && extra="--preset=desktop"
+              npx --yes lighthouse@12 "$BASE$path" $extra --quiet --chrome-flags="--headless=new --no-sandbox" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --output=json --output=html --output-path="reports/$name-$preset"
+            done
+          done
+      - name: Summary
+        run: |
+          node -e '
+            const fs = require("fs");
+            const rows = ["| Trang | Thiết bị | Performance | Accessibility | Best Practices | SEO |", "|---|---|---|---|---|---|"];
+            for (const f of fs.readdirSync("reports").filter((f) => f.endsWith(".report.json")).sort()) {
+              const r = JSON.parse(fs.readFileSync("reports/" + f, "utf8"));
+              const c = r.categories; const s = (k) => Math.round(c[k].score * 100);
+              rows.push(`| ${r.finalDisplayedUrl.replace("https://maynard10.github.io", "")} | ${r.configSettings.formFactor} | ${s("performance")} | ${s("accessibility")} | ${s("best-practices")} | ${s("seo")} |`);
+            }
+            console.log(rows.join("\n")); fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, rows.join("\n") + "\n");
+          '
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: reports
