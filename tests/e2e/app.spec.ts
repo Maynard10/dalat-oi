@@ -66,6 +66,9 @@ test('map page shows markers', async ({ page }) => {
   await expect(page.locator('.leaflet-marker-icon').first()).toBeVisible({ timeout: 15_000 })
   await expect(page.locator('.leaflet-control-attribution')).toContainText('OpenStreetMap')
   await expect(page.locator('img.leaflet-tile-loaded').first()).toBeVisible({ timeout: 15_000 })
+  // The map must fit the viewport, not stretch to the list's height.
+  const mapBox = await page.locator('.leaflet-container').first().boundingBox()
+  expect(mapBox!.height).toBeLessThanOrEqual(page.viewportSize()!.height)
 })
 
 test('planner builds a plan, reorders with buttons and persists', async ({ page }) => {

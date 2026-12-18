@@ -57,9 +57,9 @@ export default function MapPage() {
     <div className="pt-16 md:pt-[4.5rem]">
       <Seo title="Bản đồ du lịch Đà Lạt" description={`Bản đồ tương tác ${PLACES.length} địa điểm ở Đà Lạt: quán ăn, cà phê, săn mây, lưu trú. Tìm quanh vị trí của bạn và chỉ đường bằng Google Maps.`} />
       <h1 className="sr-only">{t.pick('Bản đồ khám phá Đà Lạt', 'Map of Đà Lạt')}</h1>
-      <div className="relative grid h-[calc(100svh-4rem-4rem)] lg:h-[calc(100svh-4.5rem)] lg:grid-cols-[26rem_1fr]">
+      <div className="relative grid grid-rows-[minmax(0,1fr)] h-[calc(100svh-4rem-4rem)] lg:h-[calc(100svh-4.5rem)] lg:grid-cols-[26rem_1fr]">
         {/* Side panel */}
-        <div className={`absolute inset-0 z-20 flex flex-col bg-bg lg:static lg:z-auto lg:border-r lg:border-line ${mobileList ? '' : 'pointer-events-none invisible lg:pointer-events-auto lg:visible'}`}>
+        <div className={`absolute inset-0 z-20 flex min-h-0 flex-col bg-bg lg:static lg:z-auto lg:border-r lg:border-line ${mobileList ? '' : 'pointer-events-none invisible lg:pointer-events-auto lg:visible'}`}>
           <div className="space-y-3 border-b border-line p-4">
             <SearchBox value={q} onChange={setQ} onSubmit={setQ} onPick={(p) => { setSelected(p.id); setMobileList(false) }} placeholder={t.pick('Tìm trên bản đồ…', 'Search the map…')} />
             <div className="flex flex-wrap gap-2" role="group" aria-label={t.pick('Lọc theo loại', 'Filter by type')}>
@@ -113,7 +113,7 @@ export default function MapPage() {
         </div>
 
         {/* Map */}
-        <div className="relative z-10 h-full">
+        <div className="relative z-10 h-full min-h-0">
           <MapBoundary>
           <Suspense fallback={<div className="skeleton h-full w-full" />}>
             <PlaceMap places={places} hoveredId={hovered} selectedId={selected} onSelect={setSelected} user={geo.position} radiusKm={radius} />
