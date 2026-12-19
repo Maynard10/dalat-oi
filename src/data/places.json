@@ -86,7 +86,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-002",
@@ -179,7 +187,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-003",
@@ -276,7 +292,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Bộ Xây dựng, 3/2025",
+  "priceLastVerified": "2025-03"
  },
  {
   "id": "tq-004",
@@ -357,7 +386,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-005",
@@ -384,7 +421,10 @@
   "priceMax": null,
   "priceNote": "Vào tham quan miễn phí (Trip.com, Finhay)",
   "isFree": true,
-  "hours": null,
+  "hours": {
+   "open": "07:30",
+   "close": "11:30"
+  },
   "hoursText": "Khoảng 7:30–11:30 và 13:30–17:30 (Trip.com, nên kiểm tra lại)",
   "highlights": [
    "Chụp ảnh tường hồng và tượng Đức Mẹ",
@@ -452,7 +492,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "11:30"
+   },
+   {
+    "open": "13:30",
+    "close": "17:30"
+   }
+  ],
+  "scheduleSource": "Trip.com",
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Trip.com, Finhay",
+  "priceLastVerified": null
  },
  {
   "id": "tq-006",
@@ -548,7 +605,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnambooking; Finhay 2026",
+  "priceLastVerified": "2026"
  },
  {
   "id": "tq-007",
@@ -636,7 +706,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Finhay, mia.vn – tham khảo",
+  "priceLastVerified": null
  },
  {
   "id": "tq-008",
@@ -726,7 +809,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "08:30",
+    "close": "18:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinwonders, Finhay",
+  "priceLastVerified": null
  },
  {
   "id": "tq-009",
@@ -815,7 +911,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "05:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "mia.vn, Finhay",
+  "priceLastVerified": null
  },
  {
   "id": "tq-010",
@@ -910,7 +1019,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietjet Air",
+  "priceLastVerified": null
  },
  {
   "id": "tq-011",
@@ -1005,7 +1122,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietjet Air, Finhay 2026",
+  "priceLastVerified": "2026"
  },
  {
   "id": "tq-012",
@@ -1092,7 +1222,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-013",
@@ -1179,7 +1322,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "MyTour",
+  "priceLastVerified": null
  },
  {
   "id": "tq-014",
@@ -1276,7 +1432,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinpearl",
+  "priceLastVerified": null
  },
  {
   "id": "tq-015",
@@ -1362,7 +1531,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "20:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-016",
@@ -1445,7 +1627,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "18:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinwonders 2026",
+  "priceLastVerified": "2026"
  },
  {
   "id": "tq-017",
@@ -1534,7 +1729,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "2025",
+  "priceLastVerified": "2025"
  },
  {
   "id": "tq-018",
@@ -1614,7 +1822,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "mia.vn",
+  "priceLastVerified": null
  },
  {
   "id": "tq-019",
@@ -1707,7 +1928,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinpearl, Vinwonders",
+  "priceLastVerified": null
  },
  {
   "id": "tq-020",
@@ -1732,7 +1966,10 @@
   "priceMax": 10000,
   "priceNote": "10.000đ/người lớn, trẻ em miễn phí (mia.vn, cập nhật 12/2023)",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "07:30",
+   "close": "11:30"
+  },
   "hoursText": "Khoảng 7:30–11:30 và 13:30–17:00 (mia.vn, Trip.com)",
   "highlights": [
    "Không gian văn hóa cồng chiêng Tây Nguyên",
@@ -1791,7 +2028,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "11:30"
+   },
+   {
+    "open": "13:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": "mia.vn, Trip.com",
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "mia.vn, cập nhật 12/2023",
+  "priceLastVerified": "2023-12"
  },
  {
   "id": "tq-021",
@@ -1865,7 +2119,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "17:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-022",
@@ -1945,7 +2212,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "MoMo",
+  "priceLastVerified": null
  },
  {
   "id": "tq-023",
@@ -2024,7 +2304,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinpearl",
+  "priceLastVerified": null
  },
  {
   "id": "tq-024",
@@ -2104,7 +2397,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnambooking, mia.vn",
+  "priceLastVerified": null
  },
  {
   "id": "tq-025",
@@ -2182,7 +2488,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "mia.vn, Vinwonders, Vinpearl",
+  "priceLastVerified": null
  },
  {
   "id": "tq-026",
@@ -2257,7 +2576,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Bộ Xây dựng, 3/2025",
+  "priceLastVerified": "2025-03"
  },
  {
   "id": "tq-027",
@@ -2337,7 +2664,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "18:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinpearl 2025",
+  "priceLastVerified": "2025"
  },
  {
   "id": "tq-028",
@@ -2420,7 +2760,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "tq-029",
@@ -2496,7 +2844,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "18:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vinpearl, mia.vn",
+  "priceLastVerified": null
  },
  {
   "id": "tq-030",
@@ -2573,7 +2934,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-001",
@@ -2649,7 +3018,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-002",
@@ -2726,7 +3103,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-003",
@@ -2816,7 +3201,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "bảng giá 2024",
+  "priceLastVerified": "2024"
  },
  {
   "id": "nc-004",
@@ -2893,7 +3291,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-005",
@@ -2978,7 +3384,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnamtourism, Vinpearl 12/2024, Finhay 2026",
+  "priceLastVerified": "2024-12"
  },
  {
   "id": "nc-006",
@@ -3060,7 +3474,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-007",
@@ -3148,7 +3570,20 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "mia.vn, Vinpearl, Greensm 2/2025",
+  "priceLastVerified": "2025-02"
  },
  {
   "id": "nc-008",
@@ -3227,7 +3662,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-009",
@@ -3304,7 +3747,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "nc-010",
@@ -3383,7 +3834,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-001",
@@ -3459,7 +3918,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-002",
@@ -3535,7 +4002,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-003",
@@ -3603,7 +4078,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-004",
@@ -3670,7 +4153,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-005",
@@ -3735,7 +4226,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-006",
@@ -3799,7 +4298,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-007",
@@ -3865,7 +4372,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-008",
@@ -3935,7 +4450,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-009",
@@ -4004,7 +4527,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-010",
@@ -4073,7 +4604,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-011",
@@ -4139,7 +4678,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "lt-012",
@@ -4206,7 +4753,15 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": null,
+  "servingsMax": null,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-001",
@@ -4280,7 +4835,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines travel guide",
+  "priceLastVerified": null
  },
  {
   "id": "cf-002",
@@ -4357,7 +4922,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-003",
@@ -4432,7 +5012,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-004",
@@ -4504,7 +5094,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-005",
@@ -4587,7 +5187,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines travel guide",
+  "priceLastVerified": null
  },
  {
   "id": "cf-006",
@@ -4662,7 +5277,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-007",
@@ -4728,7 +5353,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-008",
@@ -4808,7 +5443,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-009",
@@ -4886,7 +5531,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-010",
@@ -4967,7 +5622,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Foody",
+  "priceLastVerified": null
  },
  {
   "id": "cf-011",
@@ -5039,7 +5709,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "06:30",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines travel guide",
+  "priceLastVerified": null
  },
  {
   "id": "cf-012",
@@ -5120,7 +5805,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "19:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines travel guide",
+  "priceLastVerified": null
  },
  {
   "id": "cf-013",
@@ -5184,7 +5884,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-014",
@@ -5248,7 +5958,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines travel guide",
+  "priceLastVerified": null
  },
  {
   "id": "cf-015",
@@ -5323,7 +6043,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "19:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "MIA.vn, 12/2026",
+  "priceLastVerified": "2026-12"
  },
  {
   "id": "cf-016",
@@ -5401,7 +6136,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-017",
@@ -5474,7 +6219,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-018",
@@ -5539,7 +6294,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-019",
@@ -5613,7 +6378,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-020",
@@ -5688,7 +6468,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-021",
@@ -5761,7 +6551,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-022",
@@ -5834,7 +6634,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Toplist",
+  "priceLastVerified": null
  },
  {
   "id": "cf-023",
@@ -5913,7 +6723,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-024",
@@ -5980,7 +6800,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-025",
@@ -6058,7 +6888,17 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "cf-026",
@@ -6135,7 +6975,22 @@
    }
   ],
   "rating": null,
-  "reviewCount": null
+  "reviewCount": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "an-001",
@@ -6160,7 +7015,10 @@
   "priceMax": 40000,
   "priceNote": "30.000–40.000đ/phần (VinWonders 07/2025); Vietnam Airlines ghi 10.000–30.000đ/suất",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "07:00",
+   "close": "10:30"
+  },
   "hoursText": "07:00–10:30 và 15:30–18:00 (VinWonders)",
   "highlights": [
    "Bánh căn nóng đổ khuôn đất",
@@ -6218,7 +7076,27 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "10:30"
+   },
+   {
+    "open": "15:30",
+    "close": "18:00"
+   }
+  ],
+  "scheduleSource": "VinWonders",
+  "mealTypes": [
+   "breakfast",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-002",
@@ -6291,7 +7169,18 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-003",
@@ -6364,7 +7253,18 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack",
+   "late-night"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-004",
@@ -6433,7 +7333,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "11:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-005",
@@ -6501,7 +7417,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-006",
@@ -6526,7 +7458,10 @@
   "priceMax": null,
   "priceNote": null,
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "06:00",
+   "close": "12:00"
+  },
   "hoursText": "06:00–12:00 và 14:30–18:00 (VinWonders)",
   "highlights": [
    "Chén xíu mại nóng hợp trời lạnh"
@@ -6571,7 +7506,26 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "12:00"
+   },
+   {
+    "open": "14:30",
+    "close": "18:00"
+   }
+  ],
+  "scheduleSource": "VinWonders",
+  "mealTypes": [
+   "breakfast"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "an-007",
@@ -6596,7 +7550,10 @@
   "priceMax": 50000,
   "priceNote": "12.000–50.000đ/suất (Vietnam Airlines; Mia.vn)",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "06:00",
+   "close": "21:00"
+  },
   "hoursText": "06:00–21:00 theo Vietnam Airlines và Mia.vn; OSM ghi 06:00–10:00",
   "highlights": [
    "Có thể ăn cả buổi tối"
@@ -6643,7 +7600,22 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": "Vietnam Airlines, Mia.vn",
+  "mealTypes": [
+   "breakfast"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines; Mia.vn",
+  "priceLastVerified": null
  },
  {
   "id": "an-008",
@@ -6721,7 +7693,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "pot",
+  "servingsMin": 2,
+  "servingsMax": 4,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-009",
@@ -6785,7 +7773,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "pot",
+  "servingsMin": 2,
+  "servingsMax": 4,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-010",
@@ -6860,7 +7864,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "10:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "pot",
+  "servingsMin": 2,
+  "servingsMax": 4,
+  "priceSource": "VnExpress 2022",
+  "priceLastVerified": "2022"
  },
  {
   "id": "an-011",
@@ -6933,7 +7953,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "11:30",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "dish",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 06/2025",
+  "priceLastVerified": "2025-06"
  },
  {
   "id": "an-012",
@@ -6957,7 +7993,10 @@
   "priceMax": 18000,
   "priceNote": "5.000–18.000đ/cái (Mia.vn 08/2026)",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "14:00",
+   "close": "18:30"
+  },
   "hoursText": "14:00–18:30 (Mia.vn 2026); VinWonders ghi 14:00–19:00",
   "highlights": [
    "Bánh nướng trên bếp than"
@@ -7005,7 +8044,22 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "14:00",
+    "close": "18:30"
+   }
+  ],
+  "scheduleSource": "Mia.vn 2026",
+  "mealTypes": [
+   "snack"
+  ],
+  "priceUnit": "item",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 08/2026",
+  "priceLastVerified": "2026-08"
  },
  {
   "id": "an-013",
@@ -7075,7 +8129,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "12:30",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack",
+   "late-night"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 08/2026",
+  "priceLastVerified": "2026-08"
  },
  {
   "id": "an-014",
@@ -7148,7 +8218,22 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "16:00",
+    "close": "20:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack"
+  ],
+  "priceUnit": "item",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 08/2026",
+  "priceLastVerified": "2026-08"
  },
  {
   "id": "an-015",
@@ -7214,7 +8299,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "11:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 02/2026",
+  "priceLastVerified": "2026-02"
  },
  {
   "id": "an-016",
@@ -7290,7 +8392,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "09:30",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 07/2025",
+  "priceLastVerified": "2025-07"
  },
  {
   "id": "an-017",
@@ -7352,7 +8471,19 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "lunch",
+   "dinner",
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mytour, 2024",
+  "priceLastVerified": "2024"
  },
  {
   "id": "an-018",
@@ -7417,7 +8548,22 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "10:00",
+    "close": "22:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "dinner"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 12/2025",
+  "priceLastVerified": "2025-12"
  },
  {
   "id": "an-019",
@@ -7483,7 +8629,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "14:00",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "dinner",
+   "late-night"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 12/2025",
+  "priceLastVerified": "2025-12"
  },
  {
   "id": "an-020",
@@ -7550,7 +8712,22 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "16:00",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "dinner"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 12/2025",
+  "priceLastVerified": "2025-12"
  },
  {
   "id": "an-021",
@@ -7614,7 +8791,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "17:00",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "dinner",
+   "late-night"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "VinWonders 12/2025",
+  "priceLastVerified": "2025-12"
  },
  {
   "id": "an-022",
@@ -7683,7 +8876,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "17:30",
+    "close": "00:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "an-023",
@@ -7752,7 +8961,18 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "dinner",
+   "late-night"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 2023",
+  "priceLastVerified": "2023"
  },
  {
   "id": "an-024",
@@ -7822,7 +9042,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:30",
+    "close": "14:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "lunch"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines",
+  "priceLastVerified": null
  },
  {
   "id": "an-025",
@@ -7892,7 +9128,22 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines",
+  "priceLastVerified": null
  },
  {
   "id": "an-026",
@@ -7957,7 +9208,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "19:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines",
+  "priceLastVerified": null
  },
  {
   "id": "an-027",
@@ -8024,7 +9292,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "09:30"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines",
+  "priceLastVerified": null
  },
  {
   "id": "an-028",
@@ -8090,7 +9375,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "06:00",
+    "close": "20:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "breakfast",
+   "lunch",
+   "dinner"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines",
+  "priceLastVerified": null
  },
  {
   "id": "an-029",
@@ -8163,7 +9465,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "09:00",
+    "close": "21:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack",
+   "dessert"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "an-030",
@@ -8231,7 +9549,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "15:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack",
+   "dessert"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-001",
@@ -8321,7 +9655,19 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "dinner",
+   "snack",
+   "late-night"
+  ],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Vietnam Airlines",
+  "priceLastVerified": null
  },
  {
   "id": "dem-002",
@@ -8345,7 +9691,10 @@
   "priceMax": null,
   "priceNote": null,
   "isFree": true,
-  "hours": null,
+  "hours": {
+   "open": "19:00",
+   "close": "22:00"
+  },
   "hoursText": "Thứ Bảy và Chủ nhật, 19:00–22:00 (Nhân Dân 04/2024); nên kiểm tra lịch hiện tại",
   "highlights": [
    "Biểu diễn âm nhạc trước rạp 3/4",
@@ -8391,7 +9740,24 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "19:00",
+    "close": "22:00",
+    "days": [
+     6,
+     0
+    ]
+   }
+  ],
+  "scheduleSource": "Nhân Dân 04/2024",
+  "mealTypes": [],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-003",
@@ -8465,7 +9831,18 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "snack",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-004",
@@ -8536,7 +9913,18 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-006",
@@ -8609,7 +9997,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "17:00",
+    "close": "01:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-007",
@@ -8672,7 +10076,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "17:00",
+    "close": "02:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-008",
@@ -8741,7 +10161,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "16:20",
+    "close": "00:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-009",
@@ -8804,7 +10240,15 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [],
+  "priceUnit": "person",
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": "Mia.vn 06/2025",
+  "priceLastVerified": "2025-06"
  },
  {
   "id": "dem-010",
@@ -8870,7 +10314,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "17:00",
+    "close": "01:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-011",
@@ -8932,7 +10392,23 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": [
+   {
+    "open": "18:00",
+    "close": "01:00"
+   }
+  ],
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  },
  {
   "id": "dem-012",
@@ -8987,6 +10463,17 @@
    }
   ],
   "lastChecked": "2026-12-19",
-  "rating": null
+  "rating": null,
+  "schedule": null,
+  "scheduleSource": null,
+  "mealTypes": [
+   "drink",
+   "late-night"
+  ],
+  "priceUnit": null,
+  "servingsMin": 1,
+  "servingsMax": 1,
+  "priceSource": null,
+  "priceLastVerified": null
  }
 ]
