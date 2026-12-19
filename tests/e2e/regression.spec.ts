@@ -90,6 +90,9 @@ test.describe('without service worker', () => {
     await page.route(/\/assets\/(SafePlaceMap|PlaceMap|leaflet)[^/]*\.js$/, (r) => r.abort())
     await page.goto('./ban-do/')
     await expect(page.getByText('Bản đồ chưa tải được')).toBeVisible({ timeout: 10_000 })
+    // On phones the list sits behind the "Danh sách" toggle.
+    const toggle = page.getByRole('button', { name: /^Danh sách \(\d+\)/ })
+    if (await toggle.isVisible()) await toggle.click()
     await expect(page.getByRole('button', { name: /Xem .* trên bản đồ/ }).first()).toBeVisible()
   })
 })
