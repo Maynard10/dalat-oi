@@ -83,3 +83,25 @@ Lint, build, Vitest và E2E vì vậy chạy trên GitHub Actions (Ubuntu). Ở 
   - giá dạng số 55/119
   - có phí nhưng chưa biết giá 39
   - rating 0, không bịa
+
+### Phase 3 – Vận hành (xong)
+- Bản đồ:
+  - lỗi khi hiển thị (`SafePlaceMap`, error boundary) hoặc không tải được chunk (`LazyPlaceMap`) chỉ hiện thông báo trong khung bản đồ;
+  - danh sách, bộ lọc và lịch trình vẫn hoạt động.
+- Thời tiết:
+  - cache localStorage 30 phút;
+  - API lỗi thì dùng bản gần nhất (≤ 6 giờ), trang vẫn ghi giờ cập nhật thật.
+- Service worker:
+  - version theo từng build (hash của index.html, gắn trong `prerender.mjs`), nên mỗi lần deploy xóa cache cũ;
+  - ảnh dùng stale-while-revalidate; chỉ cache trang trả 200;
+  - đăng ký với `updateViaCache: 'none'`.
+- Analytics (`src/services/analytics.ts`):
+  - tắt mặc định, chỉ gửi khi build có `VITE_ANALYTICS_ENDPOINT`;
+  - tôn trọng Do Not Track/GPC; chỉ giữ thuộc tính trong danh sách cho phép, không vị trí, không định danh;
+  - event: search, plan_generated, favorite_toggle, add_to_trip, share, pdf_export, directions.
+- Bundle: các trang, bản đồ (Leaflet), PDF (jsPDF) và phần dưới màn hình đầu đã lazy-load từ trước.
+
+### Phase 4 – E2E bổ sung (`tests/e2e/regression.spec.ts`)
+- Ca báo lỗi 150k/2 người/đi bộ; ghim vượt ngân sách có cảnh báo; lẩu tính theo nồi; tìm "banh can", "lau ga la e", "cf chill".
+- Bản đồ lỗi thì danh sách vẫn chạy; link chia sẻ mở đúng lịch trình; tải trực tiếp mọi URL.
+- Kiểm tra tràn ngang và chụp ảnh ở 360/390/430/768/1440/1920 px. Ảnh nằm trong artifact `playwright-report` của CI, thư mục `test-results/screens`.

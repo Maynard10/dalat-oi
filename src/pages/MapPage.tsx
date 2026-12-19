@@ -1,6 +1,6 @@
 import { ExternalLink, List, LocateFixed, Map as MapIcon } from 'lucide-react'
 import { MapBoundary } from '../features/map/MapBoundary'
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { Suspense, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { PlaceCard } from '../components/place/PlaceCard'
 import { Seo } from '../components/Seo'
@@ -12,9 +12,9 @@ import { useT } from '../i18n/useT'
 import { useLocation as useGeo } from '../stores/location'
 import type { Category } from '../types/place'
 import { distanceKm, formatDistance } from '../utils/geo'
+import PlaceMap from '../features/map/LazyPlaceMap'
 import { directionsUrl } from '../utils/maps'
 
-const PlaceMap = lazy(() => import('../features/map/PlaceMap'))
 const RADII = [1, 3, 5, 10]
 
 export default function MapPage() {

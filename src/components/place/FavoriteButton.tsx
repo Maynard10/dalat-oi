@@ -2,6 +2,7 @@ import { Heart } from 'lucide-react'
 import { motion, useReducedMotion } from 'motion/react'
 import { useT } from '../../i18n/useT'
 import { useFavorites } from '../../stores/favorites'
+import { track } from '../../services/analytics'
 import { toast } from '../ui/toast'
 
 interface Props {
@@ -21,6 +22,7 @@ export function FavoriteButton({ placeId, placeName, variant = 'overlay', classN
     e.preventDefault()
     e.stopPropagation()
     const now = toggle(placeId)
+    track('favorite_toggle', { placeId, on: now })
     toast(now ? t.pick(`Đã lưu “${placeName}” vào Muốn đi`, `Saved “${placeName}”`) : t.pick('Đã bỏ khỏi danh sách yêu thích', 'Removed from saved'))
   }
 

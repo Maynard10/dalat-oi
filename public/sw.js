@@ -1,5 +1,7 @@
 /* Đà Lạt Ơi! service worker: offline shell + cached assets so a saved itinerary opens offline. */
-const VERSION = 'v1'
+// Replaced with a per-build id by scripts/prerender.mjs, so each deploy gets fresh caches and the
+// activate step deletes the previous deploy's JS, CSS and pages.
+const VERSION = '__BUILD_ID__'
 const SHELL = `dalatoi-shell-${VERSION}`
 const ASSETS = `dalatoi-assets-${VERSION}`
 const BASE = new URL('./', self.location).pathname
@@ -28,8 +30,11 @@ self.addEventListener('fetch', (e) => {
     e.respondWith(
       fetch(req)
         .then((res) => {
-          const copy = res.clone()
-          caches.open(SHELL).then((c) => c.put(req, copy))
+          // Only keep real pages, never a 404 or an error page.
+          if (res.ok) {
+            const copy = res.clone()
+            caches.open(SHELL).then((c) => c.put(req, copy))
+          }
           return res
         })
         .catch(() => caches.match(req).then((r) => r || caches.match(BASE))),
@@ -37,8 +42,8 @@ self.addEventListener('fetch', (e) => {
     return
   }
 
-  // Hashed build assets, images, fonts: cache first.
-  if (/\/(assets|images|fonts|icons)\//.test(url.pathname)) {
+  // Hashed build assets and fonts never change under the same URL: cache first.
+  if (/\/(assets|fonts)\//.test(url.pathname)) {
     e.respondWith(
       caches.match(req).then(
         (hit) =>
@@ -50,6 +55,25 @@ self.addEventListener('fetch', (e) => {
             }
             return res
           }),
+      ),
+    )
+    return
+  }
+
+  // Images and icons keep their file names when replaced: serve the cached copy, refresh it in the background.
+  if (/\/(images|icons)\//.test(url.pathname)) {
+    e.respondWith(
+      caches.open(ASSETS).then((c) =>
+        c.match(req).then((hit) => {
+          const fresh = fetch(req)
+            .then((res) => {
+              if (res.ok) c.put(req, res.clone())
+              return res
+            })
+            .catch(() => hit)
+          if (hit) e.waitUntil(fresh)
+          return hit || fresh
+        }),
       ),
     )
   }

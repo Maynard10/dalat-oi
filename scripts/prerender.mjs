@@ -7,6 +7,7 @@
  * Direct visits/reloads of these URLs return 200 instead of going through 404.html.
  */
 import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -118,3 +119,14 @@ writeFileSync(
 )
 if (!existsSync(join(dist, '404.html'))) console.warn('warning: dist/404.html missing')
 console.log(`prerendered ${urls.length + 1} pages, sitemap with ${urls.length} URLs`)
+
+// Stamp the service worker with this build's id (hash of the built entry HTML, which names every hashed
+// asset). A new deploy therefore installs a new worker that drops the old caches.
+{
+  const swFile = join(dist, 'sw.js')
+  const sw = readFileSync(swFile, 'utf8')
+  if (!sw.includes('__BUILD_ID__')) throw new Error('sw.js has no __BUILD_ID__ placeholder')
+  const id = createHash('sha256').update(template).digest('hex').slice(0, 10)
+  writeFileSync(swFile, sw.replace('__BUILD_ID__', id))
+  console.log(`sw.js version ${id}`)
+}

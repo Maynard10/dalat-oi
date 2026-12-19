@@ -1,7 +1,7 @@
 import { LayoutGrid, List, Map as MapIcon, SlidersHorizontal } from 'lucide-react'
 import { MapBoundary } from '../features/map/MapBoundary'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { Suspense, useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { PlaceCard } from '../components/place/PlaceCard'
 import { Seo } from '../components/Seo'
@@ -13,9 +13,10 @@ import { activeCount, applyFilters, parseFilters, toParams, type Filters, type S
 import { FilterPanel } from '../features/explore/FilterPanel'
 import { SearchBox } from '../features/search/SearchBox'
 import { useT } from '../i18n/useT'
+import PlaceMap from '../features/map/LazyPlaceMap'
+import { track } from '../services/analytics'
 import { useLocation as useGeo } from '../stores/location'
 
-const PlaceMap = lazy(() => import('../features/map/PlaceMap'))
 
 const PAGE = 24
 
@@ -43,6 +44,14 @@ export default function ExplorePage() {
   }, [f.q, results])
   const approximate = useMemo(() => !!f.q.trim() && searchDetailed(f.q, 1).exact.length === 0, [f.q])
   const n = activeCount(f)
+
+  // One event per settled query (not per keystroke).
+  useEffect(() => {
+    const q = f.q.trim()
+    if (!q) return
+    const id = setTimeout(() => track('search', { query: q, results: results.length }), 1200)
+    return () => clearTimeout(id)
+  }, [f.q, results.length])
 
   const singleCat = f.cats.length === 1 ? CATEGORY_BY_ID[f.cats[0]] : null
   const heading = singleCat ? (t.lang === 'en' ? singleCat.en : singleCat.vi) : t.pick('Khám phá Đà Lạt', 'Explore Đà Lạt')

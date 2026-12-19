@@ -1,12 +1,12 @@
-import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import { MapBoundary } from '../map/MapBoundary'
 import { Link } from 'react-router'
 import { Reveal } from '../../components/ui/Reveal'
 import { CATEGORIES } from '../../data/categories'
 import { PLACES } from '../../data/places'
+import PlaceMap from '../map/LazyPlaceMap'
 import { useT } from '../../i18n/useT'
 
-const PlaceMap = lazy(() => import('../map/PlaceMap'))
 
 /** Loads Leaflet only when the section scrolls near the viewport. */
 export function MapTeaser() {

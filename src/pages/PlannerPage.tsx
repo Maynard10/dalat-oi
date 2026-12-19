@@ -1,7 +1,7 @@
 import { Download, ExternalLink, Link2, Map as MapIcon, Plus, RefreshCw, Trash2 } from 'lucide-react'
 import { MapBoundary } from '../features/map/MapBoundary'
 import { AnimatePresence, motion } from 'motion/react'
-import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
+import { Suspense, useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { PlaceCover } from '../components/media/PlaceCover'
 import { copyText } from '../components/place/PlaceActions'
@@ -19,9 +19,10 @@ import { SearchBox } from '../features/search/SearchBox'
 import { useT } from '../i18n/useT'
 import { useTrip } from '../stores/trip'
 import { formatVndFull } from '../utils/format'
+import PlaceMap from '../features/map/LazyPlaceMap'
+import { track } from '../services/analytics'
 import { routeUrl } from '../utils/maps'
 
-const PlaceMap = lazy(() => import('../features/map/PlaceMap'))
 
 export default function PlannerPage() {
   const t = useT()
@@ -65,6 +66,7 @@ export default function PlannerPage() {
     setTimeout(() => {
       const plan = buildPlan(PLACES, opts, pinned, nextSeed)
       setTrip(plan)
+      track('plan_generated', { days: opts.days, people: opts.people, transport: opts.transport, budget: opts.budget, overBudget: analyzeTrip(plan, getPlaceById).overBy > 0 })
       setDay(0)
       setBuilding(false)
       if (sp.get('mau') || sp.get('nhip')) setSp({}, { replace: true })
@@ -86,12 +88,16 @@ export default function PlannerPage() {
     if (navigator.share) {
       try {
         await navigator.share({ title: trip.title, url })
+        track('share', { what: 'trip', method: 'native' })
         return
       } catch (e) {
         if ((e as Error).name === 'AbortError') return
       }
     }
-    if (await copyText(url)) toast(t.pick('Đã sao chép đường dẫn lịch trình', 'Plan link copied'))
+    if (await copyText(url)) {
+      track('share', { what: 'trip', method: 'copy' })
+      toast(t.pick('Đã sao chép đường dẫn lịch trình', 'Plan link copied'))
+    }
   }
 
   const pdf = async () => {
@@ -100,6 +106,7 @@ export default function PlannerPage() {
     try {
       const { exportTripPdf } = await import('../features/planner/exportPdf')
       await exportTripPdf(trip)
+      track('pdf_export', { days: trip.days.length })
     } catch {
       toast(t.pick('Chưa xuất được PDF, hãy thử lại', 'Could not create the PDF, try again'))
     } finally {

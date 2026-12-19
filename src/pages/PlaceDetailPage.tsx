@@ -1,6 +1,6 @@
 import { CalendarClock, Clock, ExternalLink, MapPin, Timer, Users, Wallet } from 'lucide-react'
 import { MapBoundary } from '../features/map/MapBoundary'
-import { lazy, Suspense, useMemo, useState } from 'react'
+import { Suspense, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { Lightbox } from '../components/media/Lightbox'
 import { PlaceCover } from '../components/media/PlaceCover'
@@ -16,9 +16,9 @@ import type { Place } from '../types/place'
 import { priceLabel } from '../utils/format'
 import { formatDistance } from '../utils/geo'
 import { hoursLabel } from '../utils/hours'
+import PlaceMap from '../features/map/LazyPlaceMap'
 import NotFoundPage from './NotFoundPage'
 
-const PlaceMap = lazy(() => import('../features/map/PlaceMap'))
 
 const SCHEMA_TYPE: Record<Place['category'], string> = {
   attraction: 'TouristAttraction',

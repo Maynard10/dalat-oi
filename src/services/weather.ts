@@ -10,17 +10,25 @@ const URL =
   'https://api.open-meteo.com/v1/forecast?latitude=11.9404&longitude=108.4583&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FBangkok&forecast_days=7'
 
 const CACHE_KEY = 'dalatoi:weather'
-const TTL = 20 * 60 * 1000
+/** Open-Meteo updates its model hourly; 30 minutes keeps it fresh without repeat calls on every page. */
+const TTL = 30 * 60 * 1000
+/** If the API is down, the last forecast is still shown (with its own 'updated at' time) for up to 6 hours. */
+const STALE_MAX = 6 * 60 * 60 * 1000
+
+function readCache(): { at: number; data: Weather } | null {
+  try {
+    const c = JSON.parse(localStorage.getItem(CACHE_KEY) ?? 'null')
+    return c && typeof c.at === 'number' && c.data?.current ? c : null
+  } catch {
+    return null
+  }
+}
 
 let inflight: Promise<Weather> | null = null
 
 export async function fetchWeather(): Promise<Weather> {
-  try {
-    const cached = JSON.parse(sessionStorage.getItem(CACHE_KEY) ?? 'null')
-    if (cached && Date.now() - cached.at < TTL) return cached.data
-  } catch {
-    /* ignore */
-  }
+  const cached = readCache()
+  if (cached && Date.now() - cached.at < TTL) return cached.data
   inflight ??= (async () => {
     const ctrl = new AbortController()
     const timer = setTimeout(() => ctrl.abort(), 8000)
@@ -46,8 +54,15 @@ export async function fetchWeather(): Promise<Weather> {
         })),
         rainChanceToday: j.daily.precipitation_probability_max[0] ?? 0,
       }
-      sessionStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), data }))
+      try {
+        localStorage.setItem(CACHE_KEY, JSON.stringify({ at: Date.now(), data }))
+      } catch {
+        /* storage full or blocked: still return the data */
+      }
       return data
+    } catch (e) {
+      if (cached && Date.now() - cached.at < STALE_MAX) return cached.data
+      throw e
     } finally {
       clearTimeout(timer)
       inflight = null

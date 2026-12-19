@@ -4,6 +4,7 @@ import { useTrip } from '../../stores/trip'
 import type { Place } from '../../types/place'
 import { directionsUrl } from '../../utils/maps'
 import { toast } from '../ui/toast'
+import { track } from '../../services/analytics'
 import { FavoriteButton } from './FavoriteButton'
 
 export async function copyText(text: string): Promise<boolean> {
@@ -35,18 +36,23 @@ export function PlaceActions({ place }: { place: Place }) {
     if (navigator.share) {
       try {
         await navigator.share(data)
+        track('share', { what: 'place', method: 'native' })
         return
       } catch (e) {
         if ((e as Error).name === 'AbortError') return
       }
     }
-    if (await copyText(url)) toast(t('common.copied'))
+    if (await copyText(url)) {
+      track('share', { what: 'place', method: 'copy' })
+      toast(t('common.copied'))
+    }
   }
   const onCopy = async () => {
     if (await copyText(url)) toast(t('common.copied'))
   }
   const onAdd = () => {
     const r = addPlace(place.id)
+    if (r !== 'exists') track('add_to_trip', { placeId: place.id })
     if (r === 'added') toast(t.pick(`Đã thêm vào ngày cuối của lịch trình`, 'Added to the last day of your plan'))
     else if (r === 'pinned')
       toast(t.pick('Đã ghim, địa điểm sẽ được ưu tiên khi bạn tạo lịch trình', 'Pinned: it will be included when you build a plan'))
@@ -55,7 +61,7 @@ export function PlaceActions({ place }: { place: Place }) {
 
   return (
     <div className="flex flex-wrap gap-2">
-      <a href={directionsUrl(place)} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+      <a href={directionsUrl(place)} target="_blank" rel="noopener noreferrer" className="btn btn-primary" onClick={() => track('directions', { placeId: place.id })}>
         <Navigation className="h-4 w-4" aria-hidden="true" />
         {t.pick('Chỉ đường bằng Google Maps', 'Directions in Google Maps')}
       </a>
