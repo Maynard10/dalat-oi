@@ -83,10 +83,41 @@ tests/e2e       Playwright
    - Phải có ít nhất một nguồn trong `sources`.
    - Không có giá hoặc giờ đã xác minh thì để `null`.
    - Luôn để `rating` là `null`.
-2. `npm run data:build`: gộp vào `src/data/places.json`, loại trùng và giữ nguyên ID cũ.
+2. `npm run data:build`: gộp vào `src/data/places.json`, loại trùng và giữ nguyên ID cũ, rồi chạy `scripts/enrich-data.mjs`.
+   - Script này suy ra đơn vị giá, nguồn và ngày của giá, loại bữa ăn và giờ mở cửa theo ca.
+   - Nguồn đầu vào: `priceNote` và `hoursText` đã có nguồn, cùng các chỉnh tay trong `research/enrichment.json`.
 3. `npm run images`: tải ảnh Commons đã khai báo, chuyển sang WebP và ghi giấy phép. Chỉ nhận CC0, PD, CC BY, CC BY-SA.
-4. `npm run data:validate`: kiểm tra thiếu trường, trùng tên, slug hoặc ID, tọa độ ngoài khu vực Đà Lạt, và ảnh thiếu.
+4. `npm run data:validate`: kiểm tra thiếu trường, trùng tên, slug hoặc ID, tọa độ ngoài khu vực Đà Lạt, và ảnh thiếu, rồi chạy audit ở chế độ nghiêm ngặt (CI dừng nếu có lỗi).
+   - `npm run data:audit` ghi báo cáo đầy đủ, gồm độ phủ và cảnh báo, vào `research/data-audit.md`.
 5. `node scripts/credits-md.mjs`: cập nhật `IMAGE_CREDITS.md`.
+
+## Cách tính chi phí lịch trình
+
+- Ngân sách là giới hạn cứng, tính theo người cho mỗi ngày.
+  - Gồm ăn uống và vé; không gồm lưu trú và di chuyển.
+  - Mỗi lựa chọn luôn chừa tiền cho các bữa chính còn lại. Nếu thiếu tiền thì đổi sang nơi rẻ hơn hoặc bỏ điểm tùy chọn.
+- Điểm bạn ghim không bao giờ bị bỏ. Nếu riêng chúng đã vượt ngân sách, trang hiện số tiền vượt của từng ngày.
+- Giá có đơn vị (`priceUnit`):
+  - người, món: theo đầu người;
+  - cái: 2 cái mỗi người;
+  - nồi: mặc định 3 người/nồi. Các quán lẩu đã chỉnh tay dùng giả định 2–4 người/nồi (nguồn VnExpress chỉ nói một nồi đủ cho 2 người), nên nhóm 2 người tính 1 nồi, nhóm 6 người tính 2 nồi;
+  - phòng: 2 người; nhóm, xe: 4 người.
+  - Ví dụ: lẩu 250.000đ/nồi cho 2 người là 125.000đ/người, không phải 250.000đ/người.
+- Nơi chưa có giá được ước tính và luôn ghi rõ là ước tính.
+  - Cách ước tính: lấy trung vị của nơi cùng loại (cần ít nhất 3 mẫu), nếu không thì dùng mức mặc định theo bữa.
+  - Mức mặc định: sáng 35k, trưa 60k, tối 80k; ăn vặt, tráng miệng, đồ uống 25k.
+- Thời gian và quãng đường di chuyển là ước tính: khoảng cách đường chim bay nhân hệ số đường phố, chưa phải định tuyến thật.
+  - Giới hạn mỗi chặng: đi bộ 1,2 km (chỉnh được), xe máy 20 km, ô tô 25 km.
+- Giờ mở cửa có thể nhiều ca (nghỉ trưa), qua nửa đêm hoặc theo thứ.
+  - Khi các nguồn ghi khác nhau, lịch trình chỉ dùng khoảng giờ mà mọi nguồn đều nói đang mở.
+
+## Phân tích sử dụng (tùy chọn)
+
+Mặc định website không gửi dữ liệu sử dụng đi đâu.
+
+- Muốn bật: build với `VITE_ANALYTICS_ENDPOINT` trỏ tới máy chủ thống kê của bạn (ví dụ Plausible hoặc Umami tự host).
+- Trình duyệt bật Do Not Track hoặc Global Privacy Control thì không gửi.
+- Không bao giờ gửi vị trí hay thông tin định danh.
 
 ## Deploy
 
