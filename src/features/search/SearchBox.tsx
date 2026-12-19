@@ -7,7 +7,7 @@ import { placePath } from '../../components/place/PlaceCard'
 import { CATEGORY_BY_ID } from '../../data/categories'
 import { useT } from '../../i18n/useT'
 import type { Place } from '../../types/place'
-import { searchPlaces } from './search'
+import { searchDetailed } from './search'
 
 interface Props {
   value?: string
@@ -32,7 +32,10 @@ export function SearchBox({ value, onChange, onSubmit, onPick, placeholder, size
   const [active, setActive] = useState(-1)
   const id = useId()
   const inputRef = useRef<HTMLInputElement>(null)
-  const results = useMemo(() => (q.trim().length >= 1 ? searchPlaces(q, 6) : []), [q])
+  const found = useMemo(() => (q.trim().length >= 1 ? searchDetailed(q, 6) : { exact: [], related: [] }), [q])
+  // Exact matches only; close spellings appear (labelled) when nothing matches exactly.
+  const approximate = found.exact.length === 0 && found.related.length > 0
+  const results = approximate ? found.related : found.exact
 
   const pick = (p: Place) => {
     setOpen(false)
@@ -131,7 +134,13 @@ export function SearchBox({ value, onChange, onSubmit, onPick, placeholder, size
             exit={{ opacity: 0, y: -4, transition: { duration: 0.12 } }}
             transition={{ duration: 0.2 }}
             className="absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-2xl bg-raised p-1.5 text-left text-ink shadow-[0_24px_60px_-20px_rgb(0_0_0/0.4),0_0_0_1px_var(--line)]"
+            aria-label={approximate ? t.pick('Gợi ý gần đúng', 'Close matches') : t.pick('Kết quả', 'Results')}
           >
+            {approximate && (
+              <li role="presentation" className="px-3 pb-1 pt-2 text-xs font-medium text-muted">
+                {t.pick('Không có kết quả khớp chính xác, gợi ý gần đúng:', 'No exact match, close matches:')}
+              </li>
+            )}
             {results.length === 0 && <li className="px-4 py-3 text-sm text-muted">{t('search.noResults')}</li>}
             {results.map((p, i) => {
               const cat = CATEGORY_BY_ID[p.category]

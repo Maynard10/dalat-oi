@@ -8,6 +8,7 @@ import { Seo } from '../components/Seo'
 import { Sheet } from '../components/ui/Sheet'
 import { CATEGORY_BY_ID } from '../data/categories'
 import { PLACES } from '../data/places'
+import { searchDetailed } from '../features/search/search'
 import { activeCount, applyFilters, parseFilters, toParams, type Filters, type SortKey, type ViewMode } from '../features/explore/filters'
 import { FilterPanel } from '../features/explore/FilterPanel'
 import { SearchBox } from '../features/search/SearchBox'
@@ -34,6 +35,13 @@ export default function ExplorePage() {
     setSp(toParams({ ...f, ...patch }), { replace: true, preventScrollReset: true })
   }
   const results = useMemo(() => applyFilters(PLACES, f, user), [f, user])
+  // Close-but-not-exact matches are shown apart from the results, never mixed into them.
+  const related = useMemo(() => {
+    if (!f.q.trim()) return []
+    const shown = new Set(results.map((p) => p.id))
+    return searchDetailed(f.q, 12).related.filter((p) => !shown.has(p.id)).slice(0, 6)
+  }, [f.q, results])
+  const approximate = useMemo(() => !!f.q.trim() && searchDetailed(f.q, 1).exact.length === 0, [f.q])
   const n = activeCount(f)
 
   const singleCat = f.cats.length === 1 ? CATEGORY_BY_ID[f.cats[0]] : null
@@ -67,6 +75,12 @@ export default function ExplorePage() {
           />
         </div>
       </header>
+
+      {approximate && results.length > 0 && (
+        <p className="mt-6 rounded-xl bg-surface px-4 py-3 text-sm text-muted" role="status">
+          {t.pick(`Không có nơi nào khớp chính xác “${f.q}”. Dưới đây là kết quả gần đúng.`, `Nothing matches “${f.q}” exactly. Showing close matches.`)}
+        </p>
+      )}
 
       <div className="sticky top-16 z-30 -mx-5 mt-8 flex flex-wrap items-center gap-3 border-b border-line bg-bg/95 px-5 py-3 backdrop-blur md:top-[4.5rem] md:mx-0 md:px-0">
         <button type="button" className="btn btn-ghost lg:hidden" onClick={() => setSheet(true)} aria-haspopup="dialog">
@@ -167,6 +181,17 @@ export default function ExplorePage() {
                 ))}
               </AnimatePresence>
             </motion.ul>
+          )}
+          {related.length > 0 && results.length > 0 && (
+            <aside className="mt-14 border-t border-line pt-8" aria-labelledby="related-title" data-testid="related-results">
+              <h2 id="related-title" className="font-display text-2xl">{t.pick('Gợi ý liên quan', 'Related suggestions')}</h2>
+              <p className="mt-1 text-sm text-muted">{t.pick('Không khớp hoàn toàn với từ khóa, nhưng có thể bạn quan tâm.', 'Not an exact match, but possibly relevant.')}</p>
+              <div className="mt-4">
+                {related.map((p) => (
+                  <PlaceCard key={p.id} place={p} variant="row" />
+                ))}
+              </div>
+            </aside>
           )}
           {results.length > limit && (
             <div className="mt-12 text-center">
