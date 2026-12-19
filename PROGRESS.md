@@ -42,3 +42,20 @@ Lint, build, Vitest và E2E vì vậy chạy trên GitHub Actions (Ubuntu). Ở 
 - Chưa có điểm đánh giá: không tìm được nguồn cho phép tái sử dụng.
 - Danh mục về đêm và lưu trú mới vừa đủ chỉ tiêu tối thiểu.
 - Thời gian di chuyển trong lịch trình chỉ là ước tính theo đường chim bay. Lộ trình thực tế xem qua link Google Maps.
+
+## Đợt sửa lỗi 12/2026 (theo báo cáo kiểm thử thực tế)
+
+### Phase 1 – Thuật toán (xong)
+- Ngân sách là ràng buộc cứng: mỗi lựa chọn chừa tiền cho các bữa chính còn lại (theo quán rẻ nhất chưa dùng); điểm tùy chọn bị bỏ thay vì vượt; nếu không có bữa chính vừa túi tiền thì quay lui bỏ điểm tham quan ngay trước để tìm lại; sau cùng đổi sang nơi rẻ hơn hoặc bỏ điểm tùy chọn. Điểm ghim không bao giờ bị bỏ.
+- `analyzeTrip` tính lại sau mỗi chỉnh sửa: tổng theo ngày và cả chuyến, phần trăm, số tiền còn lại hoặc vượt, chặng quá xa, giờ đóng cửa, bữa chính sai loại. Giao diện có thanh ngân sách và cảnh báo số tiền vượt.
+- Bữa ăn: trường `mealTypes` (breakfast, lunch, dinner, snack, dessert, drink, late-night). Bữa chính chỉ nhận quán phục vụ bữa đó; kem, chè, sữa đậu nành vào mục "Ăn vặt, tráng miệng".
+- Giá theo đơn vị: `priceUnit` (person, dish, item, pot, group, room, vehicle), `servingsMin/Max`, `priceSource`, `priceLastVerified`. Lẩu 668 cho 2 người: 250.000đ/nồi → 125.000đ/người.
+- Giá chưa biết: ước tính theo trung vị subcategory/loại bữa (≥ 3 mẫu) hoặc mức mặc định, luôn ghi "ước tính".
+- Di chuyển: giới hạn mỗi chặng theo phương tiện (đi bộ 1,2 km, xe máy 20 km, ô tô 25 km, chỉnh được), đi bộ giữ trong bán kính quanh nơi ở, phạt quay ngược hướng, mỗi ngày (xe) gom quanh một khu.
+- Giờ mở cửa: `schedule` nhiều ca/ngày, nghỉ trưa, qua nửa đêm, theo thứ trong tuần; kiểm tra cả thời lượng ghé, chờ tới giờ mở khi tính lại.
+- Tìm kiếm: chia khớp chính xác (tên, loại, phong cách, tags) và gợi ý liên quan (tách riêng), từ đồng nghĩa (cf → cà phê, chill → yên tĩnh…), không còn trả hostel/đồi cho "banh can".
+- Link chia sẻ được kiểm tra và giới hạn giá trị (dữ liệu từ URL là không tin cậy).
+
+### Kiểm thử
+- 92 unit test, gồm test hồi quy cho từng lỗi đã báo và 1.000 lịch trình ngẫu nhiên (`tests/unit/planner-fuzz.test.ts`, đổi số lượng bằng `FUZZ_CASES`).
+- Kết quả fuzz: 3.920 ngày, 252 ngày vượt ngân sách. Tất cả đều có cảnh báo, không còn điểm tùy chọn nào để bỏ. Toàn bộ thuộc chuyến dài (5–7 ngày) với ngân sách thấp: dữ liệu chỉ có 30 quán ăn và không xếp trùng, nên các quán rẻ hết dần.

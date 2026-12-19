@@ -4,7 +4,7 @@ import { calcTripCost } from '../../src/features/guide/cost'
 import { buildPlan, dayTotals } from '../../src/features/planner/plan'
 import { decodeTrip, encodeTrip } from '../../src/features/planner/share'
 import { DEFAULT_OPTIONS } from '../../src/features/planner/types'
-import { isWithinHours } from '../../src/utils/hours'
+import { fitsShifts, shiftsOf } from '../../src/utils/hours'
 
 describe('buildPlan', () => {
   const trip = buildPlan(PLACES, { ...DEFAULT_OPTIONS, days: 3 }, [], 7)
@@ -25,7 +25,8 @@ describe('buildPlan', () => {
     for (const s of stops) {
       const p = getPlaceById(s.placeId)
       expect(p).toBeDefined()
-      if (p?.hours) expect(isWithinHours(p.hours, s.start + 5)).toBe(true)
+      const shifts = p && shiftsOf(p)
+      if (shifts) expect(fitsShifts(shifts, s.start, Math.min(s.duration, 60), null)).toBe(true)
     }
   })
   it('includes meals each day', () => {
