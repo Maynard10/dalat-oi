@@ -71,7 +71,7 @@ export function PlannerForm({ o, set, onBuild, building }: { o: PlanOptions; set
           >
             {LEG_CHOICES[o.transport].map((km) => (
               <option key={km} value={km}>
-                {String(km).replace('.', t.lang === 'en' ? '.' : ',')} km{km === DEFAULT_MAX_LEG_KM[o.transport] ? L(' (mặc định)', ' (default)') : ''}
+                {String(km).replace('.', t.lang === 'en' ? '.' : ',')} km
               </option>
             ))}
           </select>
