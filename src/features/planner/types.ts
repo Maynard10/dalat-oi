@@ -4,7 +4,7 @@ import type { TravelMode } from '../../utils/geo'
 export type Interest = 'food' | 'photo' | 'nature' | 'coffee' | 'relax' | 'explore' | 'clouds' | 'night'
 export type Pace = 'relaxed' | 'balanced' | 'packed'
 export type Slot = 'sunrise' | 'morning' | 'noon' | 'afternoon' | 'evening'
-export type StopKind = 'breakfast' | 'sight' | 'lunch' | 'coffee' | 'dinner' | 'night' | 'clouds' | 'custom'
+export type StopKind = 'breakfast' | 'sight' | 'lunch' | 'coffee' | 'snack' | 'dinner' | 'night' | 'clouds' | 'custom'
 
 export interface PlanOptions {
   days: number
@@ -16,6 +16,8 @@ export interface PlanOptions {
   base: Area
   interests: Interest[]
   pace: Pace
+  /** Longest single leg allowed (straight-line km). Absent = default for the transport. */
+  maxLegKm?: number
 }
 
 export interface TripStop {
@@ -27,9 +29,15 @@ export interface TripStop {
   duration: number
   /** Estimated travel from the previous stop (straight line × detour ÷ average speed). */
   travelMin: number | null
-  /** Per-person cost used for the budget; `costKnown` false when it is a category estimate. */
+  /** Straight-line distance from the previous stop, km. */
+  travelKm?: number | null
+  /** Per-person share used for the budget; `costKnown` false when it is an estimate. */
   cost: number
   costKnown: boolean
+  /** What the whole group pays (a hotpot is shared, so this is not cost × people). */
+  groupCost?: number
+  /** Added by the user: never dropped to save money. */
+  pinned?: boolean
 }
 
 export interface TripDay {

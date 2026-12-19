@@ -4,6 +4,7 @@ import { dayTotals, formatClock } from './plan'
 import type { Trip } from './types'
 
 const KIND_VI: Record<string, string> = {
+  snack: 'Ăn vặt',
   breakfast: 'Ăn sáng',
   sight: 'Tham quan',
   lunch: 'Ăn trưa',
@@ -62,6 +63,7 @@ export async function exportTripPdf(trip: Trip): Promise<void> {
   doc.setTextColor(32, 40, 35)
 
   let grand = 0
+  let grandGroup = 0
   trip.days.forEach((day, di) => {
     ensure(60)
     const date = o.startDate ? new Date(new Date(o.startDate).getTime() + di * 86400000).toLocaleDateString('vi-VN', { weekday: 'long', day: 'numeric', month: 'numeric' }) : ''
@@ -87,8 +89,9 @@ export async function exportTripPdf(trip: Trip): Promise<void> {
       doc.setTextColor(32, 40, 35)
       y += 30 + addr.length * 11
     })
-    const tot = dayTotals(day)
+    const tot = dayTotals(day, o.people)
     grand += tot.cost
+    grandGroup += tot.group
     ensure(24)
     doc.setFontSize(10)
     doc.setFont('BVP', 'bold')
@@ -101,7 +104,7 @@ export async function exportTripPdf(trip: Trip): Promise<void> {
   doc.line(M, y, W - M, y)
   y += 20
   doc.setFontSize(12)
-  doc.text(`Tổng ăn uống, vé: ${formatVndFull(grand)}/người · ${formatVndFull(grand * o.people)} cho ${o.people} người`, M, y)
+  doc.text(`Tổng ăn uống, vé: ${formatVndFull(grand)}/người · ${formatVndFull(grandGroup)} cho ${o.people} người`, M, y)
   y += 18
   doc.setFont('BVP', 'normal')
   doc.setFontSize(8.5)

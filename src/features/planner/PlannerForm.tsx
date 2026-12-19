@@ -6,7 +6,10 @@ import { useTrip } from '../../stores/trip'
 import type { Area } from '../../types/place'
 import type { TravelMode } from '../../utils/geo'
 import { formatVndFull } from '../../utils/format'
+import { DEFAULT_MAX_LEG_KM } from './plan'
 import type { Interest, Pace, PlanOptions } from './types'
+
+const LEG_CHOICES: Record<TravelMode, number[]> = { walk: [0.8, 1.2, 2], motorbike: [10, 20, 30], car: [15, 25, 40] }
 
 export const INTERESTS: [Interest, string, string][] = [
   ['food', 'Ăn uống', 'Food'],
@@ -52,10 +55,25 @@ export function PlannerForm({ o, set, onBuild, building }: { o: PlanOptions; set
         </div>
         <div>
           <label className="label" htmlFor="transport">{L('Phương tiện', 'Transport')}</label>
-          <select id="transport" className="field" value={o.transport} onChange={(e) => set({ transport: e.target.value as TravelMode })}>
+          <select id="transport" className="field" value={o.transport} onChange={(e) => set({ transport: e.target.value as TravelMode, maxLegKm: undefined })}>
             <option value="motorbike">{L('Xe máy', 'Motorbike')}</option>
             <option value="car">{L('Ô tô / taxi', 'Car / taxi')}</option>
             <option value="walk">{L('Đi bộ (gom quanh trung tâm)', 'Walking (central only)')}</option>
+          </select>
+        </div>
+        <div>
+          <label className="label" htmlFor="maxleg">{L('Mỗi chặng tối đa', 'Longest leg')}</label>
+          <select
+            id="maxleg"
+            className="field"
+            value={o.maxLegKm ?? DEFAULT_MAX_LEG_KM[o.transport]}
+            onChange={(e) => set({ maxLegKm: Number(e.target.value) })}
+          >
+            {LEG_CHOICES[o.transport].map((km) => (
+              <option key={km} value={km}>
+                {String(km).replace('.', t.lang === 'en' ? '.' : ',')} km{km === DEFAULT_MAX_LEG_KM[o.transport] ? L(' (mặc định)', ' (default)') : ''}
+              </option>
+            ))}
           </select>
         </div>
       </div>
@@ -65,7 +83,7 @@ export function PlannerForm({ o, set, onBuild, building }: { o: PlanOptions; set
           {L('Ngân sách ăn uống & vé mỗi người/ngày', 'Food & tickets budget per person/day')}: <span className="font-semibold tabular-nums">{formatVndFull(o.budget)}</span>
         </label>
         <input id="budget" type="range" min={150000} max={2000000} step={50000} value={o.budget} onChange={(e) => set({ budget: Number(e.target.value) })} className="w-full accent-[var(--brand)]" />
-        <p className="mt-1 text-xs text-muted">{L('Chưa gồm lưu trú và thuê xe.', 'Excludes lodging and vehicle rental.')}</p>
+        <p className="mt-1 text-xs text-muted">{L('Giới hạn cứng: lịch trình không vượt mức này trừ khi các điểm bạn ghim đã vượt. Chưa gồm lưu trú và thuê xe.', 'Hard limit: the plan stays within it unless your pinned places already exceed it. Excludes lodging and vehicle rental.')}</p>
       </div>
 
       <div>

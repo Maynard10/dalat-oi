@@ -10,7 +10,7 @@ import { Sheet } from '../components/ui/Sheet'
 import { toast } from '../components/ui/toast'
 import { PRESET_PLANS } from '../data/editorial'
 import { getPlaceById, PLACES } from '../data/places'
-import { alternativesFor, buildPlan, dayTotals } from '../features/planner/plan'
+import { alternativesFor, analyzeTrip, buildPlan } from '../features/planner/plan'
 import { PlannerForm } from '../features/planner/PlannerForm'
 import { decodeTrip, encodeTrip } from '../features/planner/share'
 import { Timeline } from '../features/planner/Timeline'
@@ -72,13 +72,8 @@ export default function PlannerPage() {
     }, 450)
   }
 
-  const totals = useMemo(() => {
-    if (!trip) return null
-    const per = trip.days.map(dayTotals)
-    const cost = per.reduce((a, d) => a + d.cost, 0)
-    const unknown = per.reduce((a, d) => a + d.unknown, 0)
-    return { per, cost, unknown, group: cost * trip.options.people }
-  }, [trip])
+  // Recomputed after every edit (reorder, add, swap, remove), so the budget bar is always current.
+  const totals = useMemo(() => (trip ? analyzeTrip(trip, getPlaceById) : null), [trip])
 
   const dayPlaces = trip?.days[day]?.stops.map((s) => getPlaceById(s.placeId)!).filter(Boolean) ?? []
   const replaceUid = replacing
@@ -186,22 +181,7 @@ export default function PlannerPage() {
                   </div>
                 </div>
 
-                {totals && (
-                  <dl className="mt-6 grid grid-cols-2 gap-4 rounded-[1.25rem] bg-forest p-5 text-cream sm:grid-cols-3">
-                    <div>
-                      <dt className="text-sm text-sage">{t.pick('Mỗi người', 'Per person')}</dt>
-                      <dd className="font-display text-2xl tabular-nums">{formatVndFull(totals.cost)}</dd>
-                    </div>
-                    <div>
-                      <dt className="text-sm text-sage">{t.pick(`Cả nhóm ${trip.options.people} người`, `Group of ${trip.options.people}`)}</dt>
-                      <dd className="font-display text-2xl tabular-nums">{formatVndFull(totals.group)}</dd>
-                    </div>
-                    <div className="col-span-2 text-sm text-cream/80 sm:col-span-1">
-                      {t.pick('Ăn uống và vé, chưa gồm lưu trú, xe.', 'Food and tickets; excludes lodging and transport.')}
-                      {totals.unknown > 0 && t.pick(` ${totals.unknown} mục là ước tính.`, ` ${totals.unknown} items are estimates.`)}
-                    </div>
-                  </dl>
-                )}
+                {totals && <BudgetSummary check={totals} people={trip.options.people} budget={trip.options.budget} days={trip.days.length} />}
 
                 <div className="mt-8 flex gap-2 overflow-x-auto no-scrollbar" role="tablist" aria-label={t.pick('Chọn ngày', 'Choose day')}>
                   {trip.days.map((d, i) => (
@@ -305,5 +285,64 @@ export default function PlannerPage() {
         </Link>
       </Sheet>
     </div>
+  )
+}
+
+function BudgetSummary({ check, people, budget, days }: { check: ReturnType<typeof analyzeTrip>; people: number; budget: number; days: number }) {
+  const t = useT()
+  const over = check.overBy > 0
+  const pct = Math.min(100, Math.round(check.used * 100))
+  const overDays = check.days.map((d, i) => ({ d, i })).filter(({ d }) => d.overBy > 0)
+  return (
+    <section className="mt-6 rounded-[1.25rem] bg-forest p-5 text-cream" aria-label={t.pick('Ngân sách', 'Budget')}>
+      <dl className="grid grid-cols-2 gap-4 sm:grid-cols-3">
+        <div>
+          <dt className="text-sm text-sage">{t.pick('Mỗi người', 'Per person')}</dt>
+          <dd className="font-display text-2xl tabular-nums" data-testid="cost-per-person">{formatVndFull(check.cost)}</dd>
+        </div>
+        <div>
+          <dt className="text-sm text-sage">{t.pick(`Cả nhóm ${people} người`, `Group of ${people}`)}</dt>
+          <dd className="font-display text-2xl tabular-nums">{formatVndFull(check.group)}</dd>
+        </div>
+        <div>
+          <dt className="text-sm text-sage">{over ? t.pick('Vượt ngân sách', 'Over budget') : t.pick('Còn lại mỗi người', 'Left per person')}</dt>
+          <dd className={`font-display text-2xl tabular-nums ${over ? 'text-terracotta' : ''}`} data-testid="budget-remaining">
+            {formatVndFull(Math.abs(check.remaining))}
+          </dd>
+        </div>
+      </dl>
+      <div className="mt-4">
+        <div
+          className="h-2.5 overflow-hidden rounded-full bg-cream/15"
+          role="progressbar"
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={pct}
+          aria-label={t.pick('Mức dùng ngân sách', 'Budget used')}
+        >
+          <div className={`h-full rounded-full transition-[width] duration-500 ${over ? 'bg-terracotta' : 'bg-sage'}`} style={{ width: `${pct}%` }} />
+        </div>
+        <p className="mt-2 text-sm text-cream/80">
+          {t.pick(
+            `Đã dùng ${Math.round(check.used * 100)}% ngân sách ${formatVndFull(budget)}/người/ngày × ${days} ngày. Ăn uống và vé, chưa gồm lưu trú, xe.`,
+            `${Math.round(check.used * 100)}% of ${formatVndFull(budget)} per person per day × ${days}. Food and tickets; excludes lodging and transport.`,
+          )}
+          {check.unknown > 0 && t.pick(` ${check.unknown} mục là ước tính.`, ` ${check.unknown} items are estimates.`)}
+        </p>
+      </div>
+      {overDays.length > 0 && (
+        <p className="mt-3 rounded-xl bg-terracotta/20 px-3 py-2 text-sm" role="alert" data-testid="budget-warning">
+          {overDays
+            .map(({ d, i }) =>
+              t.pick(`Ngày ${i + 1} vượt ${formatVndFull(d.overBy)}/người.`, `Day ${i + 1} is ${formatVndFull(d.overBy)} per person over.`),
+            )
+            .join(' ')}{' '}
+          {t.pick(
+            'Các điểm bạn ghim được giữ nguyên; hãy đổi hoặc bỏ bớt một điểm, hoặc tăng ngân sách.',
+            'Your pinned places are kept; swap or remove a stop, or raise the budget.',
+          )}
+        </p>
+      )}
+    </section>
   )
 }

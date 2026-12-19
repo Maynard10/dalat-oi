@@ -1,18 +1,8 @@
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
-import { getPlaceById } from '../data/places'
-import { newUid, retimeDay } from '../features/planner/plan'
-import type { StopKind, Trip } from '../features/planner/types'
-import { typicalCost } from '../utils/format'
-
-const KIND_BY_CATEGORY: Record<string, StopKind> = {
-  food: 'lunch',
-  cafe: 'coffee',
-  nightlife: 'night',
-  viewpoint: 'clouds',
-  attraction: 'sight',
-  stay: 'custom',
-}
+import { getPlaceById, PLACES } from '../data/places'
+import { kindFor, makeStop, retimeDay, stopCost, weekdayOf } from '../features/planner/plan'
+import type { Trip } from '../features/planner/types'
 
 interface TripState {
   trip: Trip | null
@@ -34,7 +24,7 @@ export const useTrip = create<TripState>()(
     (set, get) => {
       const retimeAll = (trip: Trip): Trip => ({
         ...trip,
-        days: trip.days.map((d) => retimeDay(d, getPlaceById, trip.options)),
+        days: trip.days.map((d, i) => retimeDay(d, getPlaceById, trip.options, weekdayOf(trip.options, i))),
       })
       return {
         trip: null,
@@ -53,17 +43,8 @@ export const useTrip = create<TripState>()(
           const p = getPlaceById(placeId)
           if (!p) return 'exists'
           const di = Math.min(dayIdx ?? trip.days.length - 1, trip.days.length - 1)
-          const c = typicalCost(p)
-          const stop = {
-            uid: newUid(),
-            placeId,
-            kind: KIND_BY_CATEGORY[p.category] ?? 'custom',
-            start: 0,
-            duration: Math.min(Math.max(p.durationMin || 60, 30), 180),
-            travelMin: null,
-            cost: c ?? 50_000,
-            costKnown: c != null,
-          }
+          // A snack stall is added as a snack, a hotpot is priced per pot for the group, and it is never dropped.
+          const stop = makeStop(PLACES, p, kindFor(p), trip.options, { pinned: true })
           const days = trip.days.map((d, i) => (i === di ? { stops: [...d.stops, stop] } : d))
           set({ trip: retimeAll({ ...trip, days }) })
           return 'added'
@@ -102,14 +83,15 @@ export const useTrip = create<TripState>()(
           const trip = get().trip
           const p = getPlaceById(placeId)
           if (!trip || !p) return
-          const c = typicalCost(p)
           const days = trip.days.map((d, i) =>
             i !== di
               ? d
               : {
-                  stops: d.stops.map((s) =>
-                    s.uid === uid ? { ...s, placeId, cost: c ?? s.cost, costKnown: c != null } : s,
-                  ),
+                  stops: d.stops.map((s) => {
+                    if (s.uid !== uid) return s
+                    const c = stopCost(PLACES, p, s.kind, trip.options.people)
+                    return { ...s, placeId, cost: c.perPerson, costKnown: c.known, groupCost: c.group }
+                  }),
                 },
           )
           set({ trip: retimeAll({ ...trip, days }) })
