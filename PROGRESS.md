@@ -59,3 +59,27 @@ Lint, build, Vitest và E2E vì vậy chạy trên GitHub Actions (Ubuntu). Ở 
 ### Kiểm thử
 - 92 unit test, gồm test hồi quy cho từng lỗi đã báo và 1.000 lịch trình ngẫu nhiên (`tests/unit/planner-fuzz.test.ts`, đổi số lượng bằng `FUZZ_CASES`).
 - Kết quả fuzz: 3.920 ngày, 252 ngày vượt ngân sách. Tất cả đều có cảnh báo, không còn điểm tùy chọn nào để bỏ. Toàn bộ thuộc chuyến dài (5–7 ngày) với ngân sách thấp: dữ liệu chỉ có 30 quán ăn và không xếp trùng, nên các quán rẻ hết dần.
+
+### Phase 2 – Chuẩn hóa dữ liệu (xong)
+- `scripts/audit-data.mjs` kiểm tra:
+  - dữ liệu thiếu, tọa độ ngoài Đà Lạt, trùng id/slug/tên/tọa độ (quán chung một địa chỉ chỉ là cảnh báo);
+  - giá: đơn vị, giá trị vô lý, min > max, miễn phí mà có giá, miễn phí hay chưa biết giá, nguồn và ngày của giá;
+  - giờ mở cửa: định dạng ca và thứ, `hours` khớp `schedule`;
+  - ảnh: giấy phép và file .webp đủ kích cỡ;
+  - URL nguồn; dữ liệu cũ (kiểm tra > 12 tháng, giá > 2 năm);
+  - lặp từ (bỏ qua từ láy đúng như "xa xa"), khoảng trắng, ngoặc; cấm rating chưa có nguồn.
+- Lệnh:
+  - `npm run data:audit` ghi `research/data-audit.md`;
+  - `npm run data:validate` (CI) dừng khi audit có lỗi.
+- Đã sửa 3 lỗi lặp từ "nên nên".
+- Thêm giờ có cấu trúc cho 10 nơi: 65 → 75/119.
+  - Khi các nguồn ghi khác nhau thì lấy phần giao nhau (giờ mà mọi nguồn đều nói đang mở).
+  - Ví dụ: Miến gà Nga 17:00–00:00.
+- Bộ lọc "Có chỗ đậu xe" tạm ẩn vì mới 3/119 nơi có dữ liệu (ngưỡng hiện bộ lọc: 15 nơi). Link cũ có `do-xe=1` không làm rỗng danh sách.
+- "Đang mở cửa" ghi rõ số nơi đã có giờ xác minh.
+- `npm run data:build` chạy luôn `enrich-data.mjs`.
+- Độ phủ hiện tại:
+  - ảnh đúng địa điểm 28/119
+  - giá dạng số 55/119
+  - có phí nhưng chưa biết giá 39
+  - rating 0, không bịa

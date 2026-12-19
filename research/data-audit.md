@@ -1,0 +1,265 @@
+# Audit dữ liệu địa điểm
+
+Ngày chạy: 2026-12-19. Tổng: 119 địa điểm.
+
+## Độ phủ
+
+- ảnh đúng địa điểm: 28/119
+- giờ mở cửa có cấu trúc: 75/119
+- giá dạng số: 55/119
+- miễn phí (xác nhận): 18/119
+- có phí, chưa biết giá: 39/119
+- chưa biết miễn phí hay không: 7/119
+- chỗ đậu xe (có dữ liệu): 3/119
+- điểm đánh giá: 0/119
+- nguồn giá có ngày: 33/119
+
+## Lỗi (0)
+
+Không có.
+
+## Cảnh báo (228)
+
+- 91 × no photo of this exact place (illustration or postcard cover shown)
+- 39 × paid but price unknown (shown as …)
+- 29 × only one source
+- 23 × opening hours unknown
+- 23 × price has no date
+- 9 × hours only as text, not structured: …
+- 7 × free or paid is unknown
+- 4 × price from … (over … years old)
+- 2 × price from …-… (over … years old)
+- 1 × an-… and an-… share … Hoàng Diệu, phường Cam Ly, Đà Lạt (same building)
+
+<details><summary>Chi tiết cảnh báo</summary>
+
+- tq-001 Hồ Xuân Hương: hours only as text, not structured: "Khu vực công cộng, mở cả ngày"
+- tq-002 Quảng trường Lâm Viên: hours only as text, not structured: "Quảng trường mở cả ngày; khu nụ hoa atiso 7:00–22:00 (theo M"
+- tq-004 Nhà thờ Chánh tòa Đà Lạt (Nhà thờ Con Gà): opening hours unknown
+- tq-007 Dinh I Đà Lạt: price has no date
+- tq-008 Biệt thự Hằng Nga (Crazy House): price has no date
+- tq-010 Hồ Tuyền Lâm: hours only as text, not structured: "Khu vực mở; tour SUP thường 6:00–9:30 hoặc 15:00–18:00"
+- tq-012 Khu du lịch Thác Prenn: paid but price unknown (shown as "Đang cập nhật")
+- tq-013 Thác Voi: price has no date
+- tq-018 Đường hầm điêu khắc (Đường hầm đất sét) & Hồ Vô Cực: no photo of this exact place (illustration or postcard cover shown)
+- tq-018 Đường hầm điêu khắc (Đường hầm đất sét) & Hồ Vô Cực: price has no date
+- tq-019 Hồ Than Thở & Đồi thông Hai Mộ: price has no date
+- tq-020 Bảo tàng Lâm Đồng: price from 2023-12 (over 2 years old)
+- tq-021 XQ Sử quán Đà Lạt: no photo of this exact place (illustration or postcard cover shown)
+- tq-021 XQ Sử quán Đà Lạt: paid but price unknown (shown as "Đang cập nhật")
+- tq-022 Làng Cù Lần: no photo of this exact place (illustration or postcard cover shown)
+- tq-022 Làng Cù Lần: price has no date
+- tq-023 Nông trại cún Puppy Farm: no photo of this exact place (illustration or postcard cover shown)
+- tq-023 Nông trại cún Puppy Farm: price has no date
+- tq-024 Mongo Land Đà Lạt: no photo of this exact place (illustration or postcard cover shown)
+- tq-024 Mongo Land Đà Lạt: price has no date
+- tq-025 Vườn hoa cẩm tú cầu Trại Mát: no photo of this exact place (illustration or postcard cover shown)
+- tq-025 Vườn hoa cẩm tú cầu Trại Mát: price has no date
+- tq-026 Ga Trại Mát: no photo of this exact place (illustration or postcard cover shown)
+- tq-026 Ga Trại Mát: hours only as text, not structured: "Theo lịch tàu từ ga Đà Lạt"
+- tq-027 Thung lũng Vàng: no photo of this exact place (illustration or postcard cover shown)
+- tq-028 Thác Cam Ly: paid but price unknown (shown as "Đang cập nhật")
+- tq-029 Khu du lịch Cao Nguyên Hoa Đà Lạt: no photo of this exact place (illustration or postcard cover shown)
+- tq-029 Khu du lịch Cao Nguyên Hoa Đà Lạt: price has no date
+- tq-030 Khu du lịch Rừng thông Núi Voi: no photo of this exact place (illustration or postcard cover shown)
+- tq-030 Khu du lịch Rừng thông Núi Voi: opening hours unknown
+- tq-030 Khu du lịch Rừng thông Núi Voi: paid but price unknown (shown as "Đang cập nhật")
+- nc-001 Đồi Đa Phú: no photo of this exact place (illustration or postcard cover shown)
+- nc-001 Đồi Đa Phú: hours only as text, not structured: "Ngoài trời, nên đến trước 5:30 sáng"
+- nc-002 Cầu Đất Farm (cầu gỗ săn mây): no photo of this exact place (illustration or postcard cover shown)
+- nc-002 Cầu Đất Farm (cầu gỗ săn mây): hours only as text, not structured: "Săn mây khoảng 5:30–6:30 sáng"
+- nc-002 Cầu Đất Farm (cầu gỗ săn mây): paid but price unknown (shown as "Đang cập nhật")
+- nc-003 Đồi chè Cầu Đất: price from 2024 (over 2 years old)
+- nc-004 Cánh đồng điện gió Cầu Đất: no photo of this exact place (illustration or postcard cover shown)
+- nc-004 Cánh đồng điện gió Cầu Đất: opening hours unknown
+- nc-005 Khu du lịch Núi Langbiang (đồi Radar): opening hours unknown
+- nc-005 Khu du lịch Núi Langbiang (đồi Radar): price from 2024-12 (over 2 years old)
+- nc-006 Đỉnh Lang Biang (trekking): opening hours unknown
+- nc-006 Đỉnh Lang Biang (trekking): free or paid is unknown
+- nc-008 Hồ Suối Vàng (Đan Kia – Suối Vàng): no photo of this exact place (illustration or postcard cover shown)
+- nc-008 Hồ Suối Vàng (Đan Kia – Suối Vàng): opening hours unknown
+- nc-009 Đỉnh Pinhatt: no photo of this exact place (illustration or postcard cover shown)
+- nc-009 Đỉnh Pinhatt: opening hours unknown
+- nc-010 Đồi Cù: opening hours unknown
+- lt-001 Dalat Palace Heritage Hotel: paid but price unknown (shown as "Đang cập nhật")
+- lt-002 Du Parc Hotel Dalat: paid but price unknown (shown as "Đang cập nhật")
+- lt-003 Ana Mandara Villas Dalat Resort & Spa: no photo of this exact place (illustration or postcard cover shown)
+- lt-003 Ana Mandara Villas Dalat Resort & Spa: paid but price unknown (shown as "Đang cập nhật")
+- lt-004 Terracotta Hotel & Resort Dalat: no photo of this exact place (illustration or postcard cover shown)
+- lt-004 Terracotta Hotel & Resort Dalat: paid but price unknown (shown as "Đang cập nhật")
+- lt-005 Dalat Edensee Lake Resort & Spa: no photo of this exact place (illustration or postcard cover shown)
+- lt-005 Dalat Edensee Lake Resort & Spa: paid but price unknown (shown as "Đang cập nhật")
+- lt-006 Grand Mercure Dalat: no photo of this exact place (illustration or postcard cover shown)
+- lt-006 Grand Mercure Dalat: paid but price unknown (shown as "Đang cập nhật")
+- lt-006 Grand Mercure Dalat: only one source
+- lt-007 Colline Dalat: no photo of this exact place (illustration or postcard cover shown)
+- lt-007 Colline Dalat: paid but price unknown (shown as "Đang cập nhật")
+- lt-008 Ladalat Hotel: no photo of this exact place (illustration or postcard cover shown)
+- lt-008 Ladalat Hotel: paid but price unknown (shown as "Đang cập nhật")
+- lt-009 Mường Thanh Holiday Đà Lạt: no photo of this exact place (illustration or postcard cover shown)
+- lt-009 Mường Thanh Holiday Đà Lạt: paid but price unknown (shown as "Đang cập nhật")
+- lt-010 Tigon Dalat Hostel: no photo of this exact place (illustration or postcard cover shown)
+- lt-010 Tigon Dalat Hostel: paid but price unknown (shown as "Đang cập nhật")
+- lt-011 Zen Valley Dalat: no photo of this exact place (illustration or postcard cover shown)
+- lt-011 Zen Valley Dalat: paid but price unknown (shown as "Đang cập nhật")
+- lt-012 Dalat Wonder Resort: no photo of this exact place (illustration or postcard cover shown)
+- lt-012 Dalat Wonder Resort: paid but price unknown (shown as "Đang cập nhật")
+- cf-001 Cafe Tùng: no photo of this exact place (illustration or postcard cover shown)
+- cf-001 Cafe Tùng: opening hours unknown
+- cf-001 Cafe Tùng: price has no date
+- cf-002 An Cafe: no photo of this exact place (illustration or postcard cover shown)
+- cf-002 An Cafe: paid but price unknown (shown as "Đang cập nhật")
+- cf-003 Là Việt Coffee: no photo of this exact place (illustration or postcard cover shown)
+- cf-003 Là Việt Coffee: paid but price unknown (shown as "Đang cập nhật")
+- cf-004 Woodstock Coffee: no photo of this exact place (illustration or postcard cover shown)
+- cf-004 Woodstock Coffee: paid but price unknown (shown as "Đang cập nhật")
+- cf-005 Still Cafe: no photo of this exact place (illustration or postcard cover shown)
+- cf-005 Still Cafe: price has no date
+- cf-006 Vườn Yên: no photo of this exact place (illustration or postcard cover shown)
+- cf-006 Vườn Yên: paid but price unknown (shown as "Đang cập nhật")
+- cf-007 Tiệm cà phê Cô Bông: no photo of this exact place (illustration or postcard cover shown)
+- cf-007 Tiệm cà phê Cô Bông: opening hours unknown
+- cf-007 Tiệm cà phê Cô Bông: paid but price unknown (shown as "Đang cập nhật")
+- cf-007 Tiệm cà phê Cô Bông: only one source
+- cf-008 LululoLa Coffee+: no photo of this exact place (illustration or postcard cover shown)
+- cf-008 LululoLa Coffee+: opening hours unknown
+- cf-008 LululoLa Coffee+: paid but price unknown (shown as "Đang cập nhật")
+- cf-009 Kong Coffee: no photo of this exact place (illustration or postcard cover shown)
+- cf-009 Kong Coffee: paid but price unknown (shown as "Đang cập nhật")
+- cf-010 Sunny Farm: no photo of this exact place (illustration or postcard cover shown)
+- cf-010 Sunny Farm: price has no date
+- cf-011 Lời Của Gió: no photo of this exact place (illustration or postcard cover shown)
+- cf-011 Lời Của Gió: price has no date
+- cf-011 Lời Của Gió: only one source
+- cf-012 Tiệm cà phê Cheo Veooo: no photo of this exact place (illustration or postcard cover shown)
+- cf-012 Tiệm cà phê Cheo Veooo: price has no date
+- cf-013 Rừng Na Uy Cafe: no photo of this exact place (illustration or postcard cover shown)
+- cf-013 Rừng Na Uy Cafe: opening hours unknown
+- cf-013 Rừng Na Uy Cafe: paid but price unknown (shown as "Đang cập nhật")
+- cf-013 Rừng Na Uy Cafe: only one source
+- cf-014 Thơm: no photo of this exact place (illustration or postcard cover shown)
+- cf-014 Thơm: opening hours unknown
+- cf-014 Thơm: price has no date
+- cf-014 Thơm: only one source
+- cf-015 Airdream Forest Station: no photo of this exact place (illustration or postcard cover shown)
+- cf-015 Airdream Forest Station: only one source
+- cf-016 Mê Linh Coffee Garden: no photo of this exact place (illustration or postcard cover shown)
+- cf-016 Mê Linh Coffee Garden: paid but price unknown (shown as "Đang cập nhật")
+- cf-017 Dalat Mountain View: no photo of this exact place (illustration or postcard cover shown)
+- cf-017 Dalat Mountain View: opening hours unknown
+- cf-017 Dalat Mountain View: paid but price unknown (shown as "Đang cập nhật")
+- cf-018 The Coffee Gió Đà Lạt: no photo of this exact place (illustration or postcard cover shown)
+- cf-018 The Coffee Gió Đà Lạt: opening hours unknown
+- cf-018 The Coffee Gió Đà Lạt: paid but price unknown (shown as "Đang cập nhật")
+- cf-018 The Coffee Gió Đà Lạt: only one source
+- cf-019 The Hillside Cafe: no photo of this exact place (illustration or postcard cover shown)
+- cf-019 The Hillside Cafe: paid but price unknown (shown as "Đang cập nhật")
+- cf-020 Twin Beans Farm: no photo of this exact place (illustration or postcard cover shown)
+- cf-020 Twin Beans Farm: opening hours unknown
+- cf-020 Twin Beans Farm: paid but price unknown (shown as "Đang cập nhật")
+- cf-021 Cloud9 Cầu Đất: no photo of this exact place (illustration or postcard cover shown)
+- cf-021 Cloud9 Cầu Đất: opening hours unknown
+- cf-021 Cloud9 Cầu Đất: paid but price unknown (shown as "Đang cập nhật")
+- cf-022 Mộc Căn Nhà Xưa: no photo of this exact place (illustration or postcard cover shown)
+- cf-022 Mộc Căn Nhà Xưa: hours only as text, not structured: "Nhạc tối từ thứ 4 đến chủ nhật (Foody); giờ cụ thể các nguồn"
+- cf-022 Mộc Căn Nhà Xưa: price has no date
+- cf-023 Thủy Tạ: no photo of this exact place (illustration or postcard cover shown)
+- cf-023 Thủy Tạ: opening hours unknown
+- cf-023 Thủy Tạ: paid but price unknown (shown as "Đang cập nhật")
+- cf-024 Cà phê F Cánh Đồng Hoa: no photo of this exact place (illustration or postcard cover shown)
+- cf-024 Cà phê F Cánh Đồng Hoa: opening hours unknown
+- cf-024 Cà phê F Cánh Đồng Hoa: paid but price unknown (shown as "Đang cập nhật")
+- cf-024 Cà phê F Cánh Đồng Hoa: only one source
+- cf-025 K'Ho Coffee: no photo of this exact place (illustration or postcard cover shown)
+- cf-025 K'Ho Coffee: opening hours unknown
+- cf-025 K'Ho Coffee: paid but price unknown (shown as "Đang cập nhật")
+- cf-026 Gâu Garden: no photo of this exact place (illustration or postcard cover shown)
+- cf-026 Gâu Garden: paid but price unknown (shown as "Đang cập nhật")
+- an-001 Bánh căn Lệ: no photo of this exact place (illustration or postcard cover shown)
+- an-002 Bánh căn Nhà Chung: no photo of this exact place (illustration or postcard cover shown)
+- an-003 Bánh căn Tăng Bạt Hổ: no photo of this exact place (illustration or postcard cover shown)
+- an-004 Bánh căn Gốc Cây Bơ: no photo of this exact place (illustration or postcard cover shown)
+- an-004 Bánh căn Gốc Cây Bơ: only one source
+- an-005 Bánh căn Ngọc: no photo of this exact place (illustration or postcard cover shown)
+- an-005 Bánh căn Ngọc: only one source
+- an-006 Bánh mì xíu mại Hồng: no photo of this exact place (illustration or postcard cover shown)
+- an-006 Bánh mì xíu mại Hồng: paid but price unknown (shown as "Đang cập nhật")
+- an-007 Bánh mì xíu mại Bé Linh: no photo of this exact place (illustration or postcard cover shown)
+- an-007 Bánh mì xíu mại Bé Linh: price has no date
+- an-008 Lẩu gà lá é Tao Ngộ: no photo of this exact place (illustration or postcard cover shown)
+- an-009 Lẩu gà lá é 668: no photo of this exact place (illustration or postcard cover shown)
+- an-009 Lẩu gà lá é 668: only one source
+- an-010 Lẩu bò Quán Gỗ (Ba Toa): no photo of this exact place (illustration or postcard cover shown)
+- an-010 Lẩu bò Quán Gỗ (Ba Toa): price from 2022 (over 2 years old)
+- an-011 Quán Xưa Đà Lạt: no photo of this exact place (illustration or postcard cover shown)
+- an-012 Bánh tráng nướng Dì Đinh: no photo of this exact place (illustration or postcard cover shown)
+- an-013 Bánh tráng nướng 112 Nguyễn Văn Trỗi: no photo of this exact place (illustration or postcard cover shown)
+- an-013 Bánh tráng nướng 112 Nguyễn Văn Trỗi: only one source
+- an-014 Bánh tráng nướng Bà Khùng: no photo of this exact place (illustration or postcard cover shown)
+- an-015 Nem nướng Hùng Vân: no photo of this exact place (illustration or postcard cover shown)
+- an-015 Nem nướng Hùng Vân: only one source
+- an-016 Nem nướng Bà Hùng (KQH Hoàng Văn Thụ): no photo of this exact place (illustration or postcard cover shown)
+- an-017 Nem nướng Dũng Lộc: no photo of this exact place (illustration or postcard cover shown)
+- an-017 Nem nướng Dũng Lộc: opening hours unknown
+- an-017 Nem nướng Dũng Lộc: only one source
+- an-017 Nem nướng Dũng Lộc: price from 2024 (over 2 years old)
+- an-018 Quán nướng Cu Đức: no photo of this exact place (illustration or postcard cover shown)
+- an-018 Quán nướng Cu Đức: only one source
+- an-019 Quán nướng số 1 (BBQ No 1): no photo of this exact place (illustration or postcard cover shown)
+- an-019 Quán nướng số 1 (BBQ No 1): only one source
+- an-020 Tiệm nướng Trong Rừng: no photo of this exact place (illustration or postcard cover shown)
+- an-020 Tiệm nướng Trong Rừng: only one source
+- an-021 Barn House BBQ & Beer: no photo of this exact place (illustration or postcard cover shown)
+- an-021 Barn House BBQ & Beer: only one source
+- an-022 Sữa đậu nành Tăng Bạt Hổ: no photo of this exact place (illustration or postcard cover shown)
+- an-022 Sữa đậu nành Tăng Bạt Hổ: paid but price unknown (shown as "Đang cập nhật")
+- an-022 Sữa đậu nành Tăng Bạt Hổ: only one source
+- an-023 Miến gà Nga: no photo of this exact place (illustration or postcard cover shown)
+- an-023 Miến gà Nga: price from 2023 (over 2 years old)
+- an-024 Bánh mì chảo 27: no photo of this exact place (illustration or postcard cover shown)
+- an-024 Bánh mì chảo 27: price has no date
+- an-025 Bánh bèo số 4 Bà Hường: no photo of this exact place (illustration or postcard cover shown)
+- an-025 Bánh bèo số 4 Bà Hường: price has no date
+- an-026 Tiệm mì Tàu Cao: no photo of this exact place (illustration or postcard cover shown)
+- an-026 Tiệm mì Tàu Cao: price has no date
+- an-026 Tiệm mì Tàu Cao: only one source
+- an-027 Hủ tiếu Hồng: no photo of this exact place (illustration or postcard cover shown)
+- an-027 Hủ tiếu Hồng: price has no date
+- an-027 Hủ tiếu Hồng: only one source
+- an-028 Mì Quảng nhà Shin: no photo of this exact place (illustration or postcard cover shown)
+- an-028 Mì Quảng nhà Shin: price has no date
+- an-028 Mì Quảng nhà Shin: only one source
+- an-029 Kem bơ Thanh Thảo: no photo of this exact place (illustration or postcard cover shown)
+- an-029 Kem bơ Thanh Thảo: paid but price unknown (shown as "Đang cập nhật")
+- an-030 Chè Như Ý: no photo of this exact place (illustration or postcard cover shown)
+- an-030 Chè Như Ý: paid but price unknown (shown as "Đang cập nhật")
+- an-030 Chè Như Ý: only one source
+- dem-002 Phố đi bộ Hòa Bình: no photo of this exact place (illustration or postcard cover shown)
+- dem-003 Phố ăn vặt Tăng Bạt Hổ: no photo of this exact place (illustration or postcard cover shown)
+- dem-003 Phố ăn vặt Tăng Bạt Hổ: hours only as text, not structured: "Các hàng mở chiều tối tới khoảng nửa đêm, tùy quán"
+- dem-004 Phố Tây Trương Công Định: no photo of this exact place (illustration or postcard cover shown)
+- dem-004 Phố Tây Trương Công Định: opening hours unknown
+- dem-006 Maze Bar (100 Roofs Café): no photo of this exact place (illustration or postcard cover shown)
+- dem-006 Maze Bar (100 Roofs Café): free or paid is unknown
+- dem-007 The Fog Bar: no photo of this exact place (illustration or postcard cover shown)
+- dem-007 The Fog Bar: free or paid is unknown
+- dem-007 The Fog Bar: only one source
+- dem-008 420 Sunset Cocktail Bar: no photo of this exact place (illustration or postcard cover shown)
+- dem-008 420 Sunset Cocktail Bar: free or paid is unknown
+- dem-008 420 Sunset Cocktail Bar: only one source
+- dem-009 Mây Lang Thang: no photo of this exact place (illustration or postcard cover shown)
+- dem-009 Mây Lang Thang: hours only as text, not structured: "Theo lịch diễn công bố hằng tháng; chương trình bắt đầu từ c"
+- dem-009 Mây Lang Thang: only one source
+- dem-010 Drinkery Gastrobar: no photo of this exact place (illustration or postcard cover shown)
+- dem-010 Drinkery Gastrobar: free or paid is unknown
+- dem-010 Drinkery Gastrobar: only one source
+- dem-011 Gemination Eatery & Bar: no photo of this exact place (illustration or postcard cover shown)
+- dem-011 Gemination Eatery & Bar: free or paid is unknown
+- dem-011 Gemination Eatery & Bar: only one source
+- dem-012 Rain Nightclub: no photo of this exact place (illustration or postcard cover shown)
+- dem-012 Rain Nightclub: opening hours unknown
+- dem-012 Rain Nightclub: free or paid is unknown
+- dem-012 Rain Nightclub: only one source
+- an-007 and an-012 share 26 Hoàng Diệu, phường Cam Ly, Đà Lạt (same building)
+
+</details>

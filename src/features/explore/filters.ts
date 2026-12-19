@@ -4,6 +4,22 @@ import { distanceKm, type LatLng } from '../../utils/geo'
 import { isOpenNow } from '../../utils/hours'
 import { searchPlaces } from '../search/search'
 
+/**
+ * A yes/no filter is only offered when enough places carry that data; otherwise ticking it would hide
+ * almost everything for lack of information rather than because places lack the feature.
+ */
+export const MIN_FILTER_COVERAGE = 15
+export function filterCoverage(all: Place[]) {
+  return {
+    openNow: all.filter((p) => p.schedule || p.hours).length,
+    parking: all.filter((p) => p.parking != null).length,
+  }
+}
+export function availableFilters(all: Place[]) {
+  const c = filterCoverage(all)
+  return { openNow: c.openNow >= MIN_FILTER_COVERAGE, parking: c.parking >= MIN_FILTER_COVERAGE }
+}
+
 export type SortKey = 'featured' | 'near' | 'price-asc' | 'price-desc'
 export type ViewMode = 'grid' | 'list' | 'map'
 
@@ -106,6 +122,7 @@ export function activeCount(f: Filters): number {
 }
 
 export function applyFilters(all: Place[], f: Filters, user: LatLng | null, now = new Date()): Place[] {
+  const available = availableFilters(all)
   let out = f.q.trim() ? searchPlaces(f.q, 500) : [...all]
   out = out.filter((p) => {
     if (f.cats.length && !f.cats.includes(p.category)) return false
@@ -118,7 +135,8 @@ export function applyFilters(all: Place[], f: Filters, user: LatLng | null, now 
     if (f.maxKm && user && distanceKm(user, p) > f.maxKm) return false
     if (f.openNow && isOpenNow(p, now) !== true) return false
     if (f.free && p.isFree !== true) return false
-    if (f.parking && p.parking !== true) return false
+    // A stale link with a hidden filter must not silently empty the list.
+    if (f.parking && available.parking && p.parking !== true) return false
     if (f.couple && !p.suitableFor.includes('couple')) return false
     if (f.family && !p.suitableFor.includes('family')) return false
     if (f.view && !p.view) return false

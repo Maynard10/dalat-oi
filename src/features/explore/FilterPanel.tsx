@@ -4,7 +4,10 @@ import { PLACES } from '../../data/places'
 import { useT } from '../../i18n/useT'
 import { useLocation as useGeo } from '../../stores/location'
 import type { TimeTag } from '../../types/place'
-import type { Filters } from './filters'
+import { availableFilters, filterCoverage, type Filters } from './filters'
+
+const AVAILABLE = availableFilters(PLACES)
+const COVERAGE = filterCoverage(PLACES)
 
 interface Props {
   f: Filters
@@ -117,12 +120,16 @@ export function FilterPanel({ f, set }: Props) {
       <Group title={L('Tiện ích & phù hợp', 'Good to know')}>
         <Chip on={f.openNow} onClick={() => set({ openNow: !f.openNow })}>{L('Đang mở cửa', 'Open now')}</Chip>
         <Chip on={f.free} onClick={() => set({ free: !f.free })}>{L('Miễn phí', 'Free')}</Chip>
-        <Chip on={f.parking} onClick={() => set({ parking: !f.parking })}>{L('Có chỗ đậu xe', 'Parking')}</Chip>
+        {AVAILABLE.parking && (
+          <Chip on={f.parking} onClick={() => set({ parking: !f.parking })}>{L('Có chỗ đậu xe', 'Parking')}</Chip>
+        )}
         <Chip on={f.couple} onClick={() => set({ couple: !f.couple })}>{L('Cho cặp đôi', 'Couples')}</Chip>
         <Chip on={f.family} onClick={() => set({ family: !f.family })}>{L('Cho gia đình', 'Families')}</Chip>
         <Chip on={f.view} onClick={() => set({ view: !f.view })}>{L('Có view đẹp', 'Great view')}</Chip>
         <p className="w-full text-xs text-muted">
-          {L('“Đang mở cửa” và “chỗ đậu xe” chỉ áp dụng với nơi đã xác minh thông tin.', '“Open now” and “parking” only include verified places.')}
+          {AVAILABLE.parking
+            ? L('“Đang mở cửa” và “chỗ đậu xe” chỉ áp dụng với nơi đã xác minh thông tin.', '“Open now” and “parking” only include verified places.')
+            : L(`“Đang mở cửa” chỉ tính ${COVERAGE.openNow}/${PLACES.length} nơi đã có giờ mở cửa xác minh. Bộ lọc chỗ đậu xe tạm ẩn vì mới có dữ liệu cho ${COVERAGE.parking} nơi.`, `“Open now” only covers the ${COVERAGE.openNow}/${PLACES.length} places with verified hours. The parking filter is hidden until more places have data.`)}
         </p>
       </Group>
 

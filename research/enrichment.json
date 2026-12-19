@@ -1,9 +1,9 @@
 {
-  "_comment": "Hand-checked overrides applied by scripts/enrich-data.mjs. Every schedule and unit here is transcribed from the place's own hoursText/priceNote (which cite their sources); nothing is new data. servings for hotpots: VnExpress (2022) describes one pot as enough for 2; 2-4 is the planner's sharing assumption and is documented in README.",
+  "_comment": "Hand-checked overrides applied by scripts/enrich-data.mjs. Every schedule and unit here is transcribed from the place's own hoursText/priceNote (which cite their sources); nothing is new data. servings for hotpots: VnExpress (2022) describes one pot as enough for 2; 2-4 is the planner's sharing assumption and is documented in README. Where sources disagree on hours, the schedule is the window every source says is open (the intersection), so the planner never sends people at a time one source says is closed.",
   "places": {
     "an-001": { "schedule": [{ "open": "07:00", "close": "10:30" }, { "open": "15:30", "close": "18:00" }], "scheduleSource": "VinWonders", "mealTypes": ["breakfast", "snack"] },
-    "an-002": { "mealTypes": ["breakfast", "snack"] },
-    "an-003": { "mealTypes": ["snack", "late-night"] },
+    "an-002": { "mealTypes": ["breakfast", "snack"], "schedule": [{ "open": "09:00", "close": "10:00" }], "scheduleSource": "giao nhau các nguồn trong hoursText" },
+    "an-003": { "mealTypes": ["snack", "late-night"], "schedule": [{ "open": "20:00", "close": "22:00" }], "scheduleSource": "giao nhau các nguồn trong hoursText" },
     "an-005": { "mealTypes": ["breakfast", "snack"] },
     "an-006": { "schedule": [{ "open": "06:00", "close": "12:00" }, { "open": "14:30", "close": "18:00" }], "scheduleSource": "VinWonders" },
     "an-007": { "schedule": [{ "open": "06:00", "close": "21:00" }], "scheduleSource": "Vietnam Airlines, Mia.vn" },
@@ -16,15 +16,21 @@
     "an-016": { "mealTypes": ["lunch", "dinner", "snack"] },
     "an-017": { "mealTypes": ["lunch", "dinner", "snack"] },
     "an-022": { "mealTypes": ["drink", "late-night"] },
-    "an-023": { "mealTypes": ["dinner", "late-night"] },
+    "an-023": { "mealTypes": ["dinner", "late-night"], "schedule": [{ "open": "17:00", "close": "00:00" }], "scheduleSource": "giao nhau các nguồn trong hoursText" },
     "an-024": { "mealTypes": ["breakfast", "lunch"] },
     "an-025": { "mealTypes": ["snack"] },
     "an-029": { "mealTypes": ["dessert", "snack"] },
     "an-030": { "mealTypes": ["dessert", "snack"] },
+    "cf-003": { "schedule": [{ "open": "07:00", "close": "22:00" }], "scheduleSource": "Spinach Guide" },
+    "cf-004": { "schedule": [{ "open": "08:00", "close": "23:00" }], "scheduleSource": "giao nhau các nguồn trong hoursText" },
+    "cf-006": { "schedule": [{ "open": "07:30", "close": "22:00" }], "scheduleSource": "MIA.vn" },
+    "cf-009": { "schedule": [{ "open": "08:00", "close": "21:30" }], "scheduleSource": "giao nhau các nguồn trong hoursText" },
+    "cf-016": { "schedule": [{ "open": "08:00", "close": "17:00" }], "scheduleSource": "giao nhau các nguồn trong hoursText" },
+    "dem-001": { "mealTypes": ["snack", "dinner", "late-night"], "schedule": [{ "open": "17:30", "close": "22:00" }], "scheduleSource": "Vietnam Airlines (giờ đông nhất được ghi)" },
+    "dem-002": { "schedule": [{ "open": "19:00", "close": "22:00", "days": [6, 0] }], "scheduleSource": "Nhân Dân 04/2024" },
+    "dem-003": { "mealTypes": ["snack", "late-night"] },
     "tq-005": { "schedule": [{ "open": "07:30", "close": "11:30" }, { "open": "13:30", "close": "17:30" }], "scheduleSource": "Trip.com" },
     "tq-020": { "schedule": [{ "open": "07:30", "close": "11:30" }, { "open": "13:30", "close": "17:00" }], "scheduleSource": "mia.vn, Trip.com" },
-    "dem-001": { "mealTypes": ["snack", "dinner", "late-night"] },
-    "dem-002": { "schedule": [{ "open": "19:00", "close": "22:00", "days": [6, 0] }], "scheduleSource": "Nhân Dân 04/2024" },
-    "dem-003": { "mealTypes": ["snack", "late-night"] }
+    "tq-028": { "schedule": [{ "open": "07:00", "close": "17:00" }], "scheduleSource": "giao nhau các nguồn trong hoursText" }
   }
 }

@@ -1460,7 +1460,7 @@
   ],
   "shortDescription": "Ngôi chùa xây 1938–1940 trên đồi nhỏ gần trung tâm, có chuông đồng lớn và vườn cây yên tĩnh.",
   "shortDescriptionEn": "Hilltop pagoda built 1938–1940 near downtown, with a large bronze bell and quiet gardens.",
-  "description": "Chùa Linh Sơn nằm trên một ngọn đồi thấp trên đường Nguyễn Văn Trỗi, cách Hồ Xuân Hương khoảng 10–15 phút đi bộ. Chùa được xây từ cuối thập niên 1930, sân có tượng Quan Âm trên đài sen, bảo tháp ba tầng và hồ nước. Đây là chùa đang sinh hoạt nên nên giữ trật tự.",
+  "description": "Chùa Linh Sơn nằm trên một ngọn đồi thấp trên đường Nguyễn Văn Trỗi, cách Hồ Xuân Hương khoảng 10–15 phút đi bộ. Chùa được xây từ cuối thập niên 1930, sân có tượng Quan Âm trên đài sen, bảo tháp ba tầng và hồ nước. Đây là chùa đang sinh hoạt, nên giữ trật tự.",
   "address": "120 Nguyễn Văn Trỗi, Phường Xuân Hương, Đà Lạt",
   "area": "center",
   "lat": 11.95025,
@@ -2701,7 +2701,10 @@
   "priceMax": null,
   "priceNote": "Một nguồn ghi 60.000đ/người lớn (MyTour), chưa xác minh được năm",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "07:00",
+   "close": "17:00"
+  },
   "hoursText": "Các nguồn ghi khác nhau (7:00–17:00 hoặc 7:00–19:00)",
   "highlights": [
    "Ngắm thác ngay sát thành phố",
@@ -2761,8 +2764,13 @@
   ],
   "lastChecked": "2026-12-19",
   "rating": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [],
   "priceUnit": null,
   "servingsMin": 1,
@@ -4946,7 +4954,10 @@
   "priceMax": null,
   "priceNote": null,
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "07:00",
+   "close": "22:00"
+  },
   "hoursText": "Khoảng 07:00–22:00 theo Spinach Guide; các nguồn không thống nhất, nên kiểm tra trước",
   "parking": null,
   "images": [],
@@ -5013,8 +5024,13 @@
   ],
   "rating": null,
   "reviewCount": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "07:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": "Spinach Guide",
   "mealTypes": [
    "drink"
   ],
@@ -5031,7 +5047,10 @@
   "priceMax": null,
   "priceNote": null,
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "08:00",
+   "close": "23:00"
+  },
   "hoursText": "Các nguồn ghi khác nhau (khoảng 07:00/08:00 đến 23:00–23:45)",
   "parking": null,
   "images": [],
@@ -5095,8 +5114,13 @@
   ],
   "rating": null,
   "reviewCount": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "23:00"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [
    "drink"
   ],
@@ -5211,7 +5235,10 @@
   "priceMax": null,
   "priceNote": null,
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "07:30",
+   "close": "22:00"
+  },
   "hoursText": "MIA.vn ghi 07:30–22:00; VinWonders ghi khác, nên kiểm tra fanpage trước khi đi",
   "parking": null,
   "images": [],
@@ -5278,8 +5305,13 @@
   ],
   "rating": null,
   "reviewCount": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "07:30",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": "MIA.vn",
   "mealTypes": [
    "drink"
   ],
@@ -5462,7 +5494,10 @@
   "priceMax": null,
   "priceNote": "Vietnam Coracle (2022) ghi khoảng 35.000–45.000đ/đồ uống, có thể đã thay đổi",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "08:00",
+   "close": "21:30"
+  },
   "hoursText": "MIA.vn ghi 07:30–21:30; nguồn khác ghi 08:00–22:00",
   "parking": null,
   "images": [],
@@ -5532,8 +5567,13 @@
   ],
   "rating": null,
   "reviewCount": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "21:30"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [
    "drink"
   ],
@@ -6067,7 +6107,10 @@
   "priceMax": null,
   "priceNote": "Mytour ghi khoảng 80.000–110.000đ/đồ uống; nguồn khác ghi khác, giá có thể đã thay đổi",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "08:00",
+   "close": "17:00"
+  },
   "hoursText": "Các nguồn ghi khoảng 06:00–08:00 đến 17:00, không thống nhất",
   "parking": null,
   "images": [],
@@ -6137,8 +6180,13 @@
   ],
   "rating": null,
   "reviewCount": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "08:00",
+    "close": "17:00"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [
    "drink"
   ],
@@ -7005,7 +7053,7 @@
   ],
   "shortDescription": "Quán bánh căn lâu năm trong hẻm Yersin, bán theo hai khung sáng và chiều muộn.",
   "shortDescriptionEn": "Long-running banh can stall in an alley off Yersin Street, open mornings and late afternoons.",
-  "description": "Bánh căn Lệ là một trong những địa chỉ bánh căn được các trang du lịch nhắc tới nhiều nhất ở Đà Lạt. Bánh đổ khuôn đất nóng, ăn kèm xíu mại, mỡ hành và nước mắm pha. Quán nằm sâu trong hẻm nên nên đi bộ hoặc xe máy vào.",
+  "description": "Bánh căn Lệ là một trong những địa chỉ bánh căn được các trang du lịch nhắc tới nhiều nhất ở Đà Lạt. Bánh đổ khuôn đất nóng, ăn kèm xíu mại, mỡ hành và nước mắm pha. Quán nằm sâu trong hẻm, nên đi bộ hoặc xe máy vào.",
   "address": "27/44 Yersin, phường Xuân Hương, Đà Lạt",
   "area": "center",
   "lat": 11.9422961,
@@ -7120,7 +7168,10 @@
   "priceMax": 35000,
   "priceNote": "10.000–35.000đ (VinWonders 07/2025)",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "09:00",
+   "close": "10:00"
+  },
   "hoursText": "09:00–20:00 theo VinWonders; OSM ghi 06:00–10:00, nên kiểm tra trước",
   "highlights": [
    "Ăn bánh căn nóng giữa phố cũ",
@@ -7170,8 +7221,13 @@
   ],
   "lastChecked": "2026-12-19",
   "rating": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "09:00",
+    "close": "10:00"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [
    "breakfast",
    "snack"
@@ -7205,7 +7261,10 @@
   "priceMax": 25000,
   "priceNote": "20.000–25.000đ (VinWonders 07/2025); Mia.vn ghi 20.000–30.000đ/đĩa",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "20:00",
+   "close": "22:00"
+  },
   "hoursText": "13:00–22:00 (VinWonders); Mia.vn (2023) ghi 20:00–01:00",
   "highlights": [
    "Gần chợ đêm",
@@ -7254,8 +7313,13 @@
   ],
   "lastChecked": "2026-12-19",
   "rating": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "20:00",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [
    "snack",
    "late-night"
@@ -7278,7 +7342,7 @@
   ],
   "shortDescription": "Hàng bánh căn buổi sáng dưới gốc cây bơ trên đường Tăng Bạt Hổ.",
   "shortDescriptionEn": "Morning banh can stall under an avocado tree on Tang Bat Ho Street.",
-  "description": "Quán lấy tên từ cây bơ ngay chỗ ngồi, là điểm ăn sáng bình dân của người địa phương và học sinh. Thực đơn gọn với bánh căn trứng, xíu mại và nước chấm. Chỉ bán buổi sáng nên nên đến sớm.",
+  "description": "Quán lấy tên từ cây bơ ngay chỗ ngồi, là điểm ăn sáng bình dân của người địa phương và học sinh. Thực đơn gọn với bánh căn trứng, xíu mại và nước chấm. Chỉ bán buổi sáng, nên đến sớm.",
   "address": "56 Tăng Bạt Hổ, phường Xuân Hương, Đà Lạt",
   "area": "center",
   "lat": 11.9442737,
@@ -8917,7 +8981,10 @@
   "priceMax": null,
   "priceNote": "Khoảng 30.000đ/tô (Mia.vn 2023)",
   "isFree": false,
-  "hours": null,
+  "hours": {
+   "open": "17:00",
+   "close": "00:00"
+  },
   "hoursText": "VinWonders ghi 06:00–00:00; Mia.vn ghi 17:00–00:00",
   "highlights": [
    "Ăn khuya gần chợ đêm"
@@ -8962,8 +9029,13 @@
   ],
   "lastChecked": "2026-12-19",
   "rating": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "17:00",
+    "close": "00:00"
+   }
+  ],
+  "scheduleSource": "giao nhau các nguồn trong hoursText",
   "mealTypes": [
    "dinner",
    "late-night"
@@ -9589,7 +9661,10 @@
   "priceMax": null,
   "priceNote": "Vào cửa miễn phí; gửi xe máy khoảng 10.000đ; bánh tráng nướng 15.000–25.000đ, kem bơ 15.000–35.000đ, ốc 20.000–70.000đ (Vietnam Airlines)",
   "isFree": true,
-  "hours": null,
+  "hours": {
+   "open": "17:30",
+   "close": "22:00"
+  },
   "hoursText": "Từ khoảng 17:30 tới khuya; đông nhất 19:00–22:00 (Vietnam Airlines)",
   "highlights": [
    "Ăn vặt đường phố",
@@ -9656,8 +9731,13 @@
   ],
   "lastChecked": "2026-12-19",
   "rating": null,
-  "schedule": null,
-  "scheduleSource": null,
+  "schedule": [
+   {
+    "open": "17:30",
+    "close": "22:00"
+   }
+  ],
+  "scheduleSource": "Vietnam Airlines (giờ đông nhất được ghi)",
   "mealTypes": [
    "dinner",
    "snack",
