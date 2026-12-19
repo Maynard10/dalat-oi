@@ -47,7 +47,7 @@ test('pinned places over the budget are kept and the overage is shown', async ({
   await expect(page.getByRole('list', { name: /Lịch trình ngày 1/ }).getByText(/Lẩu gà lá é 668/).first()).toBeVisible()
   const warning = page.getByTestId('budget-warning')
   await expect(warning).toBeVisible()
-  await expect(warning).toContainText(/Vượt/)
+  await expect(warning).toContainText(/vượt \d/i)
   await expect(page.getByText('Vượt ngân sách')).toBeVisible()
 })
 
@@ -58,7 +58,9 @@ test('hotpot is priced per pot and shared by the group', async ({ page }) => {
   await build(page)
   const stop = page.getByRole('list', { name: /Lịch trình ngày 1/ }).locator('li', { hasText: 'Lẩu gà lá é 668' }).first()
   await expect(stop).toContainText(/nồi/)
-  await expect(stop).toContainText('125.000')
+  // 250.000đ/nồi shared by 2, not 250.000đ each.
+  await expect(stop).toContainText(/125k\/người|125\.000/)
+  await expect(stop).toContainText(/cả nhóm 2 người khoảng 250k/)
 })
 
 test('search "banh can" returns bánh căn stalls only, related suggestions apart', async ({ page }) => {
@@ -77,14 +79,19 @@ test('"cf chill" and "lau ga la e" find what people mean', async ({ page }) => {
   await page.goto('./kham-pha/?q=lau+ga+la+e')
   await expect(page.locator('main article').first()).toContainText(/Lẩu gà lá é/)
   await page.goto('./kham-pha/?q=cf+chill')
-  expect(await page.locator('main article').count()).toBeGreaterThan(3)
+  await expect(page.getByText(/^\d+ kết quả$/)).toBeVisible()
+  await expect(page.locator('main article').nth(3)).toBeVisible()
 })
 
-test('the place list keeps working when the map cannot load', async ({ page }) => {
-  await page.route(/\/assets\/(SafePlaceMap|PlaceMap|leaflet)[^/]*\.js$/, (r) => r.abort())
-  await page.goto('./ban-do/')
-  await expect(page.getByText('Bản đồ chưa tải được')).toBeVisible({ timeout: 10_000 })
-  await expect(page.getByRole('button', { name: /Xem .* trên bản đồ/ }).first()).toBeVisible()
+test.describe('without service worker', () => {
+  // The service worker would fetch the chunk itself, out of reach of page.route.
+  test.use({ serviceWorkers: 'block' })
+  test('the place list keeps working when the map cannot load', async ({ page }) => {
+    await page.route(/\/assets\/(SafePlaceMap|PlaceMap|leaflet)[^/]*\.js$/, (r) => r.abort())
+    await page.goto('./ban-do/')
+    await expect(page.getByText('Bản đồ chưa tải được')).toBeVisible({ timeout: 10_000 })
+    await expect(page.getByRole('button', { name: /Xem .* trên bản đồ/ }).first()).toBeVisible()
+  })
 })
 
 test('a shared itinerary link opens the same plan', async ({ page, context }) => {
@@ -117,7 +124,7 @@ test('every page loads directly (refresh) with a heading', async ({ page }) => {
 
 const WIDTHS = [360, 390, 430, 768, 1440, 1920]
 for (const width of WIDTHS) {
-  test(`layout at ${width}px: no horizontal overflow, screenshots`, async ({ page, isMobile }, info) => {
+  test(`layout at ${width}px: no horizontal overflow, screenshots`, async ({ page, isMobile }) => {
     test.skip(isMobile, 'widths are set explicitly; run once in the desktop project')
     test.setTimeout(90_000)
     await page.setViewportSize({ width, height: width < 768 ? 800 : 900 })
@@ -133,7 +140,7 @@ for (const width of WIDTHS) {
       await page.waitForTimeout(500)
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
       expect(overflow, `horizontal overflow on ${name} at ${width}px`).toBeLessThanOrEqual(0)
-      await page.screenshot({ path: info.outputPath(`../screens/${width}-${name}.png`), fullPage: name !== 'home' })
+      await page.screenshot({ path: `test-results/screens/${width}-${name}.png`, fullPage: name !== 'home' })
     }
   })
 }
