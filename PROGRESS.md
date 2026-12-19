@@ -105,3 +105,13 @@ Lint, build, Vitest và E2E vì vậy chạy trên GitHub Actions (Ubuntu). Ở 
 - Ca báo lỗi 150k/2 người/đi bộ; ghim vượt ngân sách có cảnh báo; lẩu tính theo nồi; tìm "banh can", "lau ga la e", "cf chill".
 - Bản đồ lỗi thì danh sách vẫn chạy; link chia sẻ mở đúng lịch trình; tải trực tiếp mọi URL.
 - Kiểm tra tràn ngang và chụp ảnh ở 360/390/430/768/1440/1920 px. Ảnh nằm trong artifact `playwright-report` của CI, thư mục `test-results/screens`.
+
+### Phase 5 – Deploy (xong, 19/12/2026)
+- CI xanh: lint, typecheck, kiểm tra và audit dữ liệu, 96 unit test (Vitest), build, 40 E2E (desktop + mobile), deploy.
+- Production: https://maynard10.github.io/dalat-oi/. Các trang chính trả 200; sw.js đã có version theo build.
+- Ảnh chụp 6 kích thước đã xem lại, không tràn ngang. Đã sửa nhãn bị cắt ở ô "Mỗi chặng tối đa".
+- Còn lại:
+  - Lighthouse chưa đo lại sau đợt này: chạy workflow `lighthouse.yml`.
+  - Performance trên mobile ở lần đo trước là 76–82.
+  - Dữ liệu còn thiếu: ảnh đúng địa điểm 28/119, giá dạng số 55/119, rating 0, chỗ đậu xe 3/119.
+  - Lịch trình 5–7 ngày với ngân sách thấp (150–200k) có thể vượt ngân sách vì chỉ có 30 quán ăn và không xếp trùng. Khi đó luôn có cảnh báo.
